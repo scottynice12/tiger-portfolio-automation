@@ -6,6 +6,8 @@ featured projects every week toward the area employers are hiring for most.
 
 Built with Node.js and zero dependencies: no frameworks, no AI services, no build step.
 
+**Live site: https://scottynice12.github.io/tiger-portfolio-automation/**
+
 ---
 
 ## What it does

@@ -570,21 +570,35 @@ All commands run inside the `tiger-portfolio-automation` folder.
 
 ---
 
-## 16. Publishing to GitHub (next step)
+## 16. Publishing on GitHub
 
-When you're happy with the site:
+The project is published:
 
-1. Create a GitHub repo named `tiger-portfolio-automation` and push this folder to it.
-2. In the repo, go to **Settings > Pages**, choose **Deploy from a branch**, branch `main`, folder `/docs`.
-3. The site goes live at `https://scottynice12.github.io/tiger-portfolio-automation/`.
-4. `.github/workflows/daily.yml` then rebuilds it **every day at 12:00 UTC**, plus whenever you push
-   changes to `onlinegdb/` or `config/`. That gives you the daily GitHub refresh without running anything.
+- **Repo:** https://github.com/scottynice12/tiger-portfolio-automation (public)
+- **Live site:** https://scottynice12.github.io/tiger-portfolio-automation/ (GitHub Pages, served from `docs/`)
+- **Daily refresh:** `.github/workflows/daily.yml` rebuilds the site **every day at 12:00 UTC**, and
+  whenever you push changes to `onlinegdb/` or `config/`. It re-reads your GitHub repos and commits
+  the refreshed site, with nothing running on your computer.
 
-After publishing, your Sunday routine gains one step: after the sync, push the new projects so the
-live site gets them:
+### What gets published
+
+- Only the OnlineGDB projects the site **lists** (currently 23). Beginner labs and hidden projects
+  (like Noah) stay on your computer. Each build writes that list into `.gitignore` automatically.
+  Change it with `publishOnlinegdb` in `config/profile.json`: `"listed"` (default), `"all"` or `"none"`.
+- **No course labels.** Course codes and textbook section numbers are stripped from titles, and each
+  project's original OnlineGDB name is stored only as a scrambled fingerprint (`sourceKey`).
+- Commits use your private GitHub no-reply address, not your personal email.
+
+### Your Sunday routine, now that it's live
+
+After the sync imports new work, push it so the live site gets it:
 ```powershell
-git add onlinegdb data docs; git commit -m "Weekly OnlineGDB sync"; git push
+git pull; git add -A; git commit -m "Weekly OnlineGDB sync"; git push
 ```
+`git pull` first, because the daily GitHub refresh also makes commits. The push triggers a rebuild,
+and the live site updates about a minute later.
+
+> The bookmark, the watcher and the Sunday task are local tools: they run on your computer and feed the repo.
 
 > Local-only tools (the bookmark, the watcher and the Sunday task) keep working exactly the same.
 > They run on your computer and feed the repo.
