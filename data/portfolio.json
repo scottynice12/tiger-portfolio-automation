@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T23:41:42.814Z",
+  "generatedAt": "2026-12-06T23:42:52.618Z",
   "week": "2026-W49",
   "profile": {
     "name": "Scott Tran",
@@ -68,7 +68,7 @@
       "name": "Game & Interactive Development"
     }
   ],
-  "spotlight": "gdb:rest-api",
+  "spotlight": "gdb:amazon-locker-management-system-python",
   "featured": [
     {
       "id": "gdb:amazon-locker-management-system-python",
@@ -369,6 +369,124 @@
       "fit": 9.2
     },
     {
+      "id": "gh:tiger-portfolio-automation",
+      "source": "github",
+      "title": "Tiger Portfolio Automation",
+      "repo": "tiger-portfolio-automation",
+      "url": "https://github.com/scottynice12/tiger-portfolio-automation",
+      "homepage": "https://scottynice12.github.io/tiger-portfolio-automation/",
+      "language": "Java",
+      "languages": [
+        "Java",
+        "JavaScript",
+        "Python",
+        "C++"
+      ],
+      "summary": "Self-updating developer portfolio: pulls GitHub and OnlineGDB work, detects the skills in each project, and rotates featured projects weekly by industry demand.",
+      "hasDescription": true,
+      "skills": [
+        {
+          "name": "Classes & Objects",
+          "category": "OOP & Design"
+        },
+        {
+          "name": "Polymorphism",
+          "category": "OOP & Design"
+        },
+        {
+          "name": "Abstraction & Interfaces",
+          "category": "OOP & Design"
+        },
+        {
+          "name": "Hash Maps",
+          "category": "Data Structures & Algorithms"
+        },
+        {
+          "name": "Stacks & Queues",
+          "category": "Data Structures & Algorithms"
+        },
+        {
+          "name": "Linked Structures",
+          "category": "Data Structures & Algorithms"
+        },
+        {
+          "name": "Sorting & Searching",
+          "category": "Data Structures & Algorithms"
+        },
+        {
+          "name": "String Manipulation",
+          "category": "Data Structures & Algorithms"
+        },
+        {
+          "name": "2D Arrays / Grids",
+          "category": "Data Structures & Algorithms"
+        },
+        {
+          "name": "Smart Pointers",
+          "category": "Language Features"
+        },
+        {
+          "name": "File I/O",
+          "category": "Language Features"
+        },
+        {
+          "name": "Concurrency",
+          "category": "Language Features"
+        },
+        {
+          "name": "Exception Handling",
+          "category": "Language Features"
+        },
+        {
+          "name": "Node.js",
+          "category": "Frameworks & Tools"
+        },
+        {
+          "name": "SQL / Databases",
+          "category": "Frameworks & Tools"
+        },
+        {
+          "name": "REST APIs",
+          "category": "Frameworks & Tools"
+        },
+        {
+          "name": "LLM Integration",
+          "category": "Frameworks & Tools"
+        },
+        {
+          "name": "HTML / CSS / JavaScript",
+          "category": "Frameworks & Tools"
+        },
+        {
+          "name": "Input Validation",
+          "category": "Engineering Practices"
+        },
+        {
+          "name": "Menu-Driven CLI",
+          "category": "Engineering Practices"
+        },
+        {
+          "name": "Testing",
+          "category": "Engineering Practices"
+        },
+        {
+          "name": "Randomization / Simulation",
+          "category": "Engineering Practices"
+        },
+        {
+          "name": "GitHub Actions",
+          "category": "Engineering Practices"
+        }
+      ],
+      "proof": "Shows the developer integrates large language models into a working product, uses polymorphism so new types plug in without rewriting callers and works with relational databases.",
+      "level": "Advanced",
+      "loc": 434,
+      "stars": 0,
+      "updatedAt": "2026-12-06T23:42:39Z",
+      "createdAt": "2026-12-06T23:42:33Z",
+      "fit": 8.5
+    },
+    {
       "id": "gh:git-request-triage",
       "source": "github",
       "title": "Git Request Triage",
@@ -418,81 +536,9 @@
       "updatedAt": "2026-10-13T21:07:39Z",
       "createdAt": "2026-10-13T19:51:44Z",
       "fit": 8.9
-    },
-    {
-      "id": "gh:Nasa-picture-of-the-day",
-      "source": "github",
-      "title": "Nasa Picture Of The Day",
-      "repo": "Nasa-picture-of-the-day",
-      "url": "https://github.com/scottynice12/Nasa-picture-of-the-day",
-      "homepage": "https://scottynice12.github.io/Nasa-picture-of-the-day/",
-      "language": "Python",
-      "languages": [
-        "Python"
-      ],
-      "summary": " NASA APOD Flask Service-A backend web service built with Python and Flask that integrates with the NASA Astronomy Picture of the Day (APOD) API. This application fetches daily space data and serves it as structured JSON or as a direct image stream.Tech Used: Python, Flask, Requests, NASA API, JSON",
-      "hasDescription": true,
-      "skills": [
-        {
-          "name": "Flask",
-          "category": "Frameworks & Tools"
-        },
-        {
-          "name": "REST APIs",
-          "category": "Frameworks & Tools"
-        }
-      ],
-      "proof": "Shows the developer builds Python web services with Flask and builds or consumes web APIs.",
-      "level": "Foundations",
-      "loc": 22,
-      "stars": 1,
-      "updatedAt": "2026-05-10T08:17:38Z",
-      "createdAt": "2026-05-10T08:05:47Z",
-      "fit": 11
     }
   ],
   "fresh": [
-    {
-      "id": "gdb:triangle-area-comparison-classes",
-      "source": "onlinegdb",
-      "title": "Triangle Area Comparison (Classes)",
-      "url": "",
-      "language": "Java",
-      "languages": [
-        "Java"
-      ],
-      "summary": "Given class Triangle (in file Triangle.java), complete main() to read and set the base and height of triangle1 and of triangle2, determine which triangle's area is smaller, and output that triangle's info, making use of Triangle's relevant methods. Ex: If the input is: 3.0 4.0 4.0 5.0 where 3.0 is triangle1's base, 4.0",
-      "hasDescription": true,
-      "skills": [
-        {
-          "name": "Classes & Objects",
-          "category": "OOP & Design"
-        },
-        {
-          "name": "Encapsulation",
-          "category": "OOP & Design"
-        }
-      ],
-      "proof": "Shows the developer protects object state behind a clean public interface.",
-      "level": "Foundations",
-      "loc": 18,
-      "classes": [
-        "Triangle"
-      ],
-      "files": [
-        "Triangle.java"
-      ],
-      "preview": {
-        "file": "Triangle.java",
-        "code": "public class Triangle {\n   private double base;\n   private double height;\n\n   public void setBase(double b) {\n      base = b;\n   }\n\n   public void setHeight(double h) {\n      height = h;\n   }\n\n   public double getArea() {\n      return 0.5 * base * height;\n   }\n\n   public void printInfo() {\n      System.out.printf(\"Base: %.2f%n\", base);\n      System.out.printf(\"Height: %.2f%n\", height);\n      System.out.printf(\"Area: %.2f%n\", getArea());\n   }\n}\n"
-      },
-      "updatedAt": "2026-12-06T23:39:36.568Z",
-      "createdAt": "2026-12-06T22:58:31.303Z",
-      "baseline": false,
-      "described": false,
-      "sourceKey": "e1a583becb06ae61",
-      "example": false
-    },
     {
       "id": "gdb:donor-acquisition-loyalty-analysis",
       "source": "onlinegdb",
@@ -541,6 +587,131 @@
     }
   ],
   "all": [
+    {
+      "id": "gh:tiger-portfolio-automation",
+      "source": "github",
+      "title": "Tiger Portfolio Automation",
+      "repo": "tiger-portfolio-automation",
+      "url": "https://github.com/scottynice12/tiger-portfolio-automation",
+      "homepage": "https://scottynice12.github.io/tiger-portfolio-automation/",
+      "language": "Java",
+      "languages": [
+        "Java",
+        "JavaScript",
+        "Python",
+        "C++"
+      ],
+      "summary": "Self-updating developer portfolio: pulls GitHub and OnlineGDB work, detects the skills in each project, and rotates featured projects weekly by industry demand.",
+      "hasDescription": true,
+      "skills": [
+        {
+          "name": "Classes & Objects",
+          "category": "OOP & Design"
+        },
+        {
+          "name": "Polymorphism",
+          "category": "OOP & Design"
+        },
+        {
+          "name": "Abstraction & Interfaces",
+          "category": "OOP & Design"
+        },
+        {
+          "name": "Hash Maps",
+          "category": "Data Structures & Algorithms"
+        },
+        {
+          "name": "Stacks & Queues",
+          "category": "Data Structures & Algorithms"
+        },
+        {
+          "name": "Linked Structures",
+          "category": "Data Structures & Algorithms"
+        },
+        {
+          "name": "Sorting & Searching",
+          "category": "Data Structures & Algorithms"
+        },
+        {
+          "name": "String Manipulation",
+          "category": "Data Structures & Algorithms"
+        },
+        {
+          "name": "2D Arrays / Grids",
+          "category": "Data Structures & Algorithms"
+        },
+        {
+          "name": "Smart Pointers",
+          "category": "Language Features"
+        },
+        {
+          "name": "File I/O",
+          "category": "Language Features"
+        },
+        {
+          "name": "Concurrency",
+          "category": "Language Features"
+        },
+        {
+          "name": "Exception Handling",
+          "category": "Language Features"
+        },
+        {
+          "name": "Node.js",
+          "category": "Frameworks & Tools"
+        },
+        {
+          "name": "SQL / Databases",
+          "category": "Frameworks & Tools"
+        },
+        {
+          "name": "REST APIs",
+          "category": "Frameworks & Tools"
+        },
+        {
+          "name": "LLM Integration",
+          "category": "Frameworks & Tools"
+        },
+        {
+          "name": "HTML / CSS / JavaScript",
+          "category": "Frameworks & Tools"
+        },
+        {
+          "name": "Input Validation",
+          "category": "Engineering Practices"
+        },
+        {
+          "name": "Menu-Driven CLI",
+          "category": "Engineering Practices"
+        },
+        {
+          "name": "Testing",
+          "category": "Engineering Practices"
+        },
+        {
+          "name": "Randomization / Simulation",
+          "category": "Engineering Practices"
+        },
+        {
+          "name": "GitHub Actions",
+          "category": "Engineering Practices"
+        }
+      ],
+      "proof": "Shows the developer integrates large language models into a working product, uses polymorphism so new types plug in without rewriting callers and works with relational databases.",
+      "level": "Advanced",
+      "loc": 434,
+      "stars": 0,
+      "updatedAt": "2026-12-06T23:42:39Z",
+      "createdAt": "2026-12-06T23:42:33Z",
+      "tracks": [
+        "ai-apps",
+        "backend",
+        "oop-systems",
+        "data-automation",
+        "fullstack",
+        "devops-cloud"
+      ]
+    },
     {
       "id": "gdb:donor-acquisition-loyalty-analysis",
       "source": "onlinegdb",
@@ -2955,8 +3126,8 @@
       "languages": [
         "Java"
       ],
-      "summary": "A 57-line Java program built around  Inventory, InventoryNode classes, using classes & objects, abstraction & interfaces, encapsulation.",
-      "hasDescription": false,
+      "summary": "Given main() in the Inventory class, define an insertAtFront() method in the InventoryNode class that inserts items at the front of a linked list (after the dummy head node). Ex. If the input is: 4 plates 100 spoons 200 cups 150 forks 200 the output is: 200 forks 150 cups 200 spoons 100 plates",
+      "hasDescription": true,
       "skills": [
         {
           "name": "Classes & Objects",
@@ -2987,8 +3158,8 @@
         "InventoryNode.java"
       ],
       "preview": {
-        "file": "InventoryNode.java",
-        "code": "public class InventoryNode {\n   private String item; \n   private int numberOfItems;\n   private InventoryNode nextNodeRef; // Reference to the next node                                   \n\n   public InventoryNode() {\n      item = \"\";\n      numberOfItems = 0;\n      nextNodeRef = null;\n   }\n\n   // Constructor                                                                                     \n   public InventoryNode(String itemInit, int numberOfItemsInit) {\n      this.item = itemInit;\n      this.numberOfItems = numberOfItemsInit;\n      this.nextNodeRef = null;\n   }\n\n   // Constructor                                                                                     \n   public InventoryNode(String itemInit, int numberOfItemsInit, InventoryNode nextLoc) {\n      this.item = itemInit;\n      this.numberOfItems = numberOfItemsInit;\n      this.nextNodeRef = nextLoc;\n   }\n\n   // TODO: Define an insertAtFront() method that inserts a node at the \n   public void insertAtFront(InventoryNode headNode, InventoryNode currNode) {\n   //        front of the linked list (after the dummy head node)\n   currNode.nextNodeRef = headNode.nextNodeRef;\n    headNode.nextNodeRef = currNode;\n}\n\n   // Get location pointed by nextNodeRef                                                             \n   public InventoryNode getNext() {\n      return this.nextNodeRef;\n   }\n   \n   // Print node data\n   public void printNodeData() {\n      System.out.println(this.numberOfItems + \" \" + this.item);"
+        "file": "Inventory.java",
+        "code": "class that inserts items at the front of a linked list (after the dummy head node).\n\nEx. If the input is:\n\n4\nplates 100\nspoons 200\ncups 150\nforks 200\nthe output is:\n\n200 forks\n150 cups\n200 spoons\n100 plates\n*******************************************************************************/\nimport java.util.Scanner;\n\npublic class Inventory {\n   public static void main (String[] args) {\n      Scanner scnr = new Scanner(System.in);\n       \n      InventoryNode headNode;                                              \n      InventoryNode currNode;\n      InventoryNode lastNode;\n\n      String item;\n      int numberOfItems;\n      int i;\n\n      // Front of nodes list                                                                         \n      headNode = new InventoryNode();\n      lastNode = headNode;\n\n      int input = scnr.nextInt();\n\n      for(i = 0; i < input; i++ ) {\n         item = scnr.next();\n         numberOfItems = scnr.nextInt();\n         currNode = new InventoryNode(item, numberOfItems);"
       },
       "updatedAt": null,
       "createdAt": null,
@@ -3459,6 +3630,7 @@
       "name": "Classes & Objects",
       "category": "OOP & Design",
       "projects": [
+        "gh:tiger-portfolio-automation",
         "gh:ats-pulse",
         "gh:Project-Vought-Cpp",
         "gh:Log-Processing-Language-Alerting-Pipeline",
@@ -3535,6 +3707,7 @@
       "name": "Abstraction & Interfaces",
       "category": "OOP & Design",
       "projects": [
+        "gh:tiger-portfolio-automation",
         "gh:ats-pulse",
         "gh:Student-Wellness-Website",
         "gh:Log-Processing-Language-Alerting-Pipeline",
@@ -3565,6 +3738,7 @@
       "name": "Exception Handling",
       "category": "Language Features",
       "projects": [
+        "gh:tiger-portfolio-automation",
         "gh:ats-pulse",
         "gh:Student-Wellness-Website",
         "gh:Log-Processing-Language-Alerting-Pipeline",
@@ -3605,6 +3779,26 @@
       ]
     },
     {
+      "name": "REST APIs",
+      "category": "Frameworks & Tools",
+      "projects": [
+        "gh:tiger-portfolio-automation",
+        "gh:ats-pulse",
+        "gh:Log-Processing-Language-Alerting-Pipeline",
+        "gh:SilentExpresser",
+        "gh:Ai-Voice-Agent",
+        "gh:The-Autonomous-Content-Curator-Summarizer",
+        "gh:git-request-triage",
+        "gh:Pacxon-Batman",
+        "gh:The-Anachronistic-Ecologist-API",
+        "gh:Stacy-GF",
+        "gh:Pho-Finder-CLI",
+        "gh:Nasa-picture-of-the-day",
+        "gh:movie-finder",
+        "gh:Squirrel-BATMAN-Gotham-Protector---Complete-Game"
+      ]
+    },
+    {
       "name": "Inheritance",
       "category": "OOP & Design",
       "projects": [
@@ -3621,25 +3815,6 @@
         "gdb:grocery-list-editor-with-undo-stack",
         "gdb:pet-cat-classes",
         "gdb:plant-information-arraylist"
-      ]
-    },
-    {
-      "name": "REST APIs",
-      "category": "Frameworks & Tools",
-      "projects": [
-        "gh:ats-pulse",
-        "gh:Log-Processing-Language-Alerting-Pipeline",
-        "gh:SilentExpresser",
-        "gh:Ai-Voice-Agent",
-        "gh:The-Autonomous-Content-Curator-Summarizer",
-        "gh:git-request-triage",
-        "gh:Pacxon-Batman",
-        "gh:The-Anachronistic-Ecologist-API",
-        "gh:Stacy-GF",
-        "gh:Pho-Finder-CLI",
-        "gh:Nasa-picture-of-the-day",
-        "gh:movie-finder",
-        "gh:Squirrel-BATMAN-Gotham-Protector---Complete-Game"
       ]
     },
     {
@@ -3680,6 +3855,7 @@
       "name": "Polymorphism",
       "category": "OOP & Design",
       "projects": [
+        "gh:tiger-portfolio-automation",
         "gh:velxio-arduino-claw-machine",
         "gh:ArcadeGame",
         "gdb:book-information-overriding-member-methods",
@@ -3695,6 +3871,7 @@
       "name": "LLM Integration",
       "category": "Frameworks & Tools",
       "projects": [
+        "gh:tiger-portfolio-automation",
         "gh:ats-pulse",
         "gh:Ai-Voice-Agent",
         "gh:The-Autonomous-Content-Curator-Summarizer",
@@ -3706,9 +3883,25 @@
       ]
     },
     {
+      "name": "Menu-Driven CLI",
+      "category": "Engineering Practices",
+      "projects": [
+        "gh:tiger-portfolio-automation",
+        "gh:Log-Processing-Language-Alerting-Pipeline",
+        "gh:Personal-Finance-Expense-Tracker",
+        "gh:The-Anachronistic-Ecologist-API",
+        "gh:Stacy-GF",
+        "gh:Plastic-Man-Game",
+        "gh:movie-finder",
+        "gdb:c-student-database",
+        "gdb:lucky-7-dice-roll"
+      ]
+    },
+    {
       "name": "Randomization / Simulation",
       "category": "Engineering Practices",
       "projects": [
+        "gh:tiger-portfolio-automation",
         "gh:Student-Wellness-Website",
         "gh:Ai-Voice-Agent",
         "gh:ArcadeGame",
@@ -3720,17 +3913,17 @@
       ]
     },
     {
-      "name": "Menu-Driven CLI",
-      "category": "Engineering Practices",
+      "name": "String Manipulation",
+      "category": "Data Structures & Algorithms",
       "projects": [
-        "gh:Log-Processing-Language-Alerting-Pipeline",
-        "gh:Personal-Finance-Expense-Tracker",
-        "gh:The-Anachronistic-Ecologist-API",
-        "gh:Stacy-GF",
-        "gh:Plastic-Man-Game",
-        "gh:movie-finder",
-        "gdb:c-student-database",
-        "gdb:lucky-7-dice-roll"
+        "gh:tiger-portfolio-automation",
+        "gdb:amazon-locker-management-system-python",
+        "gdb:bst-validity-checker",
+        "gdb:graph-representations",
+        "gdb:grocery-list-editor-with-undo-stack",
+        "gdb:online-shopping-cart-part-2",
+        "gdb:rest-api",
+        "gdb:sorted-number-list-linked-lists"
       ]
     },
     {
@@ -3748,6 +3941,58 @@
       ]
     },
     {
+      "name": "Sorting & Searching",
+      "category": "Data Structures & Algorithms",
+      "projects": [
+        "gh:tiger-portfolio-automation",
+        "gh:ats-pulse",
+        "gh:Student-Wellness-Website",
+        "gh:World-Cup-Predictor",
+        "gdb:amazon-locker-management-system-python",
+        "gdb:min-max-median-generic-methods",
+        "gdb:students-generic-class"
+      ]
+    },
+    {
+      "name": "Concurrency",
+      "category": "Language Features",
+      "projects": [
+        "gh:tiger-portfolio-automation",
+        "gh:ats-pulse",
+        "gh:Ai-Voice-Agent",
+        "gh:The-Autonomous-Content-Curator-Summarizer",
+        "gh:git-request-triage",
+        "gh:World-Cup-Predictor",
+        "gh:Stacy-GF"
+      ]
+    },
+    {
+      "name": "SQL / Databases",
+      "category": "Frameworks & Tools",
+      "projects": [
+        "gh:tiger-portfolio-automation",
+        "gh:ats-pulse",
+        "gh:Student-Wellness-Website",
+        "gh:Log-Processing-Language-Alerting-Pipeline",
+        "gh:Stacy-GF",
+        "gh:Ralph-The-Nice-Guy",
+        "gdb:donor-acquisition-loyalty-analysis"
+      ]
+    },
+    {
+      "name": "HTML / CSS / JavaScript",
+      "category": "Frameworks & Tools",
+      "projects": [
+        "gh:tiger-portfolio-automation",
+        "gh:Student-Wellness-Website",
+        "gh:The-Autonomous-Content-Curator-Summarizer",
+        "gh:Pacxon-Batman",
+        "gh:Snake-Game",
+        "gh:Steelers-football",
+        "gh:Squirrel-BATMAN-Gotham-Protector---Complete-Game"
+      ]
+    },
+    {
       "name": "Lambdas",
       "category": "Language Features",
       "projects": [
@@ -3761,70 +4006,10 @@
       ]
     },
     {
-      "name": "String Manipulation",
-      "category": "Data Structures & Algorithms",
-      "projects": [
-        "gdb:amazon-locker-management-system-python",
-        "gdb:bst-validity-checker",
-        "gdb:graph-representations",
-        "gdb:grocery-list-editor-with-undo-stack",
-        "gdb:online-shopping-cart-part-2",
-        "gdb:rest-api",
-        "gdb:sorted-number-list-linked-lists"
-      ]
-    },
-    {
-      "name": "Sorting & Searching",
-      "category": "Data Structures & Algorithms",
-      "projects": [
-        "gh:ats-pulse",
-        "gh:Student-Wellness-Website",
-        "gh:World-Cup-Predictor",
-        "gdb:amazon-locker-management-system-python",
-        "gdb:min-max-median-generic-methods",
-        "gdb:students-generic-class"
-      ]
-    },
-    {
-      "name": "Concurrency",
-      "category": "Language Features",
-      "projects": [
-        "gh:ats-pulse",
-        "gh:Ai-Voice-Agent",
-        "gh:The-Autonomous-Content-Curator-Summarizer",
-        "gh:git-request-triage",
-        "gh:World-Cup-Predictor",
-        "gh:Stacy-GF"
-      ]
-    },
-    {
-      "name": "SQL / Databases",
-      "category": "Frameworks & Tools",
-      "projects": [
-        "gh:ats-pulse",
-        "gh:Student-Wellness-Website",
-        "gh:Log-Processing-Language-Alerting-Pipeline",
-        "gh:Stacy-GF",
-        "gh:Ralph-The-Nice-Guy",
-        "gdb:donor-acquisition-loyalty-analysis"
-      ]
-    },
-    {
-      "name": "HTML / CSS / JavaScript",
-      "category": "Frameworks & Tools",
-      "projects": [
-        "gh:Student-Wellness-Website",
-        "gh:The-Autonomous-Content-Curator-Summarizer",
-        "gh:Pacxon-Batman",
-        "gh:Snake-Game",
-        "gh:Steelers-football",
-        "gh:Squirrel-BATMAN-Gotham-Protector---Complete-Game"
-      ]
-    },
-    {
       "name": "Hash Maps",
       "category": "Data Structures & Algorithms",
       "projects": [
+        "gh:tiger-portfolio-automation",
         "gh:Log-Processing-Language-Alerting-Pipeline",
         "gh:Personal-Finance-Expense-Tracker",
         "gh:Ralph-The-Nice-Guy",
@@ -3836,10 +4021,41 @@
       "name": "File I/O",
       "category": "Language Features",
       "projects": [
+        "gh:tiger-portfolio-automation",
         "gh:Log-Processing-Language-Alerting-Pipeline",
         "gh:NCAA-athletic-recruitment-and-school-sports-news-",
         "gh:Personal-Finance-Expense-Tracker",
         "gh:Ralph-The-Nice-Guy"
+      ]
+    },
+    {
+      "name": "Linked Structures",
+      "category": "Data Structures & Algorithms",
+      "projects": [
+        "gh:tiger-portfolio-automation",
+        "gdb:bst-validity-checker",
+        "gdb:linked-list-random-node-java",
+        "gdb:sorted-number-list-linked-lists"
+      ]
+    },
+    {
+      "name": "Input Validation",
+      "category": "Engineering Practices",
+      "projects": [
+        "gh:tiger-portfolio-automation",
+        "gh:Personal-Finance-Expense-Tracker",
+        "gh:SGC3.0",
+        "gdb:amazon-locker-management-system-python"
+      ]
+    },
+    {
+      "name": "GitHub Actions",
+      "category": "Engineering Practices",
+      "projects": [
+        "gh:tiger-portfolio-automation",
+        "gh:Project-Vought-Cpp",
+        "gh:NCAA-athletic-recruitment-and-school-sports-news-",
+        "gh:The-Autonomous-Content-Curator-Summarizer"
       ]
     },
     {
@@ -3853,11 +4069,20 @@
       ]
     },
     {
-      "name": "GitHub Actions",
-      "category": "Engineering Practices",
+      "name": "2D Arrays / Grids",
+      "category": "Data Structures & Algorithms",
       "projects": [
+        "gh:tiger-portfolio-automation",
         "gh:Project-Vought-Cpp",
-        "gh:NCAA-athletic-recruitment-and-school-sports-news-",
+        "gh:SGC3.0"
+      ]
+    },
+    {
+      "name": "Node.js",
+      "category": "Frameworks & Tools",
+      "projects": [
+        "gh:tiger-portfolio-automation",
+        "gh:Ai-Voice-Agent",
         "gh:The-Autonomous-Content-Curator-Summarizer"
       ]
     },
@@ -3871,21 +4096,27 @@
       ]
     },
     {
-      "name": "Input Validation",
-      "category": "Engineering Practices",
+      "name": "Stacks & Queues",
+      "category": "Data Structures & Algorithms",
       "projects": [
-        "gh:Personal-Finance-Expense-Tracker",
-        "gh:SGC3.0",
-        "gdb:amazon-locker-management-system-python"
+        "gh:tiger-portfolio-automation",
+        "gdb:grocery-list-editor-with-undo-stack"
       ]
     },
     {
-      "name": "Linked Structures",
-      "category": "Data Structures & Algorithms",
+      "name": "Smart Pointers",
+      "category": "Language Features",
       "projects": [
-        "gdb:bst-validity-checker",
-        "gdb:linked-list-random-node-java",
-        "gdb:sorted-number-list-linked-lists"
+        "gh:tiger-portfolio-automation",
+        "gh:ArcadeGame"
+      ]
+    },
+    {
+      "name": "Testing",
+      "category": "Engineering Practices",
+      "projects": [
+        "gh:tiger-portfolio-automation",
+        "gh:Project-Vought-Cpp"
       ]
     },
     {
@@ -3905,14 +4136,6 @@
       ]
     },
     {
-      "name": "2D Arrays / Grids",
-      "category": "Data Structures & Algorithms",
-      "projects": [
-        "gh:Project-Vought-Cpp",
-        "gh:SGC3.0"
-      ]
-    },
-    {
       "name": "Pointers & Memory",
       "category": "Language Features",
       "projects": [
@@ -3926,14 +4149,6 @@
       "projects": [
         "gh:velxio-arduino-claw-machine",
         "gh:SilentExpresser"
-      ]
-    },
-    {
-      "name": "Node.js",
-      "category": "Frameworks & Tools",
-      "projects": [
-        "gh:Ai-Voice-Agent",
-        "gh:The-Autonomous-Content-Curator-Summarizer"
       ]
     },
     {
@@ -3959,13 +4174,6 @@
       ]
     },
     {
-      "name": "Testing",
-      "category": "Engineering Practices",
-      "projects": [
-        "gh:Project-Vought-Cpp"
-      ]
-    },
-    {
       "name": "Structs",
       "category": "Language Features",
       "projects": [
@@ -3977,13 +4185,6 @@
       "category": "Frameworks & Tools",
       "projects": [
         "gh:Ai-Voice-Agent"
-      ]
-    },
-    {
-      "name": "Smart Pointers",
-      "category": "Language Features",
-      "projects": [
-        "gh:ArcadeGame"
       ]
     },
     {
@@ -4019,13 +4220,6 @@
       "category": "SQL & Data",
       "projects": [
         "gdb:donor-acquisition-loyalty-analysis"
-      ]
-    },
-    {
-      "name": "Stacks & Queues",
-      "category": "Data Structures & Algorithms",
-      "projects": [
-        "gdb:grocery-list-editor-with-undo-stack"
       ]
     }
   ]

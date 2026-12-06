@@ -1415,5 +1415,125 @@
    "updatedAt": "2026-04-16T00:43:00Z",
    "createdAt": "2026-04-13T01:55:00Z"
   }
+ },
+ "tiger-portfolio-automation": {
+  "pushedAt": "2026-12-06T23:42:39Z",
+  "project": {
+   "id": "gh:tiger-portfolio-automation",
+   "source": "github",
+   "title": "Tiger Portfolio Automation",
+   "repo": "tiger-portfolio-automation",
+   "url": "https://github.com/scottynice12/tiger-portfolio-automation",
+   "homepage": "https://scottynice12.github.io/tiger-portfolio-automation/",
+   "language": "Java",
+   "languages": [
+    "Java",
+    "JavaScript",
+    "Python",
+    "C++"
+   ],
+   "summary": "Self-updating developer portfolio: pulls GitHub and OnlineGDB work, detects the skills in each project, and rotates featured projects weekly by industry demand.",
+   "hasDescription": true,
+   "skills": [
+    {
+     "name": "Classes & Objects",
+     "category": "OOP & Design"
+    },
+    {
+     "name": "Polymorphism",
+     "category": "OOP & Design"
+    },
+    {
+     "name": "Abstraction & Interfaces",
+     "category": "OOP & Design"
+    },
+    {
+     "name": "Hash Maps",
+     "category": "Data Structures & Algorithms"
+    },
+    {
+     "name": "Stacks & Queues",
+     "category": "Data Structures & Algorithms"
+    },
+    {
+     "name": "Linked Structures",
+     "category": "Data Structures & Algorithms"
+    },
+    {
+     "name": "Sorting & Searching",
+     "category": "Data Structures & Algorithms"
+    },
+    {
+     "name": "String Manipulation",
+     "category": "Data Structures & Algorithms"
+    },
+    {
+     "name": "2D Arrays / Grids",
+     "category": "Data Structures & Algorithms"
+    },
+    {
+     "name": "Smart Pointers",
+     "category": "Language Features"
+    },
+    {
+     "name": "File I/O",
+     "category": "Language Features"
+    },
+    {
+     "name": "Concurrency",
+     "category": "Language Features"
+    },
+    {
+     "name": "Exception Handling",
+     "category": "Language Features"
+    },
+    {
+     "name": "Node.js",
+     "category": "Frameworks & Tools"
+    },
+    {
+     "name": "SQL / Databases",
+     "category": "Frameworks & Tools"
+    },
+    {
+     "name": "REST APIs",
+     "category": "Frameworks & Tools"
+    },
+    {
+     "name": "LLM Integration",
+     "category": "Frameworks & Tools"
+    },
+    {
+     "name": "HTML / CSS / JavaScript",
+     "category": "Frameworks & Tools"
+    },
+    {
+     "name": "Input Validation",
+     "category": "Engineering Practices"
+    },
+    {
+     "name": "Menu-Driven CLI",
+     "category": "Engineering Practices"
+    },
+    {
+     "name": "Testing",
+     "category": "Engineering Practices"
+    },
+    {
+     "name": "Randomization / Simulation",
+     "category": "Engineering Practices"
+    },
+    {
+     "name": "GitHub Actions",
+     "category": "Engineering Practices"
+    }
+   ],
+   "proof": "Shows the developer integrates large language models into a working product, uses polymorphism so new types plug in without rewriting callers and works with relational databases.",
+   "level": "Advanced",
+   "loc": 434,
+   "stars": 0,
+   "updatedAt": "2026-12-06T23:42:39Z",
+   "createdAt": "2026-12-06T23:42:33Z"
+  }
  }
 }
