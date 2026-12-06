@@ -13,7 +13,7 @@ Built with Node.js and zero dependencies: no frameworks, no AI services, no buil
 ## What it does
 
 - **Collects my work automatically.** Public GitHub repos come from the GitHub REST API. OnlineGDB
-  projects (140+) come from a weekly export, and the system recognizes new and edited projects so
+  projects (140+) come from a weekly export, and the system recognizes new, edited and renamed projects so
   nothing is ever duplicated.
 - **Explains every project.** Rule-based analysis reads the source code and detects skills: object-oriented
   design (inheritance, polymorphism, interfaces, generics), data structures and algorithms (linked lists,
@@ -54,8 +54,10 @@ npm run sync         # import OnlineGDB's "Download All" zip from Downloads
 npm run weekly       # open OnlineGDB in Edge and auto-import the download
 ```
 
-A Windows scheduled task runs `npm run weekly` every Sunday at 7:00 PM, and a GitHub Action
-(`.github/workflows/daily.yml`) rebuilds the published site every day.
+A Windows scheduled task runs `npm run weekly` every Sunday at 7:00 PM: one click on OnlineGDB's
+"Download All", and new, edited and renamed projects are imported, the site is rebuilt, and the
+changes are committed and pushed to GitHub automatically. A GitHub Action (`.github/workflows/daily.yml`)
+also rebuilds the published site every day.
 
 **Full walkthrough, every command and every setting: [explanation.md](explanation.md).**
 

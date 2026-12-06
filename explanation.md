@@ -208,27 +208,42 @@ A Windows scheduled task named **Tiger Portfolio Automation weekly sync** runs b
    ```
    Tiger Portfolio Automation: weekly sync
    1. OnlineGDB "My Projects" is opening in Edge.
-   2. Click "Download All". That's it: this window imports it and rebuilds your portfolio.
+   2. Click "Download All". That's it: this window imports it, rebuilds your portfolio and pushes it to GitHub.
    ```
+   Before Edge opens, it quietly pulls the latest daily-refresh commits from GitHub.
 3. **You click "Download All"** on the My Projects page. That's your only step.
 4. Within a few seconds the window shows what changed, for example:
    ```
-   Synced onlinegdb_all_projects_2026-12-13_19_02_10.zip: 2 new, 1 updated, 139 unchanged
+   Synced onlinegdb_all_projects_2026-12-13_19_02_10.zip: 2 new, 1 updated, 1 renamed, 137 unchanged
      + Hash Map Word Counter (Java)
      + Stack Calculator
      ~ Graph Representations
+     > BST Validity Checker -> Binary Search Tree Validator
+   Pushing to GitHub...
+   Pushed. The live site updates in about a minute.
    ```
-   and the site rebuilds. Refresh http://localhost:4173 to see it.
+   The site rebuilds, the changes are **committed and pushed to GitHub automatically**, and the live
+   site updates a minute later. Refresh http://localhost:4173 to see it locally.
 5. The window **closes by itself after 30 minutes.** You can also close it any time.
 
 ### 7.2 What counts as new, updated or unchanged
 
 - **New:** a project name the system hasn't seen before.
 - **Updated:** a project you've seen before whose code changed. Your custom title and description are kept.
+- **Renamed:** a project you renamed on OnlineGDB. It keeps its place and takes the new name.
 - **Unchanged:** identical code. Nothing happens.
 
-Projects are recognized by their OnlineGDB name **and** by their code, so renaming a project on
-OnlineGDB or importing the same code twice never creates duplicates.
+Projects are recognized by their OnlineGDB name **and** by their code, so none of these create duplicates:
+
+- renaming a project,
+- editing a project,
+- **renaming and editing the same project in one week.** The sync notices the old name is gone from
+  the download and compares the new project's code with it. If most of the code matches, it's the
+  same project: the old copy is updated and renamed.
+- importing the same code twice.
+
+Only a project you rename **and** rewrite almost completely counts as new. Then the old copy stays
+too: delete its folder in `onlinegdb/projects/` if you don't want it.
 
 **Fresh from OnlineGDB:** projects added or edited in the last 14 days appear in that section of the site.
 (The very first sync, on December 6, 2026, imported 141 projects as a starting baseline, so those
@@ -266,6 +281,9 @@ right-click it, choose **Run**.
 | **You skipped several weeks** | Nothing is lost. The next Download All contains every project, so one sync catches up on everything. |
 | **Old zips piling up in Downloads** | Delete them whenever you like. The portfolio keeps its own copy of your code. |
 | **A project you don't want shown** | Add its OnlineGDB name to `onlinegdbExclude` (section 12). "Noah" is already there. |
+| **You edited a beginner-level project** | It's updated on your computer, but it stays in the practice count and isn't pushed, until it's Intermediate or above. |
+| **You're offline when it pushes** | The sync is saved in a local commit. Run `git push` when you're back online. |
+| **You don't want it to push** | Set `"autoPush": false` in `config/profile.json`, then push yourself (section 16). |
 
 ---
 
@@ -443,6 +461,8 @@ From top to bottom:
 | `exclude` | **GitHub** repos to hide. | your gift and card pages |
 | `onlinegdbExclude` | **OnlineGDB** projects to hide (their name on OnlineGDB). | `["Noah"]` |
 | `onlinegdbMinLevel` | Lowest OnlineGDB level listed: `Foundations`, `Intermediate` or `Advanced`. | `Intermediate` |
+| `publishOnlinegdb` | Which OnlineGDB projects go to GitHub: `listed`, `all` or `none` (section 16). | `listed` |
+| `autoPush` | Commit and push to GitHub automatically after a sync or watcher import. | `true` |
 | `pin` | GitHub repos (or project titles) always featured, whatever the week's focus. | none |
 | `overrides` | Replace a GitHub repo's title or description on the page. | Gotham Protector |
 
@@ -543,6 +563,7 @@ $root = (Get-Location).Path; Set-ScheduledTask -TaskName 'Tiger Portfolio Automa
 | A project shows up I don't want | GitHub: add it to `exclude`. OnlineGDB: add its name to `onlinegdbExclude`. Then `npm run build:fast`. |
 | A skill was detected wrongly | The rules are in `scripts/lib/analyze.mjs` (`CODE_RULES`, `SQL_RULES`, `TEXT_RULES`). Adjust the pattern, then rebuild. |
 | The Sunday task didn't run | Check Task Scheduler's **Last Run Result**. If the folder moved, re-point it (section 13). |
+| `Push failed` after a sync | Your sync is saved locally. Run `git pull`, then `git push`. If GitHub asks you to sign in, sign in once and future pushes work by themselves. |
 
 ---
 
@@ -564,7 +585,7 @@ All commands run inside the `tiger-portfolio-automation` folder.
 | `Start-ScheduledTask -TaskName 'Tiger Portfolio Automation weekly sync'` | Run the Sunday task now | Testing |
 
 **Your typical week:**
-1. **Sunday 7 PM:** Edge opens, you click **Download All**, done.
+1. **Sunday 7 PM:** Edge opens, you click **Download All**, done. It imports and pushes by itself.
 2. **After pushing GitHub work:** `$env:GITHUB_TOKEN = gh auth token; npm run build`.
 3. **To look at it:** `npm run serve`, then open http://localhost:4173.
 
@@ -591,14 +612,23 @@ The project is published:
 
 ### Your Sunday routine, now that it's live
 
-After the sync imports new work, push it so the live site gets it:
+**Nothing extra to do: the sync pushes by itself.** After `npm run weekly`, `npm run sync` or
+`npm run watch` imports something, it commits everything that changed (message like
+`OnlineGDB sync: 2 new, 1 updated, 0 renamed`) and pushes it. The push triggers a rebuild on
+GitHub, and the live site updates about a minute later.
+
+How it avoids clashing with the daily refresh, which also commits:
+
+1. The Sunday routine and `npm run sync` pull from GitHub **before** importing.
+2. If GitHub still got a new commit in the meantime, the push replays your commit on top of it,
+   keeping your newly built site files.
+3. If that fails too (rare), nothing is lost: the commit stays on your computer, and the window says so.
+
+To turn it off, set `"autoPush": false` in `config/profile.json` (or `$env:AUTO_PUSH = 0` for one run).
+Then push by hand:
 ```powershell
 git pull; git add -A; git commit -m "Weekly OnlineGDB sync"; git push
 ```
-`git pull` first, because the daily GitHub refresh also makes commits. The push triggers a rebuild,
-and the live site updates about a minute later.
 
-> The bookmark, the watcher and the Sunday task are local tools: they run on your computer and feed the repo.
-
-> Local-only tools (the bookmark, the watcher and the Sunday task) keep working exactly the same.
-> They run on your computer and feed the repo.
+> The bookmark, the watcher and the Sunday task run on your computer and feed the repo.
+> The bookmark only imports; the watcher and the Sunday task also push.

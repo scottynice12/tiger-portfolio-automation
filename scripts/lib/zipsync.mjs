@@ -4,7 +4,7 @@ import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
 import { LANG_BY_EXT } from './analyze.mjs';
-import { ingestFiles } from './ingest.mjs';
+import { ingestFiles, existingProjects, sourceKey } from './ingest.mjs';
 import { readZip } from './zipread.mjs';
 import { fileURLToPath } from 'node:url';
 
@@ -83,9 +83,13 @@ const STATE = path.join(path.dirname(fileURLToPath(import.meta.url)), '../../dat
 
 export function syncZip(zip, { exclude = [] } = {}) {
   const skip = new Set(exclude.map(s => s.trim().toLowerCase()));
-  const result = { added: [], updated: [], unchanged: 0, skipped: [] };
+  const result = { added: [], updated: [], renamed: [], unchanged: 0, skipped: [] };
   const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'ogdb-sync-'));
   const projects = listProjects(zip);
+  // Projects we have whose OnlineGDB name is not in this download were renamed (or deleted) on
+  // OnlineGDB. New names are compared with them by code, so a rename + edit updates the old copy.
+  const namesNow = new Set(projects.map(p => sourceKey(p.name)));
+  const renameCandidates = existingProjects().filter(p => p.meta.sourceKey && !namesNow.has(p.meta.sourceKey)).map(p => p.slug);
   // The first sync sets a baseline: everything in it is "already existing", not new this week.
   const baseline = !fs.existsSync(STATE);
   // OnlineGDB stamps every file with the export time, not the edit time. If all stamps are within
@@ -104,8 +108,9 @@ export function syncZip(zip, { exclude = [] } = {}) {
       const writtenAt = datesAreReal ? new Date(Math.max(...p.files.map(f => f.modified.getTime()))).toISOString() : undefined;
       try {
         const pretty = prettyProjectName(p.name);
-        const r = ingestFiles(paths, { sourceName: p.name, defaultTitle: isGenericName(pretty) ? titleFromClasses([...byName.values()].map(f => f.data.toString("utf8"))) : pretty, writtenAt, baseline });
+        const r = ingestFiles(paths, { sourceName: p.name, defaultTitle: isGenericName(pretty) ? titleFromClasses([...byName.values()].map(f => f.data.toString("utf8"))) : pretty, writtenAt, baseline, renameCandidates });
         if (r.unchanged) result.unchanged++;
+        else if (r.renamed) result.renamed.push(`${r.from} -> ${r.title}`);
         else (r.updated ? result.updated : result.added).push(r.title);
       } catch (e) { result.skipped.push(`${p.name} (${e.message})`); }
     });

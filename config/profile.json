@@ -5,24 +5,45 @@
   "links": {
     "github": "https://github.com/scottynice12"
   },
-
   "projectsPerWeek": 6,
   "freshDays": 14,
-
   "inboxDir": "~/Downloads",
-  "inboxExtensions": [".sql", ".cpp", ".cc", ".h", ".hpp", ".c", ".java", ".py", ".cs", ".js", ".ts", ".go", ".rs", ".kt"],
-
-  "exclude": [
-    "Enrique", "Naomi", "Axel", "Paris", "Cynthia", "Zair", "Krystal", "Jan",
-    "mothers-day-gift", "Fathers-Day", "England-Card-for-Bryan"
+  "inboxExtensions": [
+    ".sql",
+    ".cpp",
+    ".cc",
+    ".h",
+    ".hpp",
+    ".c",
+    ".java",
+    ".py",
+    ".cs",
+    ".js",
+    ".ts",
+    ".go",
+    ".rs",
+    ".kt"
   ],
-
-  "onlinegdbExclude": ["Noah"],
+  "exclude": [
+    "Enrique",
+    "Naomi",
+    "Axel",
+    "Paris",
+    "Cynthia",
+    "Zair",
+    "Krystal",
+    "Jan",
+    "mothers-day-gift",
+    "Fathers-Day",
+    "England-Card-for-Bryan"
+  ],
+  "onlinegdbExclude": [
+    "Noah"
+  ],
   "onlinegdbMinLevel": "Intermediate",
   "publishOnlinegdb": "listed",
-
+  "autoPush": true,
   "pin": [],
-
   "overrides": {
     "Squirrel-BATMAN-Gotham-Protector---Complete-Game": {
       "title": "Gotham Protector",
