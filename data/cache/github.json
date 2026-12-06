@@ -1,0 +1,1419 @@
+{
+ "ats-pulse": {
+  "pushedAt": "2026-12-06T20:47:39Z",
+  "project": {
+   "id": "gh:ats-pulse",
+   "source": "github",
+   "title": "Ats Pulse",
+   "repo": "ats-pulse",
+   "url": "https://github.com/scottynice12/ats-pulse",
+   "homepage": "https://ats-pulse.devs.li",
+   "language": "TypeScript",
+   "languages": [
+    "TypeScript",
+    "PLpgSQL",
+    "JavaScript",
+    "Python",
+    "CSS"
+   ],
+   "summary": "Recruiter tool that scores how well a fake resume matches a job post, like an ATS. Next.js + TypeScript front end, Supabase Postgres doing the scoring and privacy rules in SQL, and an optional Python + Gemini service for AI notes and a fake resume writer.",
+   "hasDescription": true,
+   "skills": [
+    {
+     "name": "Abstraction & Interfaces",
+     "category": "OOP & Design"
+    },
+    {
+     "name": "Classes & Objects",
+     "category": "OOP & Design"
+    },
+    {
+     "name": "Inheritance",
+     "category": "OOP & Design"
+    },
+    {
+     "name": "Sorting & Searching",
+     "category": "Data Structures & Algorithms"
+    },
+    {
+     "name": "Concurrency",
+     "category": "Language Features"
+    },
+    {
+     "name": "Exception Handling",
+     "category": "Language Features"
+    },
+    {
+     "name": "Lambdas",
+     "category": "Language Features"
+    },
+    {
+     "name": "FastAPI",
+     "category": "Frameworks & Tools"
+    },
+    {
+     "name": "Next.js",
+     "category": "Frameworks & Tools"
+    },
+    {
+     "name": "React",
+     "category": "Frameworks & Tools"
+    },
+    {
+     "name": "SQL / Databases",
+     "category": "Frameworks & Tools"
+    },
+    {
+     "name": "Supabase",
+     "category": "Frameworks & Tools"
+    },
+    {
+     "name": "REST APIs",
+     "category": "Frameworks & Tools"
+    },
+    {
+     "name": "LLM Integration",
+     "category": "Frameworks & Tools"
+    }
+   ],
+   "proof": "Shows the developer integrates large language models into a working product, builds class hierarchies so shared behavior lives in one place and designs and queries a real database.",
+   "level": "Advanced",
+   "loc": 545,
+   "stars": 0,
+   "updatedAt": "2026-12-06T20:47:39Z",
+   "createdAt": "2026-06-09T02:10:08Z"
+  }
+ },
+ "Student-Wellness-Website": {
+  "pushedAt": "2026-12-05T23:15:40Z",
+  "project": {
+   "id": "gh:Student-Wellness-Website",
+   "source": "github",
+   "title": "Student Wellness Website",
+   "repo": "Student-Wellness-Website",
+   "url": "https://github.com/scottynice12/Student-Wellness-Website",
+   "homepage": "https://studentwellness.devs.li/",
+   "language": "HTML",
+   "languages": [
+    "HTML",
+    "CSS",
+    "JavaScript"
+   ],
+   "summary": "A gentle, Scripture-rooted wellness hub for students — daily verses, breathing tools, and a private journal to steady your heart and mind.",
+   "hasDescription": true,
+   "skills": [
+    {
+     "name": "Abstraction & Interfaces",
+     "category": "OOP & Design"
+    },
+    {
+     "name": "Encapsulation",
+     "category": "OOP & Design"
+    },
+    {
+     "name": "Sorting & Searching",
+     "category": "Data Structures & Algorithms"
+    },
+    {
+     "name": "Exception Handling",
+     "category": "Language Features"
+    },
+    {
+     "name": "SQL / Databases",
+     "category": "Frameworks & Tools"
+    },
+    {
+     "name": "HTML / CSS / JavaScript",
+     "category": "Frameworks & Tools"
+    },
+    {
+     "name": "Randomization / Simulation",
+     "category": "Engineering Practices"
+    }
+   ],
+   "proof": "Shows the developer designs and queries a real database, separates what a component does from how it does it and protects object state behind a clean public interface.",
+   "level": "Intermediate",
+   "loc": 273,
+   "stars": 0,
+   "updatedAt": "2026-12-05T23:15:40Z",
+   "createdAt": "2026-10-18T06:55:33Z"
+  }
+ },
+ "Project-Vought-Cpp": {
+  "pushedAt": "2026-12-04T06:32:56Z",
+  "project": {
+   "id": "gh:Project-Vought-Cpp",
+   "source": "github",
+   "title": "Project Vought C++",
+   "repo": "Project-Vought-Cpp",
+   "url": "https://github.com/scottynice12/Project-Vought-Cpp",
+   "homepage": "",
+   "language": "C++",
+   "languages": [
+    "C++",
+    "CMake"
+   ],
+   "summary": "Automated C++ validation engine for Compound V profiles featuring an integrated cloud testing pipeline via GitHub Actions",
+   "hasDescription": true,
+   "skills": [
+    {
+     "name": "Classes & Objects",
+     "category": "OOP & Design"
+    },
+    {
+     "name": "2D Arrays / Grids",
+     "category": "Data Structures & Algorithms"
+    },
+    {
+     "name": "Testing",
+     "category": "Engineering Practices"
+    },
+    {
+     "name": "GitHub Actions",
+     "category": "Engineering Practices"
+    }
+   ],
+   "proof": "Shows the developer automates builds and checks with CI and backs code with tests or automated validation.",
+   "level": "Foundations",
+   "loc": 43,
+   "stars": 0,
+   "updatedAt": "2026-12-04T06:32:56Z",
+   "createdAt": "2026-05-28T06:27:28Z"
+  }
+ },
+ "Log-Processing-Language-Alerting-Pipeline": {
+  "pushedAt": "2026-12-04T05:40:00Z",
+  "project": {
+   "id": "gh:Log-Processing-Language-Alerting-Pipeline",
+   "source": "github",
+   "title": "Log Processing Language Alerting Pipeline",
+   "repo": "Log-Processing-Language-Alerting-Pipeline",
+   "url": "https://github.com/scottynice12/Log-Processing-Language-Alerting-Pipeline",
+   "homepage": "",
+   "language": "Java",
+   "languages": [
+    "Java"
+   ],
+   "summary": "I built a Java log-processing CLI that parses application logs by severity, extracts API latency metrics, deduplicates repeated errors with a HashMap, triggers threshold alerts, and exports incident reports",
+   "hasDescription": true,
+   "skills": [
+    {
+     "name": "Classes & Objects",
+     "category": "OOP & Design"
+    },
+    {
+     "name": "Abstraction & Interfaces",
+     "category": "OOP & Design"
+    },
+    {
+     "name": "Encapsulation",
+     "category": "OOP & Design"
+    },
+    {
+     "name": "Dynamic Arrays",
+     "category": "Data Structures & Algorithms"
+    },
+    {
+     "name": "Hash Maps",
+     "category": "Data Structures & Algorithms"
+    },
+    {
+     "name": "Exception Handling",
+     "category": "Language Features"
+    },
+    {
+     "name": "File I/O",
+     "category": "Language Features"
+    },
+    {
+     "name": "SQL / Databases",
+     "category": "Frameworks & Tools"
+    },
+    {
+     "name": "REST APIs",
+     "category": "Frameworks & Tools"
+    },
+    {
+     "name": "Menu-Driven CLI",
+     "category": "Engineering Practices"
+    }
+   ],
+   "proof": "Shows the developer designs and queries a real database, separates what a component does from how it does it and builds or consumes web APIs.",
+   "level": "Advanced",
+   "loc": 164,
+   "stars": 0,
+   "updatedAt": "2026-12-04T05:40:00Z",
+   "createdAt": "2026-06-05T04:40:45Z"
+  }
+ },
+ "NCAA-athletic-recruitment-and-school-sports-news-": {
+  "pushedAt": "2026-12-01T05:36:28Z",
+  "project": {
+   "id": "gh:NCAA-athletic-recruitment-and-school-sports-news-",
+   "source": "github",
+   "title": "NCAA Athletic Recruitment And School Sports News",
+   "repo": "NCAA-athletic-recruitment-and-school-sports-news-",
+   "url": "https://github.com/scottynice12/NCAA-athletic-recruitment-and-school-sports-news-",
+   "homepage": "",
+   "language": "Python",
+   "languages": [
+    "Python"
+   ],
+   "summary": "A python-driven workflow that tracks athletic recruits and sports media",
+   "hasDescription": true,
+   "skills": [
+    {
+     "name": "Exception Handling",
+     "category": "Language Features"
+    },
+    {
+     "name": "File I/O",
+     "category": "Language Features"
+    },
+    {
+     "name": "Web Scraping",
+     "category": "Frameworks & Tools"
+    },
+    {
+     "name": "GitHub Actions",
+     "category": "Engineering Practices"
+    }
+   ],
+   "proof": "Shows the developer automates builds and checks with CI, handles failure cases instead of letting the program crash and reads and writes real data files.",
+   "level": "Foundations",
+   "loc": 59,
+   "stars": 0,
+   "updatedAt": "2026-12-01T05:36:28Z",
+   "createdAt": "2026-11-02T03:43:50Z"
+  }
+ },
+ "velxio-arduino-claw-machine": {
+  "pushedAt": "2026-11-16T18:08:41Z",
+  "project": {
+   "id": "gh:velxio-arduino-claw-machine",
+   "source": "github",
+   "title": "Velxio Arduino Claw Machine",
+   "repo": "velxio-arduino-claw-machine",
+   "url": "https://github.com/scottynice12/velxio-arduino-claw-machine",
+   "homepage": "https://velxio.dev/project/6daf7c90-578f-4d7b-9889-a37f59b59bf2",
+   "language": "C++",
+   "languages": [
+    "C++"
+   ],
+   "summary": "A browser-based interactive claw machine simulator built for Velxio using an Arduino Uno, push-button inputs, and modular C++ firmware logic.",
+   "hasDescription": true,
+   "skills": [
+    {
+     "name": "Classes & Objects",
+     "category": "OOP & Design"
+    },
+    {
+     "name": "Inheritance",
+     "category": "OOP & Design"
+    },
+    {
+     "name": "Polymorphism",
+     "category": "OOP & Design"
+    },
+    {
+     "name": "Abstraction & Interfaces",
+     "category": "OOP & Design"
+    },
+    {
+     "name": "Encapsulation",
+     "category": "OOP & Design"
+    },
+    {
+     "name": "Constructors & Destructors",
+     "category": "OOP & Design"
+    },
+    {
+     "name": "Statistics / Simulation",
+     "category": "Data Structures & Algorithms"
+    },
+    {
+     "name": "Pointers & Memory",
+     "category": "Language Features"
+    },
+    {
+     "name": "Structs",
+     "category": "Language Features"
+    },
+    {
+     "name": "Arduino",
+     "category": "Frameworks & Tools"
+    },
+    {
+     "name": "Game Loop",
+     "category": "Engineering Practices"
+    }
+   ],
+   "proof": "Shows the developer uses polymorphism so new types plug in without rewriting callers, builds class hierarchies so shared behavior lives in one place and separates what a component does from how it does it.",
+   "level": "Advanced",
+   "loc": 112,
+   "stars": 0,
+   "updatedAt": "2026-11-16T18:08:41Z",
+   "createdAt": "2026-11-16T17:26:48Z"
+  }
+ },
+ "SilentExpresser": {
+  "pushedAt": "2026-11-16T03:57:51Z",
+  "project": {
+   "id": "gh:SilentExpresser",
+   "source": "github",
+   "title": "SilentExpresser",
+   "repo": "SilentExpresser",
+   "url": "https://github.com/scottynice12/SilentExpresser",
+   "homepage": "https://wokwi.com/projects/480862327150861313",
+   "language": "C++",
+   "languages": [
+    "C++"
+   ],
+   "summary": "An Arduino-based embedded system designed to help non-verbal individuals communicate their moods and needs via an LCD screen.",
+   "hasDescription": true,
+   "skills": [
+    {
+     "name": "REST APIs",
+     "category": "Frameworks & Tools"
+    },
+    {
+     "name": "Arduino",
+     "category": "Frameworks & Tools"
+    }
+   ],
+   "proof": "Shows the developer programs real hardware with C++ firmware and builds or consumes web APIs.",
+   "level": "Foundations",
+   "loc": 45,
+   "stars": 0,
+   "updatedAt": "2026-11-16T03:57:51Z",
+   "createdAt": "2026-11-16T00:54:58Z"
+  }
+ },
+ "Ai-Voice-Agent": {
+  "pushedAt": "2026-11-13T05:34:32Z",
+  "project": {
+   "id": "gh:Ai-Voice-Agent",
+   "source": "github",
+   "title": "AI Voice Agent",
+   "repo": "Ai-Voice-Agent",
+   "url": "https://github.com/scottynice12/Ai-Voice-Agent",
+   "homepage": "https://ai-voice-agent-4z9j.onrender.com/",
+   "language": "TypeScript",
+   "languages": [
+    "TypeScript",
+    "CSS",
+    "HTML"
+   ],
+   "summary": "Smart Ai voice agent",
+   "hasDescription": true,
+   "skills": [
+    {
+     "name": "Abstraction & Interfaces",
+     "category": "OOP & Design"
+    },
+    {
+     "name": "Encapsulation",
+     "category": "OOP & Design"
+    },
+    {
+     "name": "Concurrency",
+     "category": "Language Features"
+    },
+    {
+     "name": "React",
+     "category": "Frameworks & Tools"
+    },
+    {
+     "name": "Node.js",
+     "category": "Frameworks & Tools"
+    },
+    {
+     "name": "REST APIs",
+     "category": "Frameworks & Tools"
+    },
+    {
+     "name": "LLM Integration",
+     "category": "Frameworks & Tools"
+    },
+    {
+     "name": "Docker",
+     "category": "Frameworks & Tools"
+    },
+    {
+     "name": "Web Scraping",
+     "category": "Frameworks & Tools"
+    },
+    {
+     "name": "Randomization / Simulation",
+     "category": "Engineering Practices"
+    }
+   ],
+   "proof": "Shows the developer integrates large language models into a working product, separates what a component does from how it does it and works with concurrent or asynchronous code.",
+   "level": "Advanced",
+   "loc": 2229,
+   "stars": 0,
+   "updatedAt": "2026-11-13T05:34:32Z",
+   "createdAt": "2026-11-13T05:17:50Z"
+  }
+ },
+ "The-Autonomous-Content-Curator-Summarizer": {
+  "pushedAt": "2026-10-24T23:43:53Z",
+  "project": {
+   "id": "gh:The-Autonomous-Content-Curator-Summarizer",
+   "source": "github",
+   "title": "The Autonomous Content Curator Summarizer",
+   "repo": "The-Autonomous-Content-Curator-Summarizer",
+   "url": "https://github.com/scottynice12/The-Autonomous-Content-Curator-Summarizer",
+   "homepage": "",
+   "language": "JavaScript",
+   "languages": [
+    "JavaScript"
+   ],
+   "summary": "Staying ahead in your industry without reading 50 blogs a day.",
+   "hasDescription": true,
+   "skills": [
+    {
+     "name": "Recursion",
+     "category": "Data Structures & Algorithms"
+    },
+    {
+     "name": "Exception Handling",
+     "category": "Language Features"
+    },
+    {
+     "name": "Concurrency",
+     "category": "Language Features"
+    },
+    {
+     "name": "Node.js",
+     "category": "Frameworks & Tools"
+    },
+    {
+     "name": "REST APIs",
+     "category": "Frameworks & Tools"
+    },
+    {
+     "name": "LLM Integration",
+     "category": "Frameworks & Tools"
+    },
+    {
+     "name": "Web Scraping",
+     "category": "Frameworks & Tools"
+    },
+    {
+     "name": "HTML / CSS / JavaScript",
+     "category": "Frameworks & Tools"
+    },
+    {
+     "name": "GitHub Actions",
+     "category": "Engineering Practices"
+    }
+   ],
+   "proof": "Shows the developer integrates large language models into a working product, works with concurrent or asynchronous code and automates builds and checks with CI.",
+   "level": "Intermediate",
+   "loc": 114,
+   "stars": 0,
+   "updatedAt": "2026-10-24T23:43:53Z",
+   "createdAt": "2026-10-24T22:19:44Z"
+  }
+ },
+ "git-request-triage": {
+  "pushedAt": "2026-10-13T21:07:39Z",
+  "project": {
+   "id": "gh:git-request-triage",
+   "source": "github",
+   "title": "Git Request Triage",
+   "repo": "git-request-triage",
+   "url": "https://github.com/scottynice12/git-request-triage",
+   "homepage": "https://git-request-triage.onrender.com/",
+   "language": "Python",
+   "languages": [
+    "Python"
+   ],
+   "summary": "AI-powered request triage tool that transforms messy team communications into structured, actionable developer data using FastAPI and Gemini.",
+   "hasDescription": true,
+   "skills": [
+    {
+     "name": "Classes & Objects",
+     "category": "OOP & Design"
+    },
+    {
+     "name": "Inheritance",
+     "category": "OOP & Design"
+    },
+    {
+     "name": "Exception Handling",
+     "category": "Language Features"
+    },
+    {
+     "name": "Concurrency",
+     "category": "Language Features"
+    },
+    {
+     "name": "FastAPI",
+     "category": "Frameworks & Tools"
+    },
+    {
+     "name": "REST APIs",
+     "category": "Frameworks & Tools"
+    },
+    {
+     "name": "LLM Integration",
+     "category": "Frameworks & Tools"
+    }
+   ],
+   "proof": "Shows the developer integrates large language models into a working product, builds class hierarchies so shared behavior lives in one place and works with concurrent or asynchronous code.",
+   "level": "Intermediate",
+   "loc": 106,
+   "stars": 0,
+   "updatedAt": "2026-10-13T21:07:39Z",
+   "createdAt": "2026-10-13T19:51:44Z"
+  }
+ },
+ "Personal-Finance-Expense-Tracker": {
+  "pushedAt": "2026-09-30T05:28:14Z",
+  "project": {
+   "id": "gh:Personal-Finance-Expense-Tracker",
+   "source": "github",
+   "title": "Personal Finance Expense Tracker",
+   "repo": "Personal-Finance-Expense-Tracker",
+   "url": "https://github.com/scottynice12/Personal-Finance-Expense-Tracker",
+   "homepage": "",
+   "language": "Python",
+   "languages": [
+    "Python"
+   ],
+   "summary": "terminal based financial utility used to track day to day spending habits so you can keep track of it",
+   "hasDescription": true,
+   "skills": [
+    {
+     "name": "Hash Maps",
+     "category": "Data Structures & Algorithms"
+    },
+    {
+     "name": "Exception Handling",
+     "category": "Language Features"
+    },
+    {
+     "name": "File I/O",
+     "category": "Language Features"
+    },
+    {
+     "name": "Input Validation",
+     "category": "Engineering Practices"
+    },
+    {
+     "name": "Menu-Driven CLI",
+     "category": "Engineering Practices"
+    }
+   ],
+   "proof": "Shows the developer picks the right data structure for fast lookups, handles failure cases instead of letting the program crash and reads and writes real data files.",
+   "level": "Foundations",
+   "loc": 91,
+   "stars": 0,
+   "updatedAt": "2026-09-30T05:28:14Z",
+   "createdAt": "2026-09-30T05:24:46Z"
+  }
+ },
+ "ArcadeGame": {
+  "pushedAt": "2026-09-24T00:37:53Z",
+  "project": {
+   "id": "gh:ArcadeGame",
+   "source": "github",
+   "title": "ArcadeGame",
+   "repo": "ArcadeGame",
+   "url": "https://github.com/scottynice12/ArcadeGame",
+   "homepage": "",
+   "language": "C++",
+   "languages": [
+    "C++"
+   ],
+   "summary": "A retro 2D arcade space shooter built in C++ using SFML. Move your ship, shoot incoming targets, and see how long you can survive in this fast-paced arcade game!",
+   "hasDescription": true,
+   "skills": [
+    {
+     "name": "Classes & Objects",
+     "category": "OOP & Design"
+    },
+    {
+     "name": "Inheritance",
+     "category": "OOP & Design"
+    },
+    {
+     "name": "Polymorphism",
+     "category": "OOP & Design"
+    },
+    {
+     "name": "Abstraction & Interfaces",
+     "category": "OOP & Design"
+    },
+    {
+     "name": "Encapsulation",
+     "category": "OOP & Design"
+    },
+    {
+     "name": "Constructors & Destructors",
+     "category": "OOP & Design"
+    },
+    {
+     "name": "Dynamic Arrays",
+     "category": "Data Structures & Algorithms"
+    },
+    {
+     "name": "Pointers & Memory",
+     "category": "Language Features"
+    },
+    {
+     "name": "Smart Pointers",
+     "category": "Language Features"
+    },
+    {
+     "name": "STL Algorithms",
+     "category": "Language Features"
+    },
+    {
+     "name": "Lambdas",
+     "category": "Language Features"
+    },
+    {
+     "name": "SFML",
+     "category": "Frameworks & Tools"
+    },
+    {
+     "name": "Randomization / Simulation",
+     "category": "Engineering Practices"
+    },
+    {
+     "name": "Game Loop",
+     "category": "Engineering Practices"
+    }
+   ],
+   "proof": "Shows the developer uses polymorphism so new types plug in without rewriting callers, builds class hierarchies so shared behavior lives in one place and separates what a component does from how it does it.",
+   "level": "Advanced",
+   "loc": 117,
+   "stars": 1,
+   "updatedAt": "2026-09-24T00:37:53Z",
+   "createdAt": "2026-09-24T00:36:30Z"
+  }
+ },
+ "Pacxon-Batman": {
+  "pushedAt": "2026-08-25T06:45:58Z",
+  "project": {
+   "id": "gh:Pacxon-Batman",
+   "source": "github",
+   "title": "Pacxon Batman",
+   "repo": "Pacxon-Batman",
+   "url": "https://github.com/scottynice12/Pacxon-Batman",
+   "homepage": "https://scottynice12.github.io/Pacxon-Batman/",
+   "language": "HTML",
+   "languages": [
+    "HTML"
+   ],
+   "summary": "A batman theme inside a pacman game",
+   "hasDescription": true,
+   "skills": [
+    {
+     "name": "REST APIs",
+     "category": "Frameworks & Tools"
+    },
+    {
+     "name": "LLM Integration",
+     "category": "Frameworks & Tools"
+    },
+    {
+     "name": "HTML / CSS / JavaScript",
+     "category": "Frameworks & Tools"
+    },
+    {
+     "name": "Game Loop",
+     "category": "Engineering Practices"
+    }
+   ],
+   "proof": "Shows the developer integrates large language models into a working product, builds or consumes web APIs and manages real-time state and a game loop.",
+   "level": "Foundations",
+   "loc": 0,
+   "stars": 0,
+   "updatedAt": "2026-08-25T06:45:58Z",
+   "createdAt": "2026-08-25T00:54:53Z"
+  }
+ },
+ "World-Cup-Predictor": {
+  "pushedAt": "2026-06-18T19:00:49Z",
+  "project": {
+   "id": "gh:World-Cup-Predictor",
+   "source": "github",
+   "title": "World Cup Predictor",
+   "repo": "World-Cup-Predictor",
+   "url": "https://github.com/scottynice12/World-Cup-Predictor",
+   "homepage": "https://scottynice12.github.io/World-Cup-Predictor/",
+   "language": "Python",
+   "languages": [
+    "Python"
+   ],
+   "summary": "⚽ World Cup Match Predictor - Python/HTML hybrid with 48 teams. Simulates matches using Poisson distribution and team strength ratings. Interactive web interface with real-time predictions.",
+   "hasDescription": true,
+   "skills": [
+    {
+     "name": "Classes & Objects",
+     "category": "OOP & Design"
+    },
+    {
+     "name": "Inheritance",
+     "category": "OOP & Design"
+    },
+    {
+     "name": "Sorting & Searching",
+     "category": "Data Structures & Algorithms"
+    },
+    {
+     "name": "Recursion",
+     "category": "Data Structures & Algorithms"
+    },
+    {
+     "name": "Statistics / Simulation",
+     "category": "Data Structures & Algorithms"
+    },
+    {
+     "name": "Lambdas",
+     "category": "Language Features"
+    },
+    {
+     "name": "Exception Handling",
+     "category": "Language Features"
+    },
+    {
+     "name": "Concurrency",
+     "category": "Language Features"
+    },
+    {
+     "name": "Randomization / Simulation",
+     "category": "Engineering Practices"
+    }
+   ],
+   "proof": "Shows the developer builds class hierarchies so shared behavior lives in one place, works with concurrent or asynchronous code and applies math and statistics in code.",
+   "level": "Advanced",
+   "loc": 369,
+   "stars": 0,
+   "updatedAt": "2026-06-18T19:00:49Z",
+   "createdAt": "2026-06-18T18:47:30Z"
+  }
+ },
+ "system-monitoring-engine": {
+  "pushedAt": "2026-06-04T01:03:48Z",
+  "project": {
+   "id": "gh:system-monitoring-engine",
+   "source": "github",
+   "title": "System Monitoring Engine",
+   "repo": "system-monitoring-engine",
+   "url": "https://github.com/scottynice12/system-monitoring-engine",
+   "homepage": "",
+   "language": "Python",
+   "languages": [
+    "Python"
+   ],
+   "summary": "A cloud-native, low-overhead system telemetry pipeline written in Python. Processes real-time hardware performance metrics utilizing an in-memory rolling data window to calculate runtime math averages and flag resource bottlenecks.",
+   "hasDescription": true,
+   "skills": [
+    {
+     "name": "Statistics / Simulation",
+     "category": "Data Structures & Algorithms"
+    },
+    {
+     "name": "Web Scraping",
+     "category": "Frameworks & Tools"
+    }
+   ],
+   "proof": "Shows the developer applies math and statistics in code and pulls and cleans data from outside sources.",
+   "level": "Foundations",
+   "loc": 11,
+   "stars": 0,
+   "updatedAt": "2026-06-04T01:03:48Z",
+   "createdAt": "2026-06-04T00:47:33Z"
+  }
+ },
+ "The-Anachronistic-Ecologist-API": {
+  "pushedAt": "2026-05-24T04:48:53Z",
+  "project": {
+   "id": "gh:The-Anachronistic-Ecologist-API",
+   "source": "github",
+   "title": "The Anachronistic Ecologist API",
+   "repo": "The-Anachronistic-Ecologist-API",
+   "url": "https://github.com/scottynice12/The-Anachronistic-Ecologist-API",
+   "homepage": "",
+   "language": "Java",
+   "languages": [
+    "Java"
+   ],
+   "summary": "A zero-dependency, high-performance telemetry evaluation system built with JDK 26 preview features. Leverages modern algebraic data types, sealed interfaces, and advanced record pattern matching to simulate real-time prehistoric containment analytics.",
+   "hasDescription": true,
+   "skills": [
+    {
+     "name": "Classes & Objects",
+     "category": "OOP & Design"
+    },
+    {
+     "name": "Abstraction & Interfaces",
+     "category": "OOP & Design"
+    },
+    {
+     "name": "Sealed Types & Records",
+     "category": "OOP & Design"
+    },
+    {
+     "name": "REST APIs",
+     "category": "Frameworks & Tools"
+    },
+    {
+     "name": "Menu-Driven CLI",
+     "category": "Engineering Practices"
+    }
+   ],
+   "proof": "Shows the developer separates what a component does from how it does it, models data with modern, type-safe language features and builds or consumes web APIs.",
+   "level": "Intermediate",
+   "loc": 96,
+   "stars": 0,
+   "updatedAt": "2026-05-24T04:48:53Z",
+   "createdAt": "2026-05-24T04:45:46Z"
+  }
+ },
+ "Stacy-GF": {
+  "pushedAt": "2026-05-23T23:06:25Z",
+  "project": {
+   "id": "gh:Stacy-GF",
+   "source": "github",
+   "title": "Stacy GF",
+   "repo": "Stacy-GF",
+   "url": "https://github.com/scottynice12/Stacy-GF",
+   "homepage": "",
+   "language": "Java",
+   "languages": [
+    "Java"
+   ],
+   "summary": "Advanced AI companion platform built with JDK 26, showcasing Structured Concurrency (JEP 525), type-safe Sealed Interfaces, and zero-dependency cloud LLM integration.",
+   "hasDescription": true,
+   "skills": [
+    {
+     "name": "Classes & Objects",
+     "category": "OOP & Design"
+    },
+    {
+     "name": "Abstraction & Interfaces",
+     "category": "OOP & Design"
+    },
+    {
+     "name": "Encapsulation",
+     "category": "OOP & Design"
+    },
+    {
+     "name": "Sealed Types & Records",
+     "category": "OOP & Design"
+    },
+    {
+     "name": "Lambdas",
+     "category": "Language Features"
+    },
+    {
+     "name": "Exception Handling",
+     "category": "Language Features"
+    },
+    {
+     "name": "Concurrency",
+     "category": "Language Features"
+    },
+    {
+     "name": "SQL / Databases",
+     "category": "Frameworks & Tools"
+    },
+    {
+     "name": "REST APIs",
+     "category": "Frameworks & Tools"
+    },
+    {
+     "name": "LLM Integration",
+     "category": "Frameworks & Tools"
+    },
+    {
+     "name": "Menu-Driven CLI",
+     "category": "Engineering Practices"
+    }
+   ],
+   "proof": "Shows the developer integrates large language models into a working product, designs and queries a real database and separates what a component does from how it does it.",
+   "level": "Advanced",
+   "loc": 109,
+   "stars": 0,
+   "updatedAt": "2026-05-23T23:06:25Z",
+   "createdAt": "2026-05-23T22:59:03Z"
+  }
+ },
+ "Snake-Game": {
+  "pushedAt": "2026-05-22T04:30:30Z",
+  "project": {
+   "id": "gh:Snake-Game",
+   "source": "github",
+   "title": "Snake Game",
+   "repo": "Snake-Game",
+   "url": "https://github.com/scottynice12/Snake-Game",
+   "homepage": "https://scottynice12.github.io/Snake-Game/",
+   "language": "HTML",
+   "languages": [
+    "HTML"
+   ],
+   "summary": "This is the actual game.",
+   "hasDescription": true,
+   "skills": [
+    {
+     "name": "HTML / CSS / JavaScript",
+     "category": "Frameworks & Tools"
+    },
+    {
+     "name": "Game Loop",
+     "category": "Engineering Practices"
+    }
+   ],
+   "proof": "Shows the developer manages real-time state and a game loop.",
+   "level": "Foundations",
+   "loc": 0,
+   "stars": 1,
+   "updatedAt": "2026-05-22T04:30:30Z",
+   "createdAt": "2026-05-08T01:23:44Z"
+  }
+ },
+ "Pho-Finder-CLI": {
+  "pushedAt": "2026-05-22T04:28:50Z",
+  "project": {
+   "id": "gh:Pho-Finder-CLI",
+   "source": "github",
+   "title": "Pho Finder CLI",
+   "repo": "Pho-Finder-CLI",
+   "url": "https://github.com/scottynice12/Pho-Finder-CLI",
+   "homepage": "",
+   "language": "Python",
+   "languages": [
+    "Python"
+   ],
+   "summary": "Step 1: get an API card GEOAPIFY_API_KEY = \"YOUR_GEOAPIFY_API_KEY\" and place it here inside the code I have in my file in the repository",
+   "hasDescription": false,
+   "skills": [
+    {
+     "name": "Exception Handling",
+     "category": "Language Features"
+    },
+    {
+     "name": "REST APIs",
+     "category": "Frameworks & Tools"
+    }
+   ],
+   "proof": "Shows the developer builds or consumes web APIs and handles failure cases instead of letting the program crash.",
+   "level": "Foundations",
+   "loc": 94,
+   "stars": 1,
+   "updatedAt": "2026-05-22T04:28:50Z",
+   "createdAt": "2026-05-16T05:42:36Z"
+  }
+ },
+ "Ralph-The-Nice-Guy": {
+  "pushedAt": "2026-05-22T04:27:41Z",
+  "project": {
+   "id": "gh:Ralph-The-Nice-Guy",
+   "source": "github",
+   "title": "Ralph The Nice Guy",
+   "repo": "Ralph-The-Nice-Guy",
+   "url": "https://github.com/scottynice12/Ralph-The-Nice-Guy",
+   "homepage": "",
+   "language": "Java",
+   "languages": [
+    "Java"
+   ],
+   "summary": "Ralph is coded in java and requires a JDK26 for this project to work. He's a nice guy that'll learn based on things you teach him",
+   "hasDescription": true,
+   "skills": [
+    {
+     "name": "Classes & Objects",
+     "category": "OOP & Design"
+    },
+    {
+     "name": "Encapsulation",
+     "category": "OOP & Design"
+    },
+    {
+     "name": "Hash Maps",
+     "category": "Data Structures & Algorithms"
+    },
+    {
+     "name": "Exception Handling",
+     "category": "Language Features"
+    },
+    {
+     "name": "File I/O",
+     "category": "Language Features"
+    },
+    {
+     "name": "SQL / Databases",
+     "category": "Frameworks & Tools"
+    },
+    {
+     "name": "LLM Integration",
+     "category": "Frameworks & Tools"
+    }
+   ],
+   "proof": "Shows the developer integrates large language models into a working product, designs and queries a real database and protects object state behind a clean public interface.",
+   "level": "Intermediate",
+   "loc": 164,
+   "stars": 1,
+   "updatedAt": "2026-05-22T04:27:41Z",
+   "createdAt": "2026-05-22T04:24:19Z"
+  }
+ },
+ "Steelers-football": {
+  "pushedAt": "2026-05-10T23:45:31Z",
+  "project": {
+   "id": "gh:Steelers-football",
+   "source": "github",
+   "title": "Steelers Football",
+   "repo": "Steelers-football",
+   "url": "https://github.com/scottynice12/Steelers-football",
+   "homepage": "https://scottynice12.github.io/Steelers-football/",
+   "language": "HTML",
+   "languages": [
+    "HTML"
+   ],
+   "summary": "A retro‑style football game where you lead the Pittsburgh Steelers down the field while unlocking real team history and legends. Built with pure HTML, CSS, and JavaScript — no frameworks, no dependencies, just browser‑based gameplay",
+   "hasDescription": true,
+   "skills": [
+    {
+     "name": "HTML / CSS / JavaScript",
+     "category": "Frameworks & Tools"
+    },
+    {
+     "name": "Game Loop",
+     "category": "Engineering Practices"
+    }
+   ],
+   "proof": "Shows the developer manages real-time state and a game loop.",
+   "level": "Foundations",
+   "loc": 0,
+   "stars": 0,
+   "updatedAt": "2026-05-10T23:45:31Z",
+   "createdAt": "2026-05-10T23:44:20Z"
+  }
+ },
+ "Nasa-picture-of-the-day": {
+  "pushedAt": "2026-05-10T08:17:38Z",
+  "project": {
+   "id": "gh:Nasa-picture-of-the-day",
+   "source": "github",
+   "title": "Nasa Picture Of The Day",
+   "repo": "Nasa-picture-of-the-day",
+   "url": "https://github.com/scottynice12/Nasa-picture-of-the-day",
+   "homepage": "https://scottynice12.github.io/Nasa-picture-of-the-day/",
+   "language": "Python",
+   "languages": [
+    "Python"
+   ],
+   "summary": " NASA APOD Flask Service-A backend web service built with Python and Flask that integrates with the NASA Astronomy Picture of the Day (APOD) API. This application fetches daily space data and serves it as structured JSON or as a direct image stream.Tech Used: Python, Flask, Requests, NASA API, JSON",
+   "hasDescription": true,
+   "skills": [
+    {
+     "name": "Flask",
+     "category": "Frameworks & Tools"
+    },
+    {
+     "name": "REST APIs",
+     "category": "Frameworks & Tools"
+    }
+   ],
+   "proof": "Shows the developer builds Python web services with Flask and builds or consumes web APIs.",
+   "level": "Foundations",
+   "loc": 22,
+   "stars": 1,
+   "updatedAt": "2026-05-10T08:17:38Z",
+   "createdAt": "2026-05-10T08:05:47Z"
+  }
+ },
+ "Flappy-Superheroes": {
+  "pushedAt": "2026-05-10T04:36:12Z",
+  "project": {
+   "id": "gh:Flappy-Superheroes",
+   "source": "github",
+   "title": "Flappy Superheroes",
+   "repo": "Flappy-Superheroes",
+   "url": "https://github.com/scottynice12/Flappy-Superheroes",
+   "homepage": "https://scottynice12.github.io/Flappy-Superheroes/",
+   "language": "HTML",
+   "languages": [
+    "HTML"
+   ],
+   "summary": "Play flappy bird with superhero skins from marvel and dc",
+   "hasDescription": true,
+   "skills": [],
+   "proof": "",
+   "level": "Foundations",
+   "loc": 0,
+   "stars": 0,
+   "updatedAt": "2026-05-10T04:36:12Z",
+   "createdAt": "2026-05-10T00:30:55Z"
+  }
+ },
+ "Plastic-Man-Game": {
+  "pushedAt": "2026-05-09T21:44:45Z",
+  "project": {
+   "id": "gh:Plastic-Man-Game",
+   "source": "github",
+   "title": "Plastic Man Game",
+   "repo": "Plastic-Man-Game",
+   "url": "https://github.com/scottynice12/Plastic-Man-Game",
+   "homepage": "",
+   "language": "Python",
+   "languages": [
+    "Python"
+   ],
+   "summary": "Dc comics Plastic man vs a few characters. It's an interactive game",
+   "hasDescription": true,
+   "skills": [
+    {
+     "name": "Classes & Objects",
+     "category": "OOP & Design"
+    },
+    {
+     "name": "Constructors & Destructors",
+     "category": "OOP & Design"
+    },
+    {
+     "name": "Recursion",
+     "category": "Data Structures & Algorithms"
+    },
+    {
+     "name": "Exception Handling",
+     "category": "Language Features"
+    },
+    {
+     "name": "LLM Integration",
+     "category": "Frameworks & Tools"
+    },
+    {
+     "name": "Menu-Driven CLI",
+     "category": "Engineering Practices"
+    },
+    {
+     "name": "Randomization / Simulation",
+     "category": "Engineering Practices"
+    },
+    {
+     "name": "Game Loop",
+     "category": "Engineering Practices"
+    }
+   ],
+   "proof": "Shows the developer integrates large language models into a working product, breaks problems down recursively and handles failure cases instead of letting the program crash.",
+   "level": "Intermediate",
+   "loc": 170,
+   "stars": 0,
+   "updatedAt": "2026-05-09T21:44:45Z",
+   "createdAt": "2026-05-09T21:40:37Z"
+  }
+ },
+ "movie-finder": {
+  "pushedAt": "2026-05-09T06:41:18Z",
+  "project": {
+   "id": "gh:movie-finder",
+   "source": "github",
+   "title": "Movie Finder",
+   "repo": "movie-finder",
+   "url": "https://github.com/scottynice12/movie-finder",
+   "homepage": "",
+   "language": "Python",
+   "languages": [
+    "Python"
+   ],
+   "summary": "This is a command‑line program that lets you search for movies and get details (plot, rating, year, genre) using a free public API – **no sign‑up, no API key, no personal information required**.",
+   "hasDescription": false,
+   "skills": [
+    {
+     "name": "Exception Handling",
+     "category": "Language Features"
+    },
+    {
+     "name": "REST APIs",
+     "category": "Frameworks & Tools"
+    },
+    {
+     "name": "Menu-Driven CLI",
+     "category": "Engineering Practices"
+    }
+   ],
+   "proof": "Shows the developer builds or consumes web APIs and handles failure cases instead of letting the program crash.",
+   "level": "Foundations",
+   "loc": 75,
+   "stars": 1,
+   "updatedAt": "2026-05-09T06:41:18Z",
+   "createdAt": "2026-05-09T05:36:33Z"
+  }
+ },
+ "Squirrel-BATMAN-Gotham-Protector---Complete-Game": {
+  "pushedAt": "2026-05-09T02:13:41Z",
+  "project": {
+   "id": "gh:Squirrel-BATMAN-Gotham-Protector---Complete-Game",
+   "source": "github",
+   "title": "Squirrel BATMAN Gotham Protector Complete Game",
+   "repo": "Squirrel-BATMAN-Gotham-Protector---Complete-Game",
+   "url": "https://github.com/scottynice12/Squirrel-BATMAN-Gotham-Protector---Complete-Game",
+   "homepage": "https://scottynice12.github.io/Squirrel-BATMAN-Gotham-Protector---Complete-Game/",
+   "language": "HTML",
+   "languages": [
+    "HTML"
+   ],
+   "summary": "Cool ass batman game",
+   "hasDescription": true,
+   "skills": [
+    {
+     "name": "REST APIs",
+     "category": "Frameworks & Tools"
+    },
+    {
+     "name": "HTML / CSS / JavaScript",
+     "category": "Frameworks & Tools"
+    },
+    {
+     "name": "Game Loop",
+     "category": "Engineering Practices"
+    }
+   ],
+   "proof": "Shows the developer builds or consumes web APIs and manages real-time state and a game loop.",
+   "level": "Foundations",
+   "loc": 0,
+   "stars": 0,
+   "updatedAt": "2026-05-09T02:13:41Z",
+   "createdAt": "2026-05-09T00:43:16Z"
+  }
+ },
+ "Flappy-Game": {
+  "pushedAt": "2026-05-08T18:01:58Z",
+  "project": {
+   "id": "gh:Flappy-Game",
+   "source": "github",
+   "title": "Flappy Game",
+   "repo": "Flappy-Game",
+   "url": "https://github.com/scottynice12/Flappy-Game",
+   "homepage": "https://scottynice12.github.io/Flappy-Game/",
+   "language": "HTML",
+   "languages": [
+    "HTML"
+   ],
+   "summary": "Flappy Bird game",
+   "hasDescription": true,
+   "skills": [
+    {
+     "name": "Game Loop",
+     "category": "Engineering Practices"
+    }
+   ],
+   "proof": "Shows the developer manages real-time state and a game loop.",
+   "level": "Foundations",
+   "loc": 0,
+   "stars": 1,
+   "updatedAt": "2026-05-08T18:01:58Z",
+   "createdAt": "2026-05-08T17:22:35Z"
+  }
+ },
+ "SGC3.0": {
+  "pushedAt": "2026-05-07T00:57:46Z",
+  "project": {
+   "id": "gh:SGC3.0",
+   "source": "github",
+   "title": "SGC3.0",
+   "repo": "SGC3.0",
+   "url": "https://github.com/scottynice12/SGC3.0",
+   "homepage": "https://scottynice12.github.io/SGC3.0/",
+   "language": "Java",
+   "languages": [
+    "Java"
+   ],
+   "summary": "This is the final grade calculator. It works in an advanced way where you can add Grade percentage and then you can also weight percentage for all of them so you can see what your final grade is. You can also calculate remaining grade goal by putting in remaining weight percentage.",
+   "hasDescription": true,
+   "skills": [
+    {
+     "name": "Classes & Objects",
+     "category": "OOP & Design"
+    },
+    {
+     "name": "Inheritance",
+     "category": "OOP & Design"
+    },
+    {
+     "name": "Abstraction & Interfaces",
+     "category": "OOP & Design"
+    },
+    {
+     "name": "Encapsulation",
+     "category": "OOP & Design"
+    },
+    {
+     "name": "2D Arrays / Grids",
+     "category": "Data Structures & Algorithms"
+    },
+    {
+     "name": "Lambdas",
+     "category": "Language Features"
+    },
+    {
+     "name": "Exception Handling",
+     "category": "Language Features"
+    },
+    {
+     "name": "Input Validation",
+     "category": "Engineering Practices"
+    }
+   ],
+   "proof": "Shows the developer builds class hierarchies so shared behavior lives in one place, separates what a component does from how it does it and protects object state behind a clean public interface.",
+   "level": "Advanced",
+   "loc": 234,
+   "stars": 1,
+   "updatedAt": "2026-05-07T00:57:46Z",
+   "createdAt": "2026-05-07T00:46:23Z"
+  }
+ },
+ "SGC": {
+  "pushedAt": "2026-04-16T00:43:00Z",
+  "project": {
+   "id": "gh:SGC",
+   "source": "github",
+   "title": "SGC",
+   "repo": "SGC",
+   "url": "https://github.com/scottynice12/SGC",
+   "homepage": "",
+   "language": "Java",
+   "languages": [
+    "Java"
+   ],
+   "summary": "A student grade calculator that takes multiple people's grades to calculate an average",
+   "hasDescription": true,
+   "skills": [
+    {
+     "name": "Classes & Objects",
+     "category": "OOP & Design"
+    },
+    {
+     "name": "Inheritance",
+     "category": "OOP & Design"
+    },
+    {
+     "name": "Encapsulation",
+     "category": "OOP & Design"
+    },
+    {
+     "name": "Lambdas",
+     "category": "Language Features"
+    },
+    {
+     "name": "Exception Handling",
+     "category": "Language Features"
+    }
+   ],
+   "proof": "Shows the developer builds class hierarchies so shared behavior lives in one place, protects object state behind a clean public interface and handles failure cases instead of letting the program crash.",
+   "level": "Intermediate",
+   "loc": 133,
+   "stars": 0,
+   "updatedAt": "2026-04-16T00:43:00Z",
+   "createdAt": "2026-04-13T01:55:00Z"
+  }
+ }
+}

@@ -1,0 +1,32 @@
+{
+  "name": "Scott Tran",
+  "headline": "Software developer: object-oriented design, backend services, embedded systems and AI tooling",
+  "githubUser": "scottynice12",
+  "links": {
+    "github": "https://github.com/scottynice12"
+  },
+
+  "projectsPerWeek": 6,
+  "freshDays": 14,
+
+  "inboxDir": "~/Downloads",
+  "inboxExtensions": [".sql", ".cpp", ".cc", ".h", ".hpp", ".c", ".java", ".py", ".cs", ".js", ".ts", ".go", ".rs", ".kt"],
+
+  "exclude": [
+    "Enrique", "Naomi", "Axel", "Paris", "Cynthia", "Zair", "Krystal", "Jan",
+    "mothers-day-gift", "Fathers-Day", "England-Card-for-Bryan"
+  ],
+
+  "onlinegdbExclude": ["Noah"],
+  "onlinegdbMinLevel": "Intermediate",
+  "publishOnlinegdb": "listed",
+
+  "pin": [],
+
+  "overrides": {
+    "Squirrel-BATMAN-Gotham-Protector---Complete-Game": {
+      "title": "Gotham Protector",
+      "description": "A complete browser game with a Batman theme: player movement, enemies, scoring and level progression in plain HTML, CSS and JavaScript."
+    }
+  }
+}

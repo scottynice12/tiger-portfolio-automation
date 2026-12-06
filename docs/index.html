@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Portfolio</title>
+  <meta name="description" content="Projects, the skills behind them, and what they prove. Refreshed daily.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="top">
+    <div class="wrap">
+      <div class="who">
+        <h1 id="name"></h1>
+        <p id="headline"></p>
+      </div>
+      <nav id="links"></nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="focus" aria-labelledby="focus-name">
+      <p class="eyebrow"><span id="week"></span> focus</p>
+      <h2 id="focus-name"></h2>
+      <p id="focus-pitch" class="pitch"></p>
+      <p id="focus-trend" class="trend"></p>
+    </section>
+
+    <section aria-labelledby="spot-h" id="spot-section">
+      <h3 class="section-h" id="spot-h">Spotlight today</h3>
+      <div id="spotlight"></div>
+    </section>
+
+    <section aria-labelledby="feat-h">
+      <h3 class="section-h" id="feat-h">This week's projects</h3>
+      <p class="section-sub">Chosen automatically for the focus above from everything on GitHub and OnlineGDB.</p>
+      <div id="featured" class="grid"></div>
+    </section>
+
+    <section aria-labelledby="fresh-h" id="fresh-section">
+      <h3 class="section-h" id="fresh-h">Fresh from OnlineGDB</h3>
+      <p class="section-sub">Object-oriented practice work, added as it's written.</p>
+      <div id="fresh" class="grid"></div>
+    </section>
+
+    <section aria-labelledby="skills-h">
+      <h3 class="section-h" id="skills-h">Skills, with proof</h3>
+      <p class="section-sub">Every skill below was detected in real code or project docs. Pick one to see the projects that use it.</p>
+      <div id="skills"></div>
+    </section>
+
+    <section aria-labelledby="all-h">
+      <div class="all-head">
+        <h3 class="section-h" id="all-h">All projects</h3>
+        <label class="filter">Area
+          <select id="track-filter"><option value="">All areas</option></select>
+        </label>
+      </div>
+      <p id="all-note" class="section-sub"></p>
+      <ul id="all" class="list"></ul>
+    </section>
+  </main>
+
+  <footer class="wrap foot">
+    <p id="updated"></p>
+    <p>This page rebuilds itself every day. Each week it picks the area employers are hiring for most, measures live activity on GitHub, and shows the projects that best prove it.</p>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

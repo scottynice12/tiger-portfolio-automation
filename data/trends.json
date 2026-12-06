@@ -1,0 +1,46 @@
+{
+  "week": "2026-W49",
+  "measuredAt": "2026-12-06T22:22:25.261Z",
+  "momentum": {
+    "ai-apps": {
+      "thisWeek": 88468,
+      "lastWeek": 138163,
+      "change": -0.35968385168243305
+    },
+    "backend": {
+      "thisWeek": 4417,
+      "lastWeek": 4378,
+      "change": 0.008908177249885792
+    },
+    "oop-systems": {
+      "thisWeek": 2739,
+      "lastWeek": 2560,
+      "change": 0.069921875
+    },
+    "data-automation": {
+      "thisWeek": 2405,
+      "lastWeek": 2644,
+      "change": -0.09039334341906202
+    },
+    "fullstack": {
+      "thisWeek": 15430,
+      "lastWeek": 16520,
+      "change": -0.06598062953995157
+    },
+    "embedded": {
+      "thisWeek": 1163,
+      "lastWeek": 1210,
+      "change": -0.03884297520661157
+    },
+    "devops-cloud": {
+      "thisWeek": 2625,
+      "lastWeek": 2878,
+      "change": -0.08790826963168867
+    },
+    "gamedev": {
+      "thisWeek": 628,
+      "lastWeek": 705,
+      "change": -0.10921985815602837
+    }
+  }
+}

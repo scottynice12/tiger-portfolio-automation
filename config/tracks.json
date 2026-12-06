@@ -1,0 +1,315 @@
+{
+  "_about": "Industry tracks the weekly rotation chooses from. 'demand' is your own 0-1 estimate of how much employers are hiring for this right now: edit it when the market moves. 'trendTopics' are GitHub topics whose week-over-week activity is measured live. 'signals' decide which of your projects fit the track.",
+  "tracks": [
+    {
+      "id": "ai-apps",
+      "name": "AI & LLM Applications",
+      "pitch": "Teams are shipping features on top of large language models and need engineers who can wire AI into real products, not just call an API once.",
+      "demand": 0.95,
+      "trendTopics": [
+        "llm",
+        "ai-agents",
+        "generative-ai"
+      ],
+      "signals": {
+        "languages": {
+          "Python": 1,
+          "TypeScript": 1,
+          "Java": 0.5
+        },
+        "keywords": [
+          "ai",
+          "llm",
+          "gemini",
+          "openai",
+          "claude",
+          "agent",
+          "voice",
+          "summariz",
+          "triage",
+          "nlp",
+          "learn"
+        ],
+        "skills": [
+          "LLM Integration",
+          "REST APIs",
+          "Concurrency",
+          "FastAPI"
+        ]
+      }
+    },
+    {
+      "id": "backend",
+      "name": "Backend Services & APIs",
+      "pitch": "Every product needs reliable services behind it. Employers look for people who can design endpoints, model data and handle errors cleanly.",
+      "demand": 0.9,
+      "trendTopics": [
+        "fastapi",
+        "rest-api",
+        "backend"
+      ],
+      "signals": {
+        "languages": {
+          "Python": 1,
+          "Java": 1,
+          "TypeScript": 0.7,
+          "SQL": 1
+        },
+        "keywords": [
+          "api",
+          "flask",
+          "fastapi",
+          "backend",
+          "service",
+          "endpoint",
+          "json",
+          "sql",
+          "postgres",
+          "supabase",
+          "server"
+        ],
+        "skills": [
+          "REST APIs",
+          "Flask",
+          "FastAPI",
+          "SQL / Databases",
+          "Exception Handling",
+          "Hash Maps",
+          "Joins",
+          "Window Functions",
+          "CTEs (WITH)",
+          "Aggregation (GROUP BY)",
+          "Subqueries",
+          "Schema Design"
+        ]
+      }
+    },
+    {
+      "id": "oop-systems",
+      "name": "Object-Oriented Software Engineering",
+      "pitch": "Large codebases at banks, game studios and enterprise shops run on C++ and Java. Clean class design is the core skill they screen for.",
+      "demand": 0.8,
+      "trendTopics": [
+        "object-oriented-programming",
+        "cpp",
+        "java"
+      ],
+      "signals": {
+        "languages": {
+          "C++": 1,
+          "Java": 1,
+          "C#": 1
+        },
+        "keywords": [
+          "class",
+          "oop",
+          "object",
+          "engine",
+          "calculator",
+          "simulation"
+        ],
+        "skills": [
+          "Classes & Objects",
+          "Inheritance",
+          "Polymorphism",
+          "Encapsulation",
+          "Abstraction & Interfaces",
+          "Templates / Generics",
+          "Operator Overloading",
+          "Design Patterns"
+        ]
+      }
+    },
+    {
+      "id": "data-automation",
+      "name": "Data Pipelines & Automation",
+      "pitch": "Companies want people who can turn messy logs, feeds and spreadsheets into clean, automated reports without hand work.",
+      "demand": 0.8,
+      "trendTopics": [
+        "data-pipeline",
+        "automation",
+        "etl"
+      ],
+      "signals": {
+        "languages": {
+          "Python": 1,
+          "Java": 0.7,
+          "SQL": 1
+        },
+        "keywords": [
+          "pipeline",
+          "log",
+          "track",
+          "automat",
+          "report",
+          "metrics",
+          "telemetry",
+          "predict",
+          "data",
+          "workflow",
+          "curator",
+          "finance",
+          "donor",
+          "analytics",
+          "sql",
+          "query"
+        ],
+        "skills": [
+          "File I/O",
+          "Hash Maps",
+          "Sorting & Searching",
+          "Statistics / Simulation",
+          "Web Scraping",
+          "Joins",
+          "Window Functions",
+          "CTEs (WITH)",
+          "Aggregation (GROUP BY)",
+          "Subqueries",
+          "Schema Design"
+        ]
+      }
+    },
+    {
+      "id": "fullstack",
+      "name": "Full-Stack Web Development",
+      "pitch": "Startups hire builders who can take a feature from database to UI on their own.",
+      "demand": 0.75,
+      "trendTopics": [
+        "nextjs",
+        "react",
+        "typescript"
+      ],
+      "signals": {
+        "languages": {
+          "TypeScript": 1,
+          "JavaScript": 1,
+          "HTML": 0.6,
+          "SQL": 0.4
+        },
+        "keywords": [
+          "next.js",
+          "nextjs",
+          "react",
+          "website",
+          "web",
+          "frontend",
+          "supabase",
+          "browser"
+        ],
+        "skills": [
+          "Next.js",
+          "React",
+          "SQL / Databases",
+          "HTML / CSS / JavaScript",
+          "Schema Design"
+        ]
+      }
+    },
+    {
+      "id": "embedded",
+      "name": "Embedded Systems & IoT",
+      "pitch": "Hardware, automotive and medical-device companies need C/C++ developers who understand memory, timing and real devices.",
+      "demand": 0.65,
+      "trendTopics": [
+        "arduino",
+        "embedded",
+        "iot"
+      ],
+      "signals": {
+        "languages": {
+          "C++": 0.6,
+          "C": 0.8
+        },
+        "keywords": [
+          "arduino",
+          "embedded",
+          "lcd",
+          "sensor",
+          "firmware",
+          "hardware",
+          "button",
+          "uno",
+          "iot"
+        ],
+        "skills": [
+          "Arduino",
+          "Pointers & Memory",
+          "Structs",
+          "Enums"
+        ]
+      }
+    },
+    {
+      "id": "devops-cloud",
+      "name": "Cloud, CI/CD & Observability",
+      "pitch": "Shipping safely matters as much as writing code. Automated tests, pipelines and monitoring are what keep teams fast.",
+      "demand": 0.7,
+      "trendTopics": [
+        "github-actions",
+        "devops",
+        "observability"
+      ],
+      "signals": {
+        "languages": {
+          "Python": 0.6,
+          "Java": 0.6,
+          "C++": 0.4
+        },
+        "keywords": [
+          "github actions",
+          "ci",
+          "pipeline",
+          "cloud",
+          "monitor",
+          "telemetry",
+          "alert",
+          "testing",
+          "validation",
+          "automated"
+        ],
+        "skills": [
+          "GitHub Actions",
+          "Testing",
+          "Concurrency",
+          "Exception Handling"
+        ]
+      }
+    },
+    {
+      "id": "gamedev",
+      "name": "Game & Interactive Development",
+      "pitch": "Games show real-time loops, state machines and math under pressure, skills that carry into simulation and graphics roles.",
+      "demand": 0.5,
+      "trendTopics": [
+        "game-development",
+        "gamedev",
+        "sfml"
+      ],
+      "signals": {
+        "languages": {
+          "C++": 0.6,
+          "JavaScript": 0.5,
+          "HTML": 0.5,
+          "Python": 0.3
+        },
+        "keywords": [
+          "game",
+          "arcade",
+          "shooter",
+          "sfml",
+          "player",
+          "simulator",
+          "flappy",
+          "snake",
+          "pac",
+          "claw"
+        ],
+        "skills": [
+          "SFML",
+          "Game Loop",
+          "Randomization / Simulation"
+        ]
+      }
+    }
+  ]
+}
