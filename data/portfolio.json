@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T23:42:52.618Z",
+  "generatedAt": "2026-12-06T23:58:36.308Z",
   "week": "2026-W49",
   "profile": {
     "name": "Scott Tran",
@@ -422,6 +422,10 @@
           "category": "Data Structures & Algorithms"
         },
         {
+          "name": "Recursion",
+          "category": "Data Structures & Algorithms"
+        },
+        {
           "name": "Smart Pointers",
           "category": "Language Features"
         },
@@ -480,9 +484,9 @@
       ],
       "proof": "Shows the developer integrates large language models into a working product, uses polymorphism so new types plug in without rewriting callers and works with relational databases.",
       "level": "Advanced",
-      "loc": 434,
+      "loc": 454,
       "stars": 0,
-      "updatedAt": "2026-12-06T23:42:39Z",
+      "updatedAt": "2026-12-06T23:58:28Z",
       "createdAt": "2026-12-06T23:42:33Z",
       "fit": 8.5
     },
@@ -641,6 +645,10 @@
           "category": "Data Structures & Algorithms"
         },
         {
+          "name": "Recursion",
+          "category": "Data Structures & Algorithms"
+        },
+        {
           "name": "Smart Pointers",
           "category": "Language Features"
         },
@@ -699,9 +707,9 @@
       ],
       "proof": "Shows the developer integrates large language models into a working product, uses polymorphism so new types plug in without rewriting callers and works with relational databases.",
       "level": "Advanced",
-      "loc": 434,
+      "loc": 454,
       "stars": 0,
-      "updatedAt": "2026-12-06T23:42:39Z",
+      "updatedAt": "2026-12-06T23:58:28Z",
       "createdAt": "2026-12-06T23:42:33Z",
       "tracks": [
         "ai-apps",
@@ -3818,6 +3826,24 @@
       ]
     },
     {
+      "name": "Recursion",
+      "category": "Data Structures & Algorithms",
+      "projects": [
+        "gh:tiger-portfolio-automation",
+        "gh:The-Autonomous-Content-Curator-Summarizer",
+        "gh:World-Cup-Predictor",
+        "gh:Plastic-Man-Game",
+        "gdb:artwork",
+        "gdb:bst-validity-checker",
+        "gdb:course-information-derived-classes",
+        "gdb:graph-representations",
+        "gdb:lucky-7-dice-roll",
+        "gdb:min-max-median-generic-methods",
+        "gdb:rest-api",
+        "gdb:students-generic-class"
+      ]
+    },
+    {
       "name": "Dynamic Arrays",
       "category": "Data Structures & Algorithms",
       "projects": [
@@ -3830,23 +3856,6 @@
         "gdb:min-max-median-generic-methods",
         "gdb:online-shopping-cart-part-2",
         "gdb:plant-information-arraylist",
-        "gdb:rest-api",
-        "gdb:students-generic-class"
-      ]
-    },
-    {
-      "name": "Recursion",
-      "category": "Data Structures & Algorithms",
-      "projects": [
-        "gh:The-Autonomous-Content-Curator-Summarizer",
-        "gh:World-Cup-Predictor",
-        "gh:Plastic-Man-Game",
-        "gdb:artwork",
-        "gdb:bst-validity-checker",
-        "gdb:course-information-derived-classes",
-        "gdb:graph-representations",
-        "gdb:lucky-7-dice-roll",
-        "gdb:min-max-median-generic-methods",
         "gdb:rest-api",
         "gdb:students-generic-class"
       ]

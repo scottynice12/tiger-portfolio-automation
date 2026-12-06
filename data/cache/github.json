@@ -1417,7 +1417,7 @@
   }
  },
  "tiger-portfolio-automation": {
-  "pushedAt": "2026-12-06T23:42:39Z",
+  "pushedAt": "2026-12-06T23:58:28Z",
   "project": {
    "id": "gh:tiger-portfolio-automation",
    "source": "github",
@@ -1469,6 +1469,10 @@
     },
     {
      "name": "2D Arrays / Grids",
+     "category": "Data Structures & Algorithms"
+    },
+    {
+     "name": "Recursion",
      "category": "Data Structures & Algorithms"
     },
     {
@@ -1530,9 +1534,9 @@
    ],
    "proof": "Shows the developer integrates large language models into a working product, uses polymorphism so new types plug in without rewriting callers and works with relational databases.",
    "level": "Advanced",
-   "loc": 434,
+   "loc": 454,
    "stars": 0,
-   "updatedAt": "2026-12-06T23:42:39Z",
+   "updatedAt": "2026-12-06T23:58:28Z",
    "createdAt": "2026-12-06T23:42:33Z"
   }
  }
