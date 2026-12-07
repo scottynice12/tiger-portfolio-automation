@@ -596,7 +596,7 @@ All commands run inside the `tiger-portfolio-automation` folder.
 The project is published:
 
 - **Repo:** https://github.com/scottynice12/tiger-portfolio-automation (public)
-- **Live site:** https://scottynice12.github.io/tiger-portfolio-automation/ (GitHub Pages, served from `docs/`)
+- **Live site:** https://tigerportfolioautomation.devs.li (GitHub Pages, served from `docs/`, on a free [devs.li](https://devs.li) subdomain: a `CNAME` record pointing to `scottynice12.github.io`, plus the `docs/CNAME` file. The old github.io link redirects here.)
 - **Daily refresh:** `.github/workflows/daily.yml` rebuilds the site **every day at 12:00 UTC**, and
   whenever you push changes to `onlinegdb/` or `config/`. It re-reads your GitHub repos and commits
   the refreshed site, with nothing running on your computer.
