@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-06T23:58:36.308Z",
-  "week": "2026-W49",
+  "generatedAt": "2026-12-08T01:23:42.321Z",
+  "week": "2026-W50",
   "profile": {
     "name": "Scott Tran",
     "headline": "Software developer: object-oriented design, backend services, embedded systems and AI tooling",
@@ -9,22 +9,18 @@
     }
   },
   "focus": {
-    "id": "backend",
-    "name": "Backend Services & APIs",
-    "pitch": "Every product needs reliable services behind it. Employers look for people who can design endpoints, model data and handle errors cleanly.",
-    "momentum": 0.008908177249885792,
-    "trendMeasuredAt": "2026-12-06T22:22:25.261Z",
+    "id": "oop-systems",
+    "name": "Object-Oriented Software Engineering",
+    "pitch": "Large codebases at banks, game studios and enterprise shops run on C++ and Java. Clean class design is the core skill they screen for.",
+    "momentum": 0.10411064156742221,
+    "trendMeasuredAt": "2026-12-08T01:23:42.317Z",
     "trendTopics": [
-      "fastapi",
-      "rest-api",
-      "backend"
+      "object-oriented-programming",
+      "cpp",
+      "java"
     ]
   },
   "upcoming": [
-    {
-      "id": "oop-systems",
-      "name": "Object-Oriented Software Engineering"
-    },
     {
       "id": "data-automation",
       "name": "Data Pipelines & Automation"
@@ -32,6 +28,10 @@
     {
       "id": "fullstack",
       "name": "Full-Stack Web Development"
+    },
+    {
+      "id": "ai-apps",
+      "name": "AI & LLM Applications"
     }
   ],
   "tracks": [
@@ -68,182 +68,20 @@
       "name": "Game & Interactive Development"
     }
   ],
-  "spotlight": "gdb:amazon-locker-management-system-python",
+  "spotlight": "gdb:graph-representations",
   "featured": [
     {
-      "id": "gdb:amazon-locker-management-system-python",
+      "id": "gdb:plant-information-arraylist",
       "source": "onlinegdb",
-      "title": "Amazon Locker Management System (Python)",
-      "url": "",
-      "language": "Python",
-      "languages": [
-        "Python"
-      ],
-      "summary": "The Problem Design a system for managing Amazon Lockers in a city. Lockers come in three sizes: Small, Medium, and Large.Packages have a specific size and a unique tracking ID. The system must dynamically find and allocate the smallest available locker that fits the package. Upon delivery, a unique 6-digit PIN is gener",
-      "hasDescription": true,
-      "skills": [
-        {
-          "name": "Classes & Objects",
-          "category": "OOP & Design"
-        },
-        {
-          "name": "Constructors & Destructors",
-          "category": "OOP & Design"
-        },
-        {
-          "name": "Hash Maps",
-          "category": "Data Structures & Algorithms"
-        },
-        {
-          "name": "Sorting & Searching",
-          "category": "Data Structures & Algorithms"
-        },
-        {
-          "name": "String Manipulation",
-          "category": "Data Structures & Algorithms"
-        },
-        {
-          "name": "Lambdas",
-          "category": "Language Features"
-        },
-        {
-          "name": "Exception Handling",
-          "category": "Language Features"
-        },
-        {
-          "name": "Input Validation",
-          "category": "Engineering Practices"
-        },
-        {
-          "name": "Randomization / Simulation",
-          "category": "Engineering Practices"
-        }
-      ],
-      "proof": "Shows the developer picks the right data structure for fast lookups, implements and applies sorting and search algorithms and handles failure cases instead of letting the program crash.",
-      "level": "Advanced",
-      "loc": 120,
-      "classes": [
-        "LockerSize",
-        "Package",
-        "Locker",
-        "MockDatabase",
-        "LockerSystem"
-      ],
-      "files": [
-        "main.py"
-      ],
-      "preview": {
-        "file": "main.py",
-        "code": "class LockerSize:\n    SMALL = 1\n    MEDIUM = 2\n    LARGE = 3\n\nclass Package:\n    def __init__(self, package_id: str, size: int):\n        self.package_id = package_id\n        self.size = size\n\nclass Locker:\n    def __init__(self, locker_id: str, size: int):\n        self.locker_id = locker_id\n        self.size = size\n        self.is_occupied = False\n        self.current_package = None\n        self.pin = None \n        self.failed_attempts = 0 \n\n    def pack(self, package: Package) -> str:\n        if self.is_occupied:\n            raise ValueError(f\"Locker {self.locker_id} is already occupied.\")\n        if package.size > self.size:\n            raise ValueError(\"Package is too large for this locker.\")\n            \n        self.is_occupied = True\n        self.current_package = package\n        self.pin = str(random.randint(100000, 999999))\n        self.failed_attempts = 0\n        return self.pin\n\n    def unpack(self) -> Package:\n        if not self.is_occupied:\n            raise ValueError(\"Cannot unpack an empty locker.\")\n        pkg = self.current_package\n        self.is_occupied = False\n        self.current_package = None\n        self.pin = None\n        self.failed_attempts = 0\n        return pkg"
-      },
-      "updatedAt": null,
-      "createdAt": null,
-      "baseline": true,
-      "described": false,
-      "sourceKey": "d523eeb8502e813d",
-      "example": false,
-      "fit": 5
-    },
-    {
-      "id": "gdb:rest-api",
-      "source": "onlinegdb",
-      "title": "Rest API",
+      "title": "Plant Information (ArrayList)",
       "url": "",
       "language": "Java",
       "languages": [
         "Java"
       ],
-      "summary": "A 147-line Java program built around  Book, BookHandler, BookStore, JsonUtil classes, using classes & objects, encapsulation, constructors & destructors.",
-      "hasDescription": false,
-      "skills": [
-        {
-          "name": "Classes & Objects",
-          "category": "OOP & Design"
-        },
-        {
-          "name": "Encapsulation",
-          "category": "OOP & Design"
-        },
-        {
-          "name": "Constructors & Destructors",
-          "category": "OOP & Design"
-        },
-        {
-          "name": "Polymorphism",
-          "category": "OOP & Design"
-        },
-        {
-          "name": "Abstraction & Interfaces",
-          "category": "OOP & Design"
-        },
-        {
-          "name": "String Manipulation",
-          "category": "Data Structures & Algorithms"
-        },
-        {
-          "name": "Dynamic Arrays",
-          "category": "Data Structures & Algorithms"
-        },
-        {
-          "name": "Hash Maps",
-          "category": "Data Structures & Algorithms"
-        },
-        {
-          "name": "Recursion",
-          "category": "Data Structures & Algorithms"
-        }
-      ],
-      "proof": "Shows the developer uses polymorphism so new types plug in without rewriting callers, separates what a component does from how it does it and protects object state behind a clean public interface.",
-      "level": "Advanced",
-      "loc": 147,
-      "classes": [
-        "Book",
-        "BookHandler",
-        "BookStore",
-        "JsonUtil",
-        "Main"
-      ],
-      "files": [
-        "Book.java",
-        "BookHandler.java",
-        "BookStore.java",
-        "JsonUtil.java",
-        "Main.java"
-      ],
-      "preview": {
-        "file": "BookHandler.java",
-        "code": "public class BookHandler implements HttpHandler {\n    private final BookStore store = new BookStore();\n\n    @Override\n    public void handle(HttpExchange ex) throws IOException {\n        String method = ex.getRequestMethod();\n        String path   = ex.getRequestURI().getPath();\n\n        ex.getResponseHeaders().add(\"Access-Control-Allow-Origin\", \"*\");\n        ex.getResponseHeaders().add(\"Content-Type\", \"application/json\");\n\n        if (method.equals(\"GET\") && path.equals(\"/books\")) {\n            handleGetAll(ex);\n        } else if (method.equals(\"GET\") && path.matches(\"/books/\\\\d+\")) {\n            handleGetOne(ex, extractId(path));\n        } else if (method.equals(\"POST\") && path.equals(\"/books\")) {\n            handleCreate(ex);\n        } else if (method.equals(\"PUT\") && path.matches(\"/books/\\\\d+\")) {\n            handleUpdate(ex, extractId(path));\n        } else if (method.equals(\"DELETE\") && path.matches(\"/books/\\\\d+\")) {\n            handleDelete(ex, extractId(path));\n        } else {\n            sendResponse(ex, 404, \"{\\\"error\\\":\\\"Not found\\\"}\");\n        }\n    }\n\n    private void handleGetAll(HttpExchange ex) throws IOException {\n        sendResponse(ex, 200, JsonUtil.toJson(store.getAll()));\n    }\n\n    private void handleGetOne(HttpExchange ex, int id) throws IOException {\n        Book book = store.getById(id);\n        if (book == null) sendResponse(ex, 404, \"{\\\"error\\\":\\\"Not found\\\"}\");\n        else sendResponse(ex, 200, JsonUtil.toJson(book));\n    }\n\n    private void handleCreate(HttpExchange ex) throws IOException {\n        String body   = readBody(ex);\n        String title  = JsonUtil.parseField(body, \"title\");\n        String author = JsonUtil.parseField(body, \"author\");"
-      },
-      "updatedAt": null,
-      "createdAt": null,
-      "baseline": true,
-      "described": false,
-      "sourceKey": "5884dfb53b8812e4",
-      "example": false,
-      "fit": 5.9
-    },
-    {
-      "id": "gh:ats-pulse",
-      "source": "github",
-      "title": "Ats Pulse",
-      "repo": "ats-pulse",
-      "url": "https://github.com/scottynice12/ats-pulse",
-      "homepage": "https://ats-pulse.devs.li",
-      "language": "TypeScript",
-      "languages": [
-        "TypeScript",
-        "PLpgSQL",
-        "JavaScript",
-        "Python",
-        "CSS"
-      ],
-      "summary": "Recruiter tool that scores how well a fake resume matches a job post, like an ATS. Next.js + TypeScript front end, Supabase Postgres doing the scoring and privacy rules in SQL, and an optional Python + Gemini service for AI notes and a fake resume writer.",
+      "summary": "Given a base Plant class and a derived Flower class, complete main() to create an ArrayList called myGarden. The ArrayList should be able to store objects that belong to the Plant class or the Flower class. Create a method called printArrayList(), that uses the printInfo() methods defined in the respective classes and ",
       "hasDescription": true,
       "skills": [
-        {
-          "name": "Abstraction & Interfaces",
-          "category": "OOP & Design"
-        },
         {
           "name": "Classes & Objects",
           "category": "OOP & Design"
@@ -253,70 +91,214 @@
           "category": "OOP & Design"
         },
         {
-          "name": "Sorting & Searching",
+          "name": "Polymorphism",
+          "category": "OOP & Design"
+        },
+        {
+          "name": "Encapsulation",
+          "category": "OOP & Design"
+        },
+        {
+          "name": "Abstraction & Interfaces",
+          "category": "OOP & Design"
+        },
+        {
+          "name": "Dynamic Arrays",
           "category": "Data Structures & Algorithms"
-        },
-        {
-          "name": "Concurrency",
-          "category": "Language Features"
-        },
-        {
-          "name": "Exception Handling",
-          "category": "Language Features"
-        },
-        {
-          "name": "Lambdas",
-          "category": "Language Features"
-        },
-        {
-          "name": "FastAPI",
-          "category": "Frameworks & Tools"
-        },
-        {
-          "name": "Next.js",
-          "category": "Frameworks & Tools"
-        },
-        {
-          "name": "React",
-          "category": "Frameworks & Tools"
-        },
-        {
-          "name": "SQL / Databases",
-          "category": "Frameworks & Tools"
-        },
-        {
-          "name": "Supabase",
-          "category": "Frameworks & Tools"
-        },
-        {
-          "name": "REST APIs",
-          "category": "Frameworks & Tools"
-        },
-        {
-          "name": "LLM Integration",
-          "category": "Frameworks & Tools"
         }
       ],
-      "proof": "Shows the developer integrates large language models into a working product, builds class hierarchies so shared behavior lives in one place and designs and queries a real database.",
+      "proof": "Shows the developer uses polymorphism so new types plug in without rewriting callers, builds class hierarchies so shared behavior lives in one place and separates what a component does from how it does it.",
       "level": "Advanced",
-      "loc": 545,
-      "stars": 0,
-      "updatedAt": "2026-12-06T20:47:39Z",
-      "createdAt": "2026-06-09T02:10:08Z",
-      "fit": 12.7
+      "loc": 88,
+      "classes": [
+        "Flower",
+        "Plant",
+        "PlantArrayListExample"
+      ],
+      "files": [
+        "Flower.java",
+        "Plant.java",
+        "PlantArrayListExample.java"
+      ],
+      "preview": {
+        "file": "PlantArrayListExample.java",
+        "code": "public class PlantArrayListExample {\n\n   // TODO: Define a printArrayList method that prints an ArrayList of plant (or flower) objects\n   public static void printArrayList(ArrayList<Plant> myGarden) {\n      for (int i = 0; i < myGarden.size(); i++) {\n         System.out.println(\"Plant \" + (i + 1) + \" Information: \");\n         myGarden.get(i).printInfo();\n         System.out.println();\n      }\n   }\n\n   public static void main(String[] args) {\n      Scanner scnr = new Scanner(System.in);\n\n      // TODO: Declare an ArrayList called myGarden that can hold objects of type Plant\n      ArrayList<Plant> myGarden = new ArrayList<>();\n\n      // TODO: Declare variables\n      String input;\n      String plantName;\n      String plantCost;\n      String colorOfFlowers;\n      boolean isAnnual;\n\n      input = scnr.next();\n\n      while (!input.equals(\"-1\")) {\n\n         if (input.equals(\"plant\")) {\n            // Read plant name and cost\n            plantName = scnr.next();\n            plantCost = scnr.next();\n\n            Plant p = new Plant();\n            p.setPlantName(plantName);\n            p.setPlantCost(plantCost);\n\n            myGarden.add(p);\n         }\n         else if (input.equals(\"flower\")) {"
+      },
+      "updatedAt": null,
+      "createdAt": null,
+      "baseline": true,
+      "described": false,
+      "sourceKey": "5eee95b0ba05f2bc",
+      "example": false,
+      "fit": 11.9
     },
     {
-      "id": "gh:Log-Processing-Language-Alerting-Pipeline",
-      "source": "github",
-      "title": "Log Processing Language Alerting Pipeline",
-      "repo": "Log-Processing-Language-Alerting-Pipeline",
-      "url": "https://github.com/scottynice12/Log-Processing-Language-Alerting-Pipeline",
-      "homepage": "",
+      "id": "gdb:graph-representations",
+      "source": "onlinegdb",
+      "title": "Graph Representations",
+      "url": "",
       "language": "Java",
       "languages": [
         "Java"
       ],
-      "summary": "I built a Java log-processing CLI that parses application logs by severity, extracts API latency metrics, deduplicates repeated errors with a HashMap, triggers threshold alerts, and exports incident reports",
+      "summary": "Step 1: Inspect Vertex.java, Edge.java, and DirectedGraph.java Inspect the Vertex class declaration in the Vertex.java file. Access Vertex.java by clicking on the orange arrow next to LabProgram.java at the top of the coding window. The Vertex class represents a graph vertex and has a string for the vertex label. Inspe",
+      "hasDescription": true,
+      "skills": [
+        {
+          "name": "Classes & Objects",
+          "category": "OOP & Design"
+        },
+        {
+          "name": "Inheritance",
+          "category": "OOP & Design"
+        },
+        {
+          "name": "Polymorphism",
+          "category": "OOP & Design"
+        },
+        {
+          "name": "Constructors & Destructors",
+          "category": "OOP & Design"
+        },
+        {
+          "name": "Encapsulation",
+          "category": "OOP & Design"
+        },
+        {
+          "name": "Abstraction & Interfaces",
+          "category": "OOP & Design"
+        },
+        {
+          "name": "Dynamic Arrays",
+          "category": "Data Structures & Algorithms"
+        },
+        {
+          "name": "String Manipulation",
+          "category": "Data Structures & Algorithms"
+        },
+        {
+          "name": "Recursion",
+          "category": "Data Structures & Algorithms"
+        }
+      ],
+      "proof": "Shows the developer uses polymorphism so new types plug in without rewriting callers, builds class hierarchies so shared behavior lives in one place and separates what a component does from how it does it.",
+      "level": "Advanced",
+      "loc": 532,
+      "classes": [
+        "AddEdgeCommand",
+        "AddVertexCommand",
+        "AdjacencyListGraph",
+        "AdjacencyListVertex",
+        "AdjacencyMatrixGraph",
+        "DirectedGraph",
+        "DirectedGraphTestCommand",
+        "Edge"
+      ],
+      "files": [
+        "AddEdgeCommand.java",
+        "AddVertexCommand.java",
+        "AdjacencyListGraph.java",
+        "AdjacencyListVertex.java",
+        "AdjacencyMatrixGraph.java",
+        "DirectedGraph.java",
+        "DirectedGraphTestCommand.java",
+        "Edge.java",
+        "GetVertexCommand.java",
+        "HasEdgeCommand.java",
+        "LabProgram.java",
+        "VerifyEdgesFromCommand.java",
+        "VerifyEdgesToCommand.java",
+        "Vertex.java"
+      ],
+      "preview": {
+        "file": "LabProgram.java",
+        "code": "abstract base class for a directed, unweighted graph.\n\nStep 2: Inspect AdjacencyListGraph.java and AdjacencyListVertex.java\nThe AdjacencyListGraph class inherits from DirectedGraph and is declared in \nAdjacencyListGraph.java. \nThe vertices field is an ArrayList of AdjacencyListVertex references. \nThe ArrayList contains all the graph's vertices.\n\nThe AdjacencyListVertex class inherits \nfrom Vertex and is declared in the read only AdjacencyListVertex.java file. \nThe adjacent field is an ArrayList of references to adjacent vertices.\n\nStep 3: Inspect AdjacencyMatrixGraph.java\nThe AdjacencyMatrixGraph class inherits from DirectedGraph and \nis declared in AdjacencyMatrixGraph.java. The vertices field is an ArrayList of Vertex references. \nThe ArrayList contains all the graph's vertices. The matrixRows field is an ArrayList of matrix rows.\nEach row itself is an ArrayList of boolean values. \nIf matrixRows[X][Y] is true, then an edge exists from vertices[X] to vertices[Y].\n\nIndices in vertices correspond to indices in matrixRows. So if vertex \"C\" \nexists at index 2 in vertices, then row 2 and \ncolumn 2 in the matrix correspond to vertex \"C\".\n\nStep 4: Implement the AdjacencyListGraph class\nImplement the required methods in AdjacencyListGraph.\nEach method has a comment indicating the required functionality.\nThe vertices ArrayList must be used to store the graph's vertices and must not be removed. \nNew methods can be added, if needed, but existing method signatures must not change.\n\nStep 5: Implement the AdjacencyMatrixGraph class\nImplement the required methods in AdjacencyMatrixGraph.\nEach method has a comment indicating the required functionality.\nThe vertices and matrixRows ArrayLists must be used to store the graph's vertices and adjacency matrix, \nrespectively. Both must not be removed. New methods can be added,\nif needed, \nbut existing method signatures must not change.\n\nStep 6: Test in develop mode, then submit\nFile LabProgram.java contains test cases for each graph operation. \nThe test operations are first run on an AdjacencyListGraph. "
+      },
+      "updatedAt": null,
+      "createdAt": null,
+      "baseline": true,
+      "described": false,
+      "sourceKey": "b6a4e62d083f0a25",
+      "example": false,
+      "fit": 10.7
+    },
+    {
+      "id": "gh:velxio-arduino-claw-machine",
+      "source": "github",
+      "title": "Velxio Arduino Claw Machine",
+      "repo": "velxio-arduino-claw-machine",
+      "url": "https://github.com/scottynice12/velxio-arduino-claw-machine",
+      "homepage": "https://velxio.dev/project/6daf7c90-578f-4d7b-9889-a37f59b59bf2",
+      "language": "C++",
+      "languages": [
+        "C++"
+      ],
+      "summary": "A browser-based interactive claw machine simulator built for Velxio using an Arduino Uno, push-button inputs, and modular C++ firmware logic.",
+      "hasDescription": true,
+      "skills": [
+        {
+          "name": "Classes & Objects",
+          "category": "OOP & Design"
+        },
+        {
+          "name": "Inheritance",
+          "category": "OOP & Design"
+        },
+        {
+          "name": "Polymorphism",
+          "category": "OOP & Design"
+        },
+        {
+          "name": "Abstraction & Interfaces",
+          "category": "OOP & Design"
+        },
+        {
+          "name": "Encapsulation",
+          "category": "OOP & Design"
+        },
+        {
+          "name": "Constructors & Destructors",
+          "category": "OOP & Design"
+        },
+        {
+          "name": "Statistics / Simulation",
+          "category": "Data Structures & Algorithms"
+        },
+        {
+          "name": "Pointers & Memory",
+          "category": "Language Features"
+        },
+        {
+          "name": "Structs",
+          "category": "Language Features"
+        },
+        {
+          "name": "Arduino",
+          "category": "Frameworks & Tools"
+        },
+        {
+          "name": "Game Loop",
+          "category": "Engineering Practices"
+        }
+      ],
+      "proof": "Shows the developer uses polymorphism so new types plug in without rewriting callers, builds class hierarchies so shared behavior lives in one place and separates what a component does from how it does it.",
+      "level": "Advanced",
+      "loc": 112,
+      "stars": 0,
+      "updatedAt": "2026-11-16T18:08:41Z",
+      "createdAt": "2026-11-16T17:26:48Z",
+      "fit": 9.5
+    },
+    {
+      "id": "gdb:grocery-list-editor-with-undo-stack",
+      "source": "onlinegdb",
+      "title": "Grocery List Editor With Undo Stack",
+      "url": "",
+      "language": "Java",
+      "languages": [
+        "Java"
+      ],
+      "summary": "In this lab a grocery list editor with undo functionality is implemented. Step 1: Inspect the UndoCommand abstract base class The read-only UndoCommand.java file has a declaration for the UndoCommand abstract base class. Access UndoCommand.java by clicking on the orange arrow next to LabProgram.java at the top of the c",
       "hasDescription": true,
       "skills": [
         {
@@ -332,61 +314,7 @@
           "category": "OOP & Design"
         },
         {
-          "name": "Dynamic Arrays",
-          "category": "Data Structures & Algorithms"
-        },
-        {
-          "name": "Hash Maps",
-          "category": "Data Structures & Algorithms"
-        },
-        {
-          "name": "Exception Handling",
-          "category": "Language Features"
-        },
-        {
-          "name": "File I/O",
-          "category": "Language Features"
-        },
-        {
-          "name": "SQL / Databases",
-          "category": "Frameworks & Tools"
-        },
-        {
-          "name": "REST APIs",
-          "category": "Frameworks & Tools"
-        },
-        {
-          "name": "Menu-Driven CLI",
-          "category": "Engineering Practices"
-        }
-      ],
-      "proof": "Shows the developer designs and queries a real database, separates what a component does from how it does it and builds or consumes web APIs.",
-      "level": "Advanced",
-      "loc": 164,
-      "stars": 0,
-      "updatedAt": "2026-12-04T05:40:00Z",
-      "createdAt": "2026-06-05T04:40:45Z",
-      "fit": 9.2
-    },
-    {
-      "id": "gh:tiger-portfolio-automation",
-      "source": "github",
-      "title": "Tiger Portfolio Automation",
-      "repo": "tiger-portfolio-automation",
-      "url": "https://github.com/scottynice12/tiger-portfolio-automation",
-      "homepage": "https://scottynice12.github.io/tiger-portfolio-automation/",
-      "language": "Java",
-      "languages": [
-        "Java",
-        "JavaScript",
-        "Python",
-        "C++"
-      ],
-      "summary": "Self-updating developer portfolio: pulls GitHub and OnlineGDB work, detects the skills in each project, and rotates featured projects weekly by industry demand.",
-      "hasDescription": true,
-      "skills": [
-        {
-          "name": "Classes & Objects",
+          "name": "Inheritance",
           "category": "OOP & Design"
         },
         {
@@ -394,11 +322,11 @@
           "category": "OOP & Design"
         },
         {
-          "name": "Abstraction & Interfaces",
+          "name": "Constructors & Destructors",
           "category": "OOP & Design"
         },
         {
-          "name": "Hash Maps",
+          "name": "Dynamic Arrays",
           "category": "Data Structures & Algorithms"
         },
         {
@@ -406,102 +334,53 @@
           "category": "Data Structures & Algorithms"
         },
         {
-          "name": "Linked Structures",
-          "category": "Data Structures & Algorithms"
-        },
-        {
-          "name": "Sorting & Searching",
-          "category": "Data Structures & Algorithms"
-        },
-        {
           "name": "String Manipulation",
           "category": "Data Structures & Algorithms"
-        },
-        {
-          "name": "2D Arrays / Grids",
-          "category": "Data Structures & Algorithms"
-        },
-        {
-          "name": "Recursion",
-          "category": "Data Structures & Algorithms"
-        },
-        {
-          "name": "Smart Pointers",
-          "category": "Language Features"
-        },
-        {
-          "name": "File I/O",
-          "category": "Language Features"
-        },
-        {
-          "name": "Concurrency",
-          "category": "Language Features"
-        },
-        {
-          "name": "Exception Handling",
-          "category": "Language Features"
-        },
-        {
-          "name": "Node.js",
-          "category": "Frameworks & Tools"
-        },
-        {
-          "name": "SQL / Databases",
-          "category": "Frameworks & Tools"
-        },
-        {
-          "name": "REST APIs",
-          "category": "Frameworks & Tools"
-        },
-        {
-          "name": "LLM Integration",
-          "category": "Frameworks & Tools"
-        },
-        {
-          "name": "HTML / CSS / JavaScript",
-          "category": "Frameworks & Tools"
-        },
-        {
-          "name": "Input Validation",
-          "category": "Engineering Practices"
-        },
-        {
-          "name": "Menu-Driven CLI",
-          "category": "Engineering Practices"
-        },
-        {
-          "name": "Testing",
-          "category": "Engineering Practices"
-        },
-        {
-          "name": "Randomization / Simulation",
-          "category": "Engineering Practices"
-        },
-        {
-          "name": "GitHub Actions",
-          "category": "Engineering Practices"
         }
       ],
-      "proof": "Shows the developer integrates large language models into a working product, uses polymorphism so new types plug in without rewriting callers and works with relational databases.",
+      "proof": "Shows the developer uses polymorphism so new types plug in without rewriting callers, builds class hierarchies so shared behavior lives in one place and separates what a component does from how it does it.",
       "level": "Advanced",
-      "loc": 454,
-      "stars": 0,
-      "updatedAt": "2026-12-06T23:58:28Z",
-      "createdAt": "2026-12-06T23:42:33Z",
-      "fit": 8.5
+      "loc": 132,
+      "classes": [
+        "GroceryList",
+        "InsertAtCommand",
+        "LabProgram",
+        "RemoveLastCommand",
+        "SwapCommand",
+        "UndoCommand"
+      ],
+      "files": [
+        "GroceryList.java",
+        "InsertAtCommand.java",
+        "LabProgram.java",
+        "RemoveLastCommand.java",
+        "SwapCommand.java",
+        "UndoCommand.java"
+      ],
+      "preview": {
+        "file": "LabProgram.java",
+        "code": "public class LabProgram {\n\tpublic static void main(String[] args) {\n      Scanner scnr = new Scanner(System.in);\n\t\tGroceryList groceryList = new GroceryList(); //creates a list of grocery food\n\t\tPrintWriter testFeedback = new PrintWriter(System.out); //prepares a way to display items on the screen\n\n\t\tString command;\n\t\tboolean quit = false; //keeps running till you say quit\n\n\t\twhile (!quit) {\n\t\t\tcommand = scnr.nextLine();\n\n\t\t\t// Process user input\n\t\t\tif (command.equals(\"print\")) {\n\t\t\t\tgroceryList.print(testFeedback);\n\t\t\t} else if (0 == command.indexOf(\"add \")) {\n\t\t\t\tgroceryList.addWithUndo(command.substring(4));\n\t\t\t} else if (0 == command.indexOf(\"removeat \")) {\n\t\t\t\tint index = Integer.parseInt(command.substring(9));\n\t\t\t\tgroceryList.removeAtWithUndo(index);\n\t\t\t\t//swap logic \n\t\t\t} else if (0 == command.indexOf(\"swap \")) {\n\t\t\t\tint index1 = -1, index2 = -1;\n\t\t\t\tString str = command.substring(5);\n\n\t\t\t\tif (str.indexOf(\" \") != -1) {\n\t\t\t\t\tindex1 = Integer.parseInt(str.substring(0, 1));\n\t\t\t\t\tindex2 = Integer.parseInt(str.substring(2, 3));\n\t\t\t\t\tgroceryList.swapWithUndo(index1, index2);\n\t\t\t\t} else {\n\t\t\t\t\tSystem.out.print(\"\\\"swap\\\" command requires two indices, separated \");\n\t\t\t\t\tSystem.out.println(\"by a space. Ex: swap 2 5\");\n\t\t\t\t}\n\t\t\t\t//undo logic if you typed undo\n\t\t\t} else if (command.equals(\"undo\")) {\n\t\t\t\tif (0 == groceryList.getUndoStackSize()) {\n\t\t\t\t\tSystem.out.println(\"Cannot execute undo because undo stack is empty\");\n\t\t\t\t} else {\n\t\t\t\t\tgroceryList.executeUndo();\n\t\t\t\t}"
+      },
+      "updatedAt": null,
+      "createdAt": null,
+      "baseline": true,
+      "described": false,
+      "sourceKey": "f967939cfec360d7",
+      "example": false,
+      "fit": 10.7
     },
     {
-      "id": "gh:git-request-triage",
+      "id": "gh:ArcadeGame",
       "source": "github",
-      "title": "Git Request Triage",
-      "repo": "git-request-triage",
-      "url": "https://github.com/scottynice12/git-request-triage",
-      "homepage": "https://git-request-triage.onrender.com/",
-      "language": "Python",
+      "title": "ArcadeGame",
+      "repo": "ArcadeGame",
+      "url": "https://github.com/scottynice12/ArcadeGame",
+      "homepage": "",
+      "language": "C++",
       "languages": [
-        "Python"
+        "C++"
       ],
-      "summary": "AI-powered request triage tool that transforms messy team communications into structured, actionable developer data using FastAPI and Gemini.",
+      "summary": "A retro 2D arcade space shooter built in C++ using SFML. Move your ship, shoot incoming targets, and see how long you can survive in this fast-paced arcade game!",
       "hasDescription": true,
       "skills": [
         {
@@ -513,33 +392,116 @@
           "category": "OOP & Design"
         },
         {
+          "name": "Polymorphism",
+          "category": "OOP & Design"
+        },
+        {
+          "name": "Abstraction & Interfaces",
+          "category": "OOP & Design"
+        },
+        {
+          "name": "Encapsulation",
+          "category": "OOP & Design"
+        },
+        {
+          "name": "Constructors & Destructors",
+          "category": "OOP & Design"
+        },
+        {
+          "name": "Dynamic Arrays",
+          "category": "Data Structures & Algorithms"
+        },
+        {
+          "name": "Pointers & Memory",
+          "category": "Language Features"
+        },
+        {
+          "name": "Smart Pointers",
+          "category": "Language Features"
+        },
+        {
+          "name": "STL Algorithms",
+          "category": "Language Features"
+        },
+        {
+          "name": "Lambdas",
+          "category": "Language Features"
+        },
+        {
+          "name": "SFML",
+          "category": "Frameworks & Tools"
+        },
+        {
+          "name": "Randomization / Simulation",
+          "category": "Engineering Practices"
+        },
+        {
+          "name": "Game Loop",
+          "category": "Engineering Practices"
+        }
+      ],
+      "proof": "Shows the developer uses polymorphism so new types plug in without rewriting callers, builds class hierarchies so shared behavior lives in one place and separates what a component does from how it does it.",
+      "level": "Advanced",
+      "loc": 117,
+      "stars": 1,
+      "updatedAt": "2026-09-24T00:37:53Z",
+      "createdAt": "2026-09-24T00:36:30Z",
+      "fit": 9.5
+    },
+    {
+      "id": "gh:SGC3.0",
+      "source": "github",
+      "title": "SGC3.0",
+      "repo": "SGC3.0",
+      "url": "https://github.com/scottynice12/SGC3.0",
+      "homepage": "https://scottynice12.github.io/SGC3.0/",
+      "language": "Java",
+      "languages": [
+        "Java"
+      ],
+      "summary": "This is the final grade calculator. It works in an advanced way where you can add Grade percentage and then you can also weight percentage for all of them so you can see what your final grade is. You can also calculate remaining grade goal by putting in remaining weight percentage.",
+      "hasDescription": true,
+      "skills": [
+        {
+          "name": "Classes & Objects",
+          "category": "OOP & Design"
+        },
+        {
+          "name": "Inheritance",
+          "category": "OOP & Design"
+        },
+        {
+          "name": "Abstraction & Interfaces",
+          "category": "OOP & Design"
+        },
+        {
+          "name": "Encapsulation",
+          "category": "OOP & Design"
+        },
+        {
+          "name": "2D Arrays / Grids",
+          "category": "Data Structures & Algorithms"
+        },
+        {
+          "name": "Lambdas",
+          "category": "Language Features"
+        },
+        {
           "name": "Exception Handling",
           "category": "Language Features"
         },
         {
-          "name": "Concurrency",
-          "category": "Language Features"
-        },
-        {
-          "name": "FastAPI",
-          "category": "Frameworks & Tools"
-        },
-        {
-          "name": "REST APIs",
-          "category": "Frameworks & Tools"
-        },
-        {
-          "name": "LLM Integration",
-          "category": "Frameworks & Tools"
+          "name": "Input Validation",
+          "category": "Engineering Practices"
         }
       ],
-      "proof": "Shows the developer integrates large language models into a working product, builds class hierarchies so shared behavior lives in one place and works with concurrent or asynchronous code.",
-      "level": "Intermediate",
-      "loc": 106,
-      "stars": 0,
-      "updatedAt": "2026-10-13T21:07:39Z",
-      "createdAt": "2026-10-13T19:51:44Z",
-      "fit": 8.9
+      "proof": "Shows the developer builds class hierarchies so shared behavior lives in one place, separates what a component does from how it does it and protects object state behind a clean public interface.",
+      "level": "Advanced",
+      "loc": 234,
+      "stars": 1,
+      "updatedAt": "2026-05-07T00:57:46Z",
+      "createdAt": "2026-05-07T00:46:23Z",
+      "fit": 9.2
     }
   ],
   "fresh": [
@@ -597,7 +559,7 @@
       "title": "Tiger Portfolio Automation",
       "repo": "tiger-portfolio-automation",
       "url": "https://github.com/scottynice12/tiger-portfolio-automation",
-      "homepage": "https://scottynice12.github.io/tiger-portfolio-automation/",
+      "homepage": "https://tigerportfolioautomation.devs.li",
       "language": "Java",
       "languages": [
         "Java",
@@ -709,8 +671,138 @@
       "level": "Advanced",
       "loc": 454,
       "stars": 0,
-      "updatedAt": "2026-12-06T23:58:28Z",
+      "updatedAt": "2026-12-07T00:14:20Z",
       "createdAt": "2026-12-06T23:42:33Z",
+      "tracks": [
+        "ai-apps",
+        "backend",
+        "oop-systems",
+        "data-automation",
+        "fullstack",
+        "devops-cloud"
+      ]
+    },
+    {
+      "id": "gh:ats-pulse",
+      "source": "github",
+      "title": "Ats Pulse",
+      "repo": "ats-pulse",
+      "url": "https://github.com/scottynice12/ats-pulse",
+      "homepage": "https://ats-pulse.devs.li",
+      "language": "TypeScript",
+      "languages": [
+        "TypeScript",
+        "PLpgSQL",
+        "JavaScript",
+        "Python",
+        "CSS"
+      ],
+      "summary": "Recruiter tool that scores how well a fake resume matches a job post, like an ATS. Next.js + TypeScript front end, Supabase Postgres doing the scoring and privacy rules in SQL, and an optional Python + Gemini service for AI notes and a fake resume writer.",
+      "hasDescription": true,
+      "skills": [
+        {
+          "name": "Abstraction & Interfaces",
+          "category": "OOP & Design"
+        },
+        {
+          "name": "Classes & Objects",
+          "category": "OOP & Design"
+        },
+        {
+          "name": "Inheritance",
+          "category": "OOP & Design"
+        },
+        {
+          "name": "Schema Design",
+          "category": "SQL & Data"
+        },
+        {
+          "name": "Constraints & Keys",
+          "category": "SQL & Data"
+        },
+        {
+          "name": "Joins",
+          "category": "SQL & Data"
+        },
+        {
+          "name": "Aggregation (GROUP BY)",
+          "category": "SQL & Data"
+        },
+        {
+          "name": "CTEs (WITH)",
+          "category": "SQL & Data"
+        },
+        {
+          "name": "Subqueries",
+          "category": "SQL & Data"
+        },
+        {
+          "name": "Conditional Logic (CASE)",
+          "category": "SQL & Data"
+        },
+        {
+          "name": "Indexes",
+          "category": "SQL & Data"
+        },
+        {
+          "name": "Data Cleaning",
+          "category": "SQL & Data"
+        },
+        {
+          "name": "String Manipulation",
+          "category": "Data Structures & Algorithms"
+        },
+        {
+          "name": "Sorting & Searching",
+          "category": "Data Structures & Algorithms"
+        },
+        {
+          "name": "Concurrency",
+          "category": "Language Features"
+        },
+        {
+          "name": "Exception Handling",
+          "category": "Language Features"
+        },
+        {
+          "name": "Lambdas",
+          "category": "Language Features"
+        },
+        {
+          "name": "SQL / Databases",
+          "category": "Frameworks & Tools"
+        },
+        {
+          "name": "FastAPI",
+          "category": "Frameworks & Tools"
+        },
+        {
+          "name": "Next.js",
+          "category": "Frameworks & Tools"
+        },
+        {
+          "name": "React",
+          "category": "Frameworks & Tools"
+        },
+        {
+          "name": "Supabase",
+          "category": "Frameworks & Tools"
+        },
+        {
+          "name": "REST APIs",
+          "category": "Frameworks & Tools"
+        },
+        {
+          "name": "LLM Integration",
+          "category": "Frameworks & Tools"
+        }
+      ],
+      "proof": "Shows the developer integrates large language models into a working product, structures complex queries into readable steps with CTEs and builds class hierarchies so shared behavior lives in one place.",
+      "level": "Advanced",
+      "loc": 851,
+      "stars": 0,
+      "updatedAt": "2026-12-07T00:12:40Z",
+      "createdAt": "2026-06-09T02:10:08Z",
       "tracks": [
         "ai-apps",
         "backend",
@@ -769,96 +861,6 @@
         "backend",
         "data-automation",
         "fullstack"
-      ]
-    },
-    {
-      "id": "gh:ats-pulse",
-      "source": "github",
-      "title": "Ats Pulse",
-      "repo": "ats-pulse",
-      "url": "https://github.com/scottynice12/ats-pulse",
-      "homepage": "https://ats-pulse.devs.li",
-      "language": "TypeScript",
-      "languages": [
-        "TypeScript",
-        "PLpgSQL",
-        "JavaScript",
-        "Python",
-        "CSS"
-      ],
-      "summary": "Recruiter tool that scores how well a fake resume matches a job post, like an ATS. Next.js + TypeScript front end, Supabase Postgres doing the scoring and privacy rules in SQL, and an optional Python + Gemini service for AI notes and a fake resume writer.",
-      "hasDescription": true,
-      "skills": [
-        {
-          "name": "Abstraction & Interfaces",
-          "category": "OOP & Design"
-        },
-        {
-          "name": "Classes & Objects",
-          "category": "OOP & Design"
-        },
-        {
-          "name": "Inheritance",
-          "category": "OOP & Design"
-        },
-        {
-          "name": "Sorting & Searching",
-          "category": "Data Structures & Algorithms"
-        },
-        {
-          "name": "Concurrency",
-          "category": "Language Features"
-        },
-        {
-          "name": "Exception Handling",
-          "category": "Language Features"
-        },
-        {
-          "name": "Lambdas",
-          "category": "Language Features"
-        },
-        {
-          "name": "FastAPI",
-          "category": "Frameworks & Tools"
-        },
-        {
-          "name": "Next.js",
-          "category": "Frameworks & Tools"
-        },
-        {
-          "name": "React",
-          "category": "Frameworks & Tools"
-        },
-        {
-          "name": "SQL / Databases",
-          "category": "Frameworks & Tools"
-        },
-        {
-          "name": "Supabase",
-          "category": "Frameworks & Tools"
-        },
-        {
-          "name": "REST APIs",
-          "category": "Frameworks & Tools"
-        },
-        {
-          "name": "LLM Integration",
-          "category": "Frameworks & Tools"
-        }
-      ],
-      "proof": "Shows the developer integrates large language models into a working product, builds class hierarchies so shared behavior lives in one place and designs and queries a real database.",
-      "level": "Advanced",
-      "loc": 545,
-      "stars": 0,
-      "updatedAt": "2026-12-06T20:47:39Z",
-      "createdAt": "2026-06-09T02:10:08Z",
-      "tracks": [
-        "ai-apps",
-        "backend",
-        "oop-systems",
-        "data-automation",
-        "fullstack",
-        "devops-cloud"
       ]
     },
     {
@@ -3877,6 +3879,21 @@
       ]
     },
     {
+      "name": "String Manipulation",
+      "category": "Data Structures & Algorithms",
+      "projects": [
+        "gh:tiger-portfolio-automation",
+        "gh:ats-pulse",
+        "gdb:amazon-locker-management-system-python",
+        "gdb:bst-validity-checker",
+        "gdb:graph-representations",
+        "gdb:grocery-list-editor-with-undo-stack",
+        "gdb:online-shopping-cart-part-2",
+        "gdb:rest-api",
+        "gdb:sorted-number-list-linked-lists"
+      ]
+    },
+    {
       "name": "LLM Integration",
       "category": "Frameworks & Tools",
       "projects": [
@@ -3919,20 +3936,6 @@
         "gdb:amazon-locker-management-system-python",
         "gdb:linked-list-random-node-java",
         "gdb:lucky-7-dice-roll"
-      ]
-    },
-    {
-      "name": "String Manipulation",
-      "category": "Data Structures & Algorithms",
-      "projects": [
-        "gh:tiger-portfolio-automation",
-        "gdb:amazon-locker-management-system-python",
-        "gdb:bst-validity-checker",
-        "gdb:graph-representations",
-        "gdb:grocery-list-editor-with-undo-stack",
-        "gdb:online-shopping-cart-part-2",
-        "gdb:rest-api",
-        "gdb:sorted-number-list-linked-lists"
       ]
     },
     {
@@ -4129,6 +4132,22 @@
       ]
     },
     {
+      "name": "Schema Design",
+      "category": "SQL & Data",
+      "projects": [
+        "gh:ats-pulse",
+        "gdb:donor-acquisition-loyalty-analysis"
+      ]
+    },
+    {
+      "name": "Constraints & Keys",
+      "category": "SQL & Data",
+      "projects": [
+        "gh:ats-pulse",
+        "gdb:donor-acquisition-loyalty-analysis"
+      ]
+    },
+    {
       "name": "FastAPI",
       "category": "Frameworks & Tools",
       "projects": [
@@ -4166,6 +4185,55 @@
       "projects": [
         "gh:The-Anachronistic-Ecologist-API",
         "gh:Stacy-GF"
+      ]
+    },
+    {
+      "name": "Joins",
+      "category": "SQL & Data",
+      "projects": [
+        "gh:ats-pulse"
+      ]
+    },
+    {
+      "name": "Aggregation (GROUP BY)",
+      "category": "SQL & Data",
+      "projects": [
+        "gh:ats-pulse"
+      ]
+    },
+    {
+      "name": "CTEs (WITH)",
+      "category": "SQL & Data",
+      "projects": [
+        "gh:ats-pulse"
+      ]
+    },
+    {
+      "name": "Subqueries",
+      "category": "SQL & Data",
+      "projects": [
+        "gh:ats-pulse"
+      ]
+    },
+    {
+      "name": "Conditional Logic (CASE)",
+      "category": "SQL & Data",
+      "projects": [
+        "gh:ats-pulse"
+      ]
+    },
+    {
+      "name": "Indexes",
+      "category": "SQL & Data",
+      "projects": [
+        "gh:ats-pulse"
+      ]
+    },
+    {
+      "name": "Data Cleaning",
+      "category": "SQL & Data",
+      "projects": [
+        "gh:ats-pulse"
       ]
     },
     {
@@ -4215,20 +4283,6 @@
       "category": "Frameworks & Tools",
       "projects": [
         "gh:Nasa-picture-of-the-day"
-      ]
-    },
-    {
-      "name": "Schema Design",
-      "category": "SQL & Data",
-      "projects": [
-        "gdb:donor-acquisition-loyalty-analysis"
-      ]
-    },
-    {
-      "name": "Constraints & Keys",
-      "category": "SQL & Data",
-      "projects": [
-        "gdb:donor-acquisition-loyalty-analysis"
       ]
     }
   ]

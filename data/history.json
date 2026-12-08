@@ -2,5 +2,9 @@
   {
     "week": "2026-W49",
     "track": "backend"
+  },
+  {
+    "week": "2026-W50",
+    "track": "oop-systems"
   }
 ]

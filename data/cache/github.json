@@ -1,6 +1,6 @@
 {
  "ats-pulse": {
-  "pushedAt": "2026-12-06T20:47:39Z",
+  "pushedAt": "2026-12-07T00:12:40Z",
   "project": {
    "id": "gh:ats-pulse",
    "source": "github",
@@ -32,6 +32,46 @@
      "category": "OOP & Design"
     },
     {
+     "name": "Schema Design",
+     "category": "SQL & Data"
+    },
+    {
+     "name": "Constraints & Keys",
+     "category": "SQL & Data"
+    },
+    {
+     "name": "Joins",
+     "category": "SQL & Data"
+    },
+    {
+     "name": "Aggregation (GROUP BY)",
+     "category": "SQL & Data"
+    },
+    {
+     "name": "CTEs (WITH)",
+     "category": "SQL & Data"
+    },
+    {
+     "name": "Subqueries",
+     "category": "SQL & Data"
+    },
+    {
+     "name": "Conditional Logic (CASE)",
+     "category": "SQL & Data"
+    },
+    {
+     "name": "Indexes",
+     "category": "SQL & Data"
+    },
+    {
+     "name": "Data Cleaning",
+     "category": "SQL & Data"
+    },
+    {
+     "name": "String Manipulation",
+     "category": "Data Structures & Algorithms"
+    },
+    {
      "name": "Sorting & Searching",
      "category": "Data Structures & Algorithms"
     },
@@ -48,6 +88,10 @@
      "category": "Language Features"
     },
     {
+     "name": "SQL / Databases",
+     "category": "Frameworks & Tools"
+    },
+    {
      "name": "FastAPI",
      "category": "Frameworks & Tools"
     },
@@ -57,10 +101,6 @@
     },
     {
      "name": "React",
-     "category": "Frameworks & Tools"
-    },
-    {
-     "name": "SQL / Databases",
      "category": "Frameworks & Tools"
     },
     {
@@ -76,11 +116,11 @@
      "category": "Frameworks & Tools"
     }
    ],
-   "proof": "Shows the developer integrates large language models into a working product, builds class hierarchies so shared behavior lives in one place and designs and queries a real database.",
+   "proof": "Shows the developer integrates large language models into a working product, structures complex queries into readable steps with CTEs and builds class hierarchies so shared behavior lives in one place.",
    "level": "Advanced",
-   "loc": 545,
+   "loc": 851,
    "stars": 0,
-   "updatedAt": "2026-12-06T20:47:39Z",
+   "updatedAt": "2026-12-07T00:12:40Z",
    "createdAt": "2026-06-09T02:10:08Z"
   }
  },
@@ -1417,14 +1457,14 @@
   }
  },
  "tiger-portfolio-automation": {
-  "pushedAt": "2026-12-06T23:58:28Z",
+  "pushedAt": "2026-12-07T00:14:20Z",
   "project": {
    "id": "gh:tiger-portfolio-automation",
    "source": "github",
    "title": "Tiger Portfolio Automation",
    "repo": "tiger-portfolio-automation",
    "url": "https://github.com/scottynice12/tiger-portfolio-automation",
-   "homepage": "https://scottynice12.github.io/tiger-portfolio-automation/",
+   "homepage": "https://tigerportfolioautomation.devs.li",
    "language": "Java",
    "languages": [
     "Java",
@@ -1536,7 +1576,7 @@
    "level": "Advanced",
    "loc": 454,
    "stars": 0,
-   "updatedAt": "2026-12-06T23:58:28Z",
+   "updatedAt": "2026-12-07T00:14:20Z",
    "createdAt": "2026-12-06T23:42:33Z"
   }
  }
