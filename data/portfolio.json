@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T23:10:15.450Z",
+  "generatedAt": "2026-12-10T02:28:49.836Z",
   "week": "2026-W50",
   "profile": {
     "name": "Scott Tran",
@@ -68,7 +68,7 @@
       "name": "Game & Interactive Development"
     }
   ],
-  "spotlight": "gdb:graph-representations",
+  "spotlight": "gdb:grocery-list-editor-with-undo-stack",
   "featured": [
     {
       "id": "gdb:plant-information-arraylist",
@@ -554,114 +554,6 @@
   ],
   "all": [
     {
-      "id": "gh:Student-Wellness-Website",
-      "source": "github",
-      "title": "Student Wellness Website",
-      "repo": "Student-Wellness-Website",
-      "url": "https://github.com/scottynice12/Student-Wellness-Website",
-      "homepage": "https://studentwellness.devs.li/",
-      "language": "HTML",
-      "languages": [
-        "HTML",
-        "CSS",
-        "JavaScript"
-      ],
-      "summary": "A gentle, Scripture-rooted wellness hub for students — daily verses, breathing tools, and a private journal to steady your heart and mind.",
-      "hasDescription": true,
-      "skills": [
-        {
-          "name": "Abstraction & Interfaces",
-          "category": "OOP & Design"
-        },
-        {
-          "name": "Encapsulation",
-          "category": "OOP & Design"
-        },
-        {
-          "name": "Sorting & Searching",
-          "category": "Data Structures & Algorithms"
-        },
-        {
-          "name": "String Manipulation",
-          "category": "Data Structures & Algorithms"
-        },
-        {
-          "name": "Exception Handling",
-          "category": "Language Features"
-        },
-        {
-          "name": "SQL / Databases",
-          "category": "Frameworks & Tools"
-        },
-        {
-          "name": "HTML / CSS / JavaScript",
-          "category": "Frameworks & Tools"
-        },
-        {
-          "name": "Randomization / Simulation",
-          "category": "Engineering Practices"
-        }
-      ],
-      "proof": "Shows the developer works with relational databases, separates what a component does from how it does it and protects object state behind a clean public interface.",
-      "level": "Intermediate",
-      "loc": 304,
-      "stars": 0,
-      "updatedAt": "2026-12-08T21:02:10Z",
-      "createdAt": "2026-10-18T06:55:33Z",
-      "tracks": [
-        "backend",
-        "oop-systems",
-        "fullstack"
-      ]
-    },
-    {
-      "id": "gh:NCAA-athletic-recruitment-and-school-sports-news-",
-      "source": "github",
-      "title": "NCAA Athletic Recruitment And School Sports News",
-      "repo": "NCAA-athletic-recruitment-and-school-sports-news-",
-      "url": "https://github.com/scottynice12/NCAA-athletic-recruitment-and-school-sports-news-",
-      "homepage": "",
-      "language": "Python",
-      "languages": [
-        "Python"
-      ],
-      "summary": "A python-driven workflow that tracks athletic recruits and sports media",
-      "hasDescription": true,
-      "skills": [
-        {
-          "name": "String Manipulation",
-          "category": "Data Structures & Algorithms"
-        },
-        {
-          "name": "Exception Handling",
-          "category": "Language Features"
-        },
-        {
-          "name": "File I/O",
-          "category": "Language Features"
-        },
-        {
-          "name": "Web Scraping",
-          "category": "Frameworks & Tools"
-        },
-        {
-          "name": "GitHub Actions",
-          "category": "Engineering Practices"
-        }
-      ],
-      "proof": "Shows the developer automates builds and checks with CI, handles failure cases instead of letting the program crash and reads and writes real data files.",
-      "level": "Foundations",
-      "loc": 59,
-      "stars": 0,
-      "updatedAt": "2026-12-08T04:05:54Z",
-      "createdAt": "2026-11-02T03:43:50Z",
-      "tracks": [
-        "backend",
-        "data-automation",
-        "devops-cloud"
-      ]
-    },
-    {
       "id": "gh:tiger-portfolio-automation",
       "source": "github",
       "title": "Tiger Portfolio Automation",
@@ -779,7 +671,7 @@
       "level": "Advanced",
       "loc": 454,
       "stars": 0,
-      "updatedAt": "2026-12-08T01:23:43Z",
+      "updatedAt": "2026-12-08T23:10:16Z",
       "createdAt": "2026-12-06T23:42:33Z",
       "tracks": [
         "ai-apps",
@@ -787,6 +679,114 @@
         "oop-systems",
         "data-automation",
         "fullstack",
+        "devops-cloud"
+      ]
+    },
+    {
+      "id": "gh:Student-Wellness-Website",
+      "source": "github",
+      "title": "Student Wellness Website",
+      "repo": "Student-Wellness-Website",
+      "url": "https://github.com/scottynice12/Student-Wellness-Website",
+      "homepage": "https://studentwellness.devs.li/",
+      "language": "HTML",
+      "languages": [
+        "HTML",
+        "CSS",
+        "JavaScript"
+      ],
+      "summary": "A gentle, Scripture-rooted wellness hub for students — daily verses, breathing tools, and a private journal to steady your heart and mind.",
+      "hasDescription": true,
+      "skills": [
+        {
+          "name": "Abstraction & Interfaces",
+          "category": "OOP & Design"
+        },
+        {
+          "name": "Encapsulation",
+          "category": "OOP & Design"
+        },
+        {
+          "name": "Sorting & Searching",
+          "category": "Data Structures & Algorithms"
+        },
+        {
+          "name": "String Manipulation",
+          "category": "Data Structures & Algorithms"
+        },
+        {
+          "name": "Exception Handling",
+          "category": "Language Features"
+        },
+        {
+          "name": "SQL / Databases",
+          "category": "Frameworks & Tools"
+        },
+        {
+          "name": "HTML / CSS / JavaScript",
+          "category": "Frameworks & Tools"
+        },
+        {
+          "name": "Randomization / Simulation",
+          "category": "Engineering Practices"
+        }
+      ],
+      "proof": "Shows the developer works with relational databases, separates what a component does from how it does it and protects object state behind a clean public interface.",
+      "level": "Intermediate",
+      "loc": 304,
+      "stars": 0,
+      "updatedAt": "2026-12-08T21:02:10Z",
+      "createdAt": "2026-10-18T06:55:33Z",
+      "tracks": [
+        "backend",
+        "oop-systems",
+        "fullstack"
+      ]
+    },
+    {
+      "id": "gh:NCAA-athletic-recruitment-and-school-sports-news-",
+      "source": "github",
+      "title": "NCAA Athletic Recruitment And School Sports News",
+      "repo": "NCAA-athletic-recruitment-and-school-sports-news-",
+      "url": "https://github.com/scottynice12/NCAA-athletic-recruitment-and-school-sports-news-",
+      "homepage": "",
+      "language": "Python",
+      "languages": [
+        "Python"
+      ],
+      "summary": "A python-driven workflow that tracks athletic recruits and sports media",
+      "hasDescription": true,
+      "skills": [
+        {
+          "name": "String Manipulation",
+          "category": "Data Structures & Algorithms"
+        },
+        {
+          "name": "Exception Handling",
+          "category": "Language Features"
+        },
+        {
+          "name": "File I/O",
+          "category": "Language Features"
+        },
+        {
+          "name": "Web Scraping",
+          "category": "Frameworks & Tools"
+        },
+        {
+          "name": "GitHub Actions",
+          "category": "Engineering Practices"
+        }
+      ],
+      "proof": "Shows the developer automates builds and checks with CI, handles failure cases instead of letting the program crash and reads and writes real data files.",
+      "level": "Foundations",
+      "loc": 59,
+      "stars": 0,
+      "updatedAt": "2026-12-08T04:05:54Z",
+      "createdAt": "2026-11-02T03:43:50Z",
+      "tracks": [
+        "backend",
+        "data-automation",
         "devops-cloud"
       ]
     },
@@ -3725,8 +3725,8 @@
       "name": "Abstraction & Interfaces",
       "category": "OOP & Design",
       "projects": [
-        "gh:Student-Wellness-Website",
         "gh:tiger-portfolio-automation",
+        "gh:Student-Wellness-Website",
         "gh:ats-pulse",
         "gh:Log-Processing-Language-Alerting-Pipeline",
         "gh:velxio-arduino-claw-machine",
@@ -3756,9 +3756,9 @@
       "name": "Exception Handling",
       "category": "Language Features",
       "projects": [
+        "gh:tiger-portfolio-automation",
         "gh:Student-Wellness-Website",
         "gh:NCAA-athletic-recruitment-and-school-sports-news-",
-        "gh:tiger-portfolio-automation",
         "gh:ats-pulse",
         "gh:Log-Processing-Language-Alerting-Pipeline",
         "gh:The-Autonomous-Content-Curator-Summarizer",
@@ -3857,9 +3857,9 @@
       "name": "String Manipulation",
       "category": "Data Structures & Algorithms",
       "projects": [
+        "gh:tiger-portfolio-automation",
         "gh:Student-Wellness-Website",
         "gh:NCAA-athletic-recruitment-and-school-sports-news-",
-        "gh:tiger-portfolio-automation",
         "gh:ats-pulse",
         "gdb:amazon-locker-management-system-python",
         "gdb:bst-validity-checker",
@@ -3904,21 +3904,6 @@
       ]
     },
     {
-      "name": "Randomization / Simulation",
-      "category": "Engineering Practices",
-      "projects": [
-        "gh:Student-Wellness-Website",
-        "gh:tiger-portfolio-automation",
-        "gh:Ai-Voice-Agent",
-        "gh:ArcadeGame",
-        "gh:World-Cup-Predictor",
-        "gh:Plastic-Man-Game",
-        "gdb:amazon-locker-management-system-python",
-        "gdb:linked-list-random-node-java",
-        "gdb:lucky-7-dice-roll"
-      ]
-    },
-    {
       "name": "LLM Integration",
       "category": "Frameworks & Tools",
       "projects": [
@@ -3949,6 +3934,21 @@
       ]
     },
     {
+      "name": "Randomization / Simulation",
+      "category": "Engineering Practices",
+      "projects": [
+        "gh:tiger-portfolio-automation",
+        "gh:Student-Wellness-Website",
+        "gh:Ai-Voice-Agent",
+        "gh:ArcadeGame",
+        "gh:World-Cup-Predictor",
+        "gh:Plastic-Man-Game",
+        "gdb:amazon-locker-management-system-python",
+        "gdb:linked-list-random-node-java",
+        "gdb:lucky-7-dice-roll"
+      ]
+    },
+    {
       "name": "Game Loop",
       "category": "Engineering Practices",
       "projects": [
@@ -3966,39 +3966,13 @@
       "name": "Sorting & Searching",
       "category": "Data Structures & Algorithms",
       "projects": [
-        "gh:Student-Wellness-Website",
         "gh:tiger-portfolio-automation",
+        "gh:Student-Wellness-Website",
         "gh:ats-pulse",
         "gh:World-Cup-Predictor",
         "gdb:amazon-locker-management-system-python",
         "gdb:min-max-median-generic-methods",
         "gdb:students-generic-class"
-      ]
-    },
-    {
-      "name": "SQL / Databases",
-      "category": "Frameworks & Tools",
-      "projects": [
-        "gh:Student-Wellness-Website",
-        "gh:tiger-portfolio-automation",
-        "gh:ats-pulse",
-        "gh:Log-Processing-Language-Alerting-Pipeline",
-        "gh:Stacy-GF",
-        "gh:Ralph-The-Nice-Guy",
-        "gdb:donor-acquisition-loyalty-analysis"
-      ]
-    },
-    {
-      "name": "HTML / CSS / JavaScript",
-      "category": "Frameworks & Tools",
-      "projects": [
-        "gh:Student-Wellness-Website",
-        "gh:tiger-portfolio-automation",
-        "gh:The-Autonomous-Content-Curator-Summarizer",
-        "gh:Pacxon-Batman",
-        "gh:Snake-Game",
-        "gh:Steelers-football",
-        "gh:Squirrel-BATMAN-Gotham-Protector---Complete-Game"
       ]
     },
     {
@@ -4012,6 +3986,32 @@
         "gh:git-request-triage",
         "gh:World-Cup-Predictor",
         "gh:Stacy-GF"
+      ]
+    },
+    {
+      "name": "SQL / Databases",
+      "category": "Frameworks & Tools",
+      "projects": [
+        "gh:tiger-portfolio-automation",
+        "gh:Student-Wellness-Website",
+        "gh:ats-pulse",
+        "gh:Log-Processing-Language-Alerting-Pipeline",
+        "gh:Stacy-GF",
+        "gh:Ralph-The-Nice-Guy",
+        "gdb:donor-acquisition-loyalty-analysis"
+      ]
+    },
+    {
+      "name": "HTML / CSS / JavaScript",
+      "category": "Frameworks & Tools",
+      "projects": [
+        "gh:tiger-portfolio-automation",
+        "gh:Student-Wellness-Website",
+        "gh:The-Autonomous-Content-Curator-Summarizer",
+        "gh:Pacxon-Batman",
+        "gh:Snake-Game",
+        "gh:Steelers-football",
+        "gh:Squirrel-BATMAN-Gotham-Protector---Complete-Game"
       ]
     },
     {
@@ -4043,31 +4043,11 @@
       "name": "File I/O",
       "category": "Language Features",
       "projects": [
-        "gh:NCAA-athletic-recruitment-and-school-sports-news-",
         "gh:tiger-portfolio-automation",
+        "gh:NCAA-athletic-recruitment-and-school-sports-news-",
         "gh:Log-Processing-Language-Alerting-Pipeline",
         "gh:Personal-Finance-Expense-Tracker",
         "gh:Ralph-The-Nice-Guy"
-      ]
-    },
-    {
-      "name": "Web Scraping",
-      "category": "Frameworks & Tools",
-      "projects": [
-        "gh:NCAA-athletic-recruitment-and-school-sports-news-",
-        "gh:Ai-Voice-Agent",
-        "gh:The-Autonomous-Content-Curator-Summarizer",
-        "gh:system-monitoring-engine"
-      ]
-    },
-    {
-      "name": "GitHub Actions",
-      "category": "Engineering Practices",
-      "projects": [
-        "gh:NCAA-athletic-recruitment-and-school-sports-news-",
-        "gh:tiger-portfolio-automation",
-        "gh:Project-Vought-Cpp",
-        "gh:The-Autonomous-Content-Curator-Summarizer"
       ]
     },
     {
@@ -4088,6 +4068,26 @@
         "gh:Personal-Finance-Expense-Tracker",
         "gh:SGC3.0",
         "gdb:amazon-locker-management-system-python"
+      ]
+    },
+    {
+      "name": "GitHub Actions",
+      "category": "Engineering Practices",
+      "projects": [
+        "gh:tiger-portfolio-automation",
+        "gh:NCAA-athletic-recruitment-and-school-sports-news-",
+        "gh:Project-Vought-Cpp",
+        "gh:The-Autonomous-Content-Curator-Summarizer"
+      ]
+    },
+    {
+      "name": "Web Scraping",
+      "category": "Frameworks & Tools",
+      "projects": [
+        "gh:NCAA-athletic-recruitment-and-school-sports-news-",
+        "gh:Ai-Voice-Agent",
+        "gh:The-Autonomous-Content-Curator-Summarizer",
+        "gh:system-monitoring-engine"
       ]
     },
     {
