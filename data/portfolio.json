@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T02:28:49.836Z",
+  "generatedAt": "2026-12-11T05:22:57.406Z",
   "week": "2026-W50",
   "profile": {
     "name": "Scott Tran",
@@ -68,7 +68,7 @@
       "name": "Game & Interactive Development"
     }
   ],
-  "spotlight": "gdb:grocery-list-editor-with-undo-stack",
+  "spotlight": "gh:ArcadeGame",
   "featured": [
     {
       "id": "gdb:plant-information-arraylist",
@@ -671,7 +671,7 @@
       "level": "Advanced",
       "loc": 454,
       "stars": 0,
-      "updatedAt": "2026-12-08T23:10:16Z",
+      "updatedAt": "2026-12-10T02:28:50Z",
       "createdAt": "2026-12-06T23:42:33Z",
       "tracks": [
         "ai-apps",
