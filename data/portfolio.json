@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T05:12:22.903Z",
+  "generatedAt": "2026-12-13T03:57:47.421Z",
   "week": "2026-W50",
   "profile": {
     "name": "Scott Tran",
@@ -68,7 +68,7 @@
       "name": "Game & Interactive Development"
     }
   ],
-  "spotlight": "gh:SGC3.0",
+  "spotlight": "gdb:plant-information-arraylist",
   "featured": [
     {
       "id": "gdb:plant-information-arraylist",
@@ -554,6 +554,47 @@
   ],
   "all": [
     {
+      "id": "gh:TurtleBusinessDesigner",
+      "source": "github",
+      "title": "TurtleBusinessDesigner",
+      "repo": "TurtleBusinessDesigner",
+      "url": "https://github.com/scottynice12/TurtleBusinessDesigner",
+      "homepage": "https://scottynice12.github.io/TurtleBusinessDesigner/",
+      "language": "JavaScript",
+      "languages": [
+        "JavaScript",
+        "CSS",
+        "HTML",
+        "TypeScript"
+      ],
+      "summary": "These are a bunch of displays of how I can help design different websites for different businesses",
+      "hasDescription": true,
+      "skills": [
+        {
+          "name": "Classes & Objects",
+          "category": "OOP & Design"
+        },
+        {
+          "name": "Exception Handling",
+          "category": "Language Features"
+        },
+        {
+          "name": "Testing",
+          "category": "Engineering Practices"
+        }
+      ],
+      "proof": "Shows the developer backs code with tests or automated validation and handles failure cases instead of letting the program crash.",
+      "level": "Intermediate",
+      "loc": 1008,
+      "stars": 0,
+      "updatedAt": "2026-12-12T22:10:00Z",
+      "createdAt": "2026-12-12T22:08:03Z",
+      "tracks": [
+        "fullstack",
+        "devops-cloud"
+      ]
+    },
+    {
       "id": "gh:tiger-portfolio-automation",
       "source": "github",
       "title": "Tiger Portfolio Automation",
@@ -671,7 +712,7 @@
       "level": "Advanced",
       "loc": 454,
       "stars": 0,
-      "updatedAt": "2026-12-11T05:22:58Z",
+      "updatedAt": "2026-12-12T05:12:24Z",
       "createdAt": "2026-12-06T23:42:33Z",
       "tracks": [
         "ai-apps",
@@ -1503,48 +1544,6 @@
       "createdAt": "2026-09-24T00:36:30Z",
       "tracks": [
         "oop-systems",
-        "gamedev"
-      ]
-    },
-    {
-      "id": "gh:Pacxon-Batman",
-      "source": "github",
-      "title": "Pacxon Batman",
-      "repo": "Pacxon-Batman",
-      "url": "https://github.com/scottynice12/Pacxon-Batman",
-      "homepage": "https://scottynice12.github.io/Pacxon-Batman/",
-      "language": "HTML",
-      "languages": [
-        "HTML"
-      ],
-      "summary": "A batman theme inside a pacman game",
-      "hasDescription": true,
-      "skills": [
-        {
-          "name": "REST APIs",
-          "category": "Frameworks & Tools"
-        },
-        {
-          "name": "LLM Integration",
-          "category": "Frameworks & Tools"
-        },
-        {
-          "name": "HTML / CSS / JavaScript",
-          "category": "Frameworks & Tools"
-        },
-        {
-          "name": "Game Loop",
-          "category": "Engineering Practices"
-        }
-      ],
-      "proof": "Shows the developer integrates large language models into a working product, builds or consumes web APIs and manages real-time state and a game loop.",
-      "level": "Foundations",
-      "loc": 0,
-      "stars": 0,
-      "updatedAt": "2026-08-25T06:45:58Z",
-      "createdAt": "2026-08-25T00:54:53Z",
-      "tracks": [
-        "ai-apps",
         "gamedev"
       ]
     },
@@ -3648,6 +3647,7 @@
       "name": "Classes & Objects",
       "category": "OOP & Design",
       "projects": [
+        "gh:TurtleBusinessDesigner",
         "gh:tiger-portfolio-automation",
         "gh:ats-pulse",
         "gh:Project-Vought-Cpp",
@@ -3756,6 +3756,7 @@
       "name": "Exception Handling",
       "category": "Language Features",
       "projects": [
+        "gh:TurtleBusinessDesigner",
         "gh:tiger-portfolio-automation",
         "gh:Student-Wellness-Website",
         "gh:NCAA-athletic-recruitment-and-school-sports-news-",
@@ -3807,7 +3808,6 @@
         "gh:Ai-Voice-Agent",
         "gh:The-Autonomous-Content-Curator-Summarizer",
         "gh:git-request-triage",
-        "gh:Pacxon-Batman",
         "gh:The-Anachronistic-Ecologist-API",
         "gh:Stacy-GF",
         "gh:Pho-Finder-CLI",
@@ -3904,21 +3904,6 @@
       ]
     },
     {
-      "name": "LLM Integration",
-      "category": "Frameworks & Tools",
-      "projects": [
-        "gh:tiger-portfolio-automation",
-        "gh:ats-pulse",
-        "gh:Ai-Voice-Agent",
-        "gh:The-Autonomous-Content-Curator-Summarizer",
-        "gh:git-request-triage",
-        "gh:Pacxon-Batman",
-        "gh:Stacy-GF",
-        "gh:Ralph-The-Nice-Guy",
-        "gh:Plastic-Man-Game"
-      ]
-    },
-    {
       "name": "Menu-Driven CLI",
       "category": "Engineering Practices",
       "projects": [
@@ -3949,17 +3934,17 @@
       ]
     },
     {
-      "name": "Game Loop",
-      "category": "Engineering Practices",
+      "name": "LLM Integration",
+      "category": "Frameworks & Tools",
       "projects": [
-        "gh:velxio-arduino-claw-machine",
-        "gh:ArcadeGame",
-        "gh:Pacxon-Batman",
-        "gh:Snake-Game",
-        "gh:Steelers-football",
-        "gh:Plastic-Man-Game",
-        "gh:Squirrel-BATMAN-Gotham-Protector---Complete-Game",
-        "gh:Flappy-Game"
+        "gh:tiger-portfolio-automation",
+        "gh:ats-pulse",
+        "gh:Ai-Voice-Agent",
+        "gh:The-Autonomous-Content-Curator-Summarizer",
+        "gh:git-request-triage",
+        "gh:Stacy-GF",
+        "gh:Ralph-The-Nice-Guy",
+        "gh:Plastic-Man-Game"
       ]
     },
     {
@@ -4002,19 +3987,6 @@
       ]
     },
     {
-      "name": "HTML / CSS / JavaScript",
-      "category": "Frameworks & Tools",
-      "projects": [
-        "gh:tiger-portfolio-automation",
-        "gh:Student-Wellness-Website",
-        "gh:The-Autonomous-Content-Curator-Summarizer",
-        "gh:Pacxon-Batman",
-        "gh:Snake-Game",
-        "gh:Steelers-football",
-        "gh:Squirrel-BATMAN-Gotham-Protector---Complete-Game"
-      ]
-    },
-    {
       "name": "Lambdas",
       "category": "Language Features",
       "projects": [
@@ -4028,6 +4000,19 @@
       ]
     },
     {
+      "name": "Game Loop",
+      "category": "Engineering Practices",
+      "projects": [
+        "gh:velxio-arduino-claw-machine",
+        "gh:ArcadeGame",
+        "gh:Snake-Game",
+        "gh:Steelers-football",
+        "gh:Plastic-Man-Game",
+        "gh:Squirrel-BATMAN-Gotham-Protector---Complete-Game",
+        "gh:Flappy-Game"
+      ]
+    },
+    {
       "name": "Hash Maps",
       "category": "Data Structures & Algorithms",
       "projects": [
@@ -4037,6 +4022,18 @@
         "gh:Ralph-The-Nice-Guy",
         "gdb:amazon-locker-management-system-python",
         "gdb:rest-api"
+      ]
+    },
+    {
+      "name": "HTML / CSS / JavaScript",
+      "category": "Frameworks & Tools",
+      "projects": [
+        "gh:tiger-portfolio-automation",
+        "gh:Student-Wellness-Website",
+        "gh:The-Autonomous-Content-Curator-Summarizer",
+        "gh:Snake-Game",
+        "gh:Steelers-football",
+        "gh:Squirrel-BATMAN-Gotham-Protector---Complete-Game"
       ]
     },
     {
@@ -4091,6 +4088,15 @@
       ]
     },
     {
+      "name": "Testing",
+      "category": "Engineering Practices",
+      "projects": [
+        "gh:TurtleBusinessDesigner",
+        "gh:tiger-portfolio-automation",
+        "gh:Project-Vought-Cpp"
+      ]
+    },
+    {
       "name": "2D Arrays / Grids",
       "category": "Data Structures & Algorithms",
       "projects": [
@@ -4131,14 +4137,6 @@
       "projects": [
         "gh:tiger-portfolio-automation",
         "gh:ArcadeGame"
-      ]
-    },
-    {
-      "name": "Testing",
-      "category": "Engineering Practices",
-      "projects": [
-        "gh:tiger-portfolio-automation",
-        "gh:Project-Vought-Cpp"
       ]
     },
     {

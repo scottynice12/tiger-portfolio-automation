@@ -1465,7 +1465,7 @@
   }
  },
  "tiger-portfolio-automation": {
-  "pushedAt": "2026-12-11T05:22:58Z",
+  "pushedAt": "2026-12-12T05:12:24Z",
   "project": {
    "id": "gh:tiger-portfolio-automation",
    "source": "github",
@@ -1584,8 +1584,48 @@
    "level": "Advanced",
    "loc": 454,
    "stars": 0,
-   "updatedAt": "2026-12-11T05:22:58Z",
+   "updatedAt": "2026-12-12T05:12:24Z",
    "createdAt": "2026-12-06T23:42:33Z"
+  }
+ },
+ "TurtleBusinessDesigner": {
+  "pushedAt": "2026-12-12T22:10:00Z",
+  "project": {
+   "id": "gh:TurtleBusinessDesigner",
+   "source": "github",
+   "title": "TurtleBusinessDesigner",
+   "repo": "TurtleBusinessDesigner",
+   "url": "https://github.com/scottynice12/TurtleBusinessDesigner",
+   "homepage": "https://scottynice12.github.io/TurtleBusinessDesigner/",
+   "language": "JavaScript",
+   "languages": [
+    "JavaScript",
+    "CSS",
+    "HTML",
+    "TypeScript"
+   ],
+   "summary": "These are a bunch of displays of how I can help design different websites for different businesses",
+   "hasDescription": true,
+   "skills": [
+    {
+     "name": "Classes & Objects",
+     "category": "OOP & Design"
+    },
+    {
+     "name": "Exception Handling",
+     "category": "Language Features"
+    },
+    {
+     "name": "Testing",
+     "category": "Engineering Practices"
+    }
+   ],
+   "proof": "Shows the developer backs code with tests or automated validation and handles failure cases instead of letting the program crash.",
+   "level": "Intermediate",
+   "loc": 1008,
+   "stars": 0,
+   "updatedAt": "2026-12-12T22:10:00Z",
+   "createdAt": "2026-12-12T22:08:03Z"
   }
  }
 }
