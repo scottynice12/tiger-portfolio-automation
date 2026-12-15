@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T03:23:22.024Z",
+  "generatedAt": "2026-12-15T09:33:34.827Z",
   "week": "2026-W51",
   "profile": {
     "name": "Scott Tran",
@@ -68,7 +68,7 @@
       "name": "Game & Interactive Development"
     }
   ],
-  "spotlight": "gdb:amazon-locker-management-system-python",
+  "spotlight": "gh:ats-pulse",
   "featured": [
     {
       "id": "gdb:amazon-locker-management-system-python",
@@ -495,7 +495,7 @@
       "level": "Advanced",
       "loc": 454,
       "stars": 0,
-      "updatedAt": "2026-12-13T03:57:48Z",
+      "updatedAt": "2026-12-14T03:23:23Z",
       "createdAt": "2026-12-06T23:42:33Z",
       "fit": 7.6
     },
@@ -698,7 +698,7 @@
       "level": "Advanced",
       "loc": 454,
       "stars": 0,
-      "updatedAt": "2026-12-13T03:57:48Z",
+      "updatedAt": "2026-12-14T03:23:23Z",
       "createdAt": "2026-12-06T23:42:33Z",
       "tracks": [
         "ai-apps",
