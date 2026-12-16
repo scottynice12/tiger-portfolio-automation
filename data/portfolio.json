@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T09:33:34.827Z",
+  "generatedAt": "2026-12-16T05:36:47.964Z",
   "week": "2026-W51",
   "profile": {
     "name": "Scott Tran",
@@ -68,7 +68,7 @@
       "name": "Game & Interactive Development"
     }
   ],
-  "spotlight": "gh:ats-pulse",
+  "spotlight": "gh:Log-Processing-Language-Alerting-Pipeline",
   "featured": [
     {
       "id": "gdb:amazon-locker-management-system-python",
@@ -495,40 +495,64 @@
       "level": "Advanced",
       "loc": 454,
       "stars": 0,
-      "updatedAt": "2026-12-14T03:23:23Z",
+      "updatedAt": "2026-12-15T09:33:36Z",
       "createdAt": "2026-12-06T23:42:33Z",
       "fit": 7.6
     },
     {
-      "id": "gh:system-monitoring-engine",
+      "id": "gh:Niche-Plasma-Blood-Tracker",
       "source": "github",
-      "title": "System Monitoring Engine",
-      "repo": "system-monitoring-engine",
-      "url": "https://github.com/scottynice12/system-monitoring-engine",
-      "homepage": "",
+      "title": "Niche Plasma Blood Tracker",
+      "repo": "Niche-Plasma-Blood-Tracker",
+      "url": "https://github.com/scottynice12/Niche-Plasma-Blood-Tracker",
+      "homepage": "https://scottynice12.github.io/Niche-Plasma-Blood-Tracker/",
       "language": "Python",
       "languages": [
         "Python"
       ],
-      "summary": "A cloud-native, low-overhead system telemetry pipeline written in Python. Processes real-time hardware performance metrics utilizing an in-memory rolling data window to calculate runtime math averages and flag resource bottlenecks.",
+      "summary": "Python automated based tracker that updates weekly research for plasma blood cells that help patients",
       "hasDescription": true,
       "skills": [
         {
-          "name": "Statistics / Simulation",
+          "name": "Recursion",
           "category": "Data Structures & Algorithms"
         },
         {
-          "name": "Web Scraping",
+          "name": "Sorting & Searching",
+          "category": "Data Structures & Algorithms"
+        },
+        {
+          "name": "Concurrency",
+          "category": "Language Features"
+        },
+        {
+          "name": "File I/O",
+          "category": "Language Features"
+        },
+        {
+          "name": "Node.js",
           "category": "Frameworks & Tools"
+        },
+        {
+          "name": "REST APIs",
+          "category": "Frameworks & Tools"
+        },
+        {
+          "name": "LLM Integration",
+          "category": "Frameworks & Tools"
+        },
+        {
+          "name": "GitHub Actions",
+          "category": "Engineering Practices"
         }
       ],
-      "proof": "Shows the developer applies math and statistics in code and pulls and cleans data from outside sources.",
-      "level": "Foundations",
-      "loc": 11,
+      "proof": "Shows the developer integrates large language models into a working product, works with concurrent or asynchronous code and automates builds and checks with CI.",
+      "level": "Intermediate",
+      "loc": 151,
       "stars": 0,
-      "updatedAt": "2026-06-04T01:03:48Z",
-      "createdAt": "2026-06-04T00:47:33Z",
-      "fit": 9.8
+      "updatedAt": "2026-12-16T05:12:37Z",
+      "createdAt": "2026-12-16T04:39:59Z",
+      "fit": 7.4
     }
   ],
   "fresh": [
@@ -580,6 +604,113 @@
     }
   ],
   "all": [
+    {
+      "id": "gh:Niche-Plasma-Blood-Tracker",
+      "source": "github",
+      "title": "Niche Plasma Blood Tracker",
+      "repo": "Niche-Plasma-Blood-Tracker",
+      "url": "https://github.com/scottynice12/Niche-Plasma-Blood-Tracker",
+      "homepage": "https://scottynice12.github.io/Niche-Plasma-Blood-Tracker/",
+      "language": "Python",
+      "languages": [
+        "Python"
+      ],
+      "summary": "Python automated based tracker that updates weekly research for plasma blood cells that help patients",
+      "hasDescription": true,
+      "skills": [
+        {
+          "name": "Recursion",
+          "category": "Data Structures & Algorithms"
+        },
+        {
+          "name": "Sorting & Searching",
+          "category": "Data Structures & Algorithms"
+        },
+        {
+          "name": "Concurrency",
+          "category": "Language Features"
+        },
+        {
+          "name": "File I/O",
+          "category": "Language Features"
+        },
+        {
+          "name": "Node.js",
+          "category": "Frameworks & Tools"
+        },
+        {
+          "name": "REST APIs",
+          "category": "Frameworks & Tools"
+        },
+        {
+          "name": "LLM Integration",
+          "category": "Frameworks & Tools"
+        },
+        {
+          "name": "GitHub Actions",
+          "category": "Engineering Practices"
+        }
+      ],
+      "proof": "Shows the developer integrates large language models into a working product, works with concurrent or asynchronous code and automates builds and checks with CI.",
+      "level": "Intermediate",
+      "loc": 151,
+      "stars": 0,
+      "updatedAt": "2026-12-16T05:12:37Z",
+      "createdAt": "2026-12-16T04:39:59Z",
+      "tracks": [
+        "ai-apps",
+        "backend",
+        "data-automation",
+        "devops-cloud"
+      ]
+    },
+    {
+      "id": "gh:NCAA-athletic-recruitment-and-school-sports-news-",
+      "source": "github",
+      "title": "NCAA Athletic Recruitment And School Sports News",
+      "repo": "NCAA-athletic-recruitment-and-school-sports-news-",
+      "url": "https://github.com/scottynice12/NCAA-athletic-recruitment-and-school-sports-news-",
+      "homepage": "",
+      "language": "Python",
+      "languages": [
+        "Python"
+      ],
+      "summary": "A python-driven workflow that tracks athletic recruits and sports media",
+      "hasDescription": true,
+      "skills": [
+        {
+          "name": "String Manipulation",
+          "category": "Data Structures & Algorithms"
+        },
+        {
+          "name": "Exception Handling",
+          "category": "Language Features"
+        },
+        {
+          "name": "File I/O",
+          "category": "Language Features"
+        },
+        {
+          "name": "Web Scraping",
+          "category": "Frameworks & Tools"
+        },
+        {
+          "name": "GitHub Actions",
+          "category": "Engineering Practices"
+        }
+      ],
+      "proof": "Shows the developer automates builds and checks with CI, handles failure cases instead of letting the program crash and reads and writes real data files.",
+      "level": "Foundations",
+      "loc": 59,
+      "stars": 0,
+      "updatedAt": "2026-12-15T11:53:44Z",
+      "createdAt": "2026-11-02T03:43:50Z",
+      "tracks": [
+        "backend",
+        "data-automation",
+        "devops-cloud"
+      ]
+    },
     {
       "id": "gh:tiger-portfolio-automation",
       "source": "github",
@@ -698,7 +829,7 @@
       "level": "Advanced",
       "loc": 454,
       "stars": 0,
-      "updatedAt": "2026-12-14T03:23:23Z",
+      "updatedAt": "2026-12-15T09:33:36Z",
       "createdAt": "2026-12-06T23:42:33Z",
       "tracks": [
         "ai-apps",
@@ -809,53 +940,6 @@
         "backend",
         "oop-systems",
         "fullstack"
-      ]
-    },
-    {
-      "id": "gh:NCAA-athletic-recruitment-and-school-sports-news-",
-      "source": "github",
-      "title": "NCAA Athletic Recruitment And School Sports News",
-      "repo": "NCAA-athletic-recruitment-and-school-sports-news-",
-      "url": "https://github.com/scottynice12/NCAA-athletic-recruitment-and-school-sports-news-",
-      "homepage": "",
-      "language": "Python",
-      "languages": [
-        "Python"
-      ],
-      "summary": "A python-driven workflow that tracks athletic recruits and sports media",
-      "hasDescription": true,
-      "skills": [
-        {
-          "name": "String Manipulation",
-          "category": "Data Structures & Algorithms"
-        },
-        {
-          "name": "Exception Handling",
-          "category": "Language Features"
-        },
-        {
-          "name": "File I/O",
-          "category": "Language Features"
-        },
-        {
-          "name": "Web Scraping",
-          "category": "Frameworks & Tools"
-        },
-        {
-          "name": "GitHub Actions",
-          "category": "Engineering Practices"
-        }
-      ],
-      "proof": "Shows the developer automates builds and checks with CI, handles failure cases instead of letting the program crash and reads and writes real data files.",
-      "level": "Foundations",
-      "loc": 59,
-      "stars": 0,
-      "updatedAt": "2026-12-08T04:05:54Z",
-      "createdAt": "2026-11-02T03:43:50Z",
-      "tracks": [
-        "backend",
-        "data-automation",
-        "devops-cloud"
       ]
     },
     {
@@ -3689,10 +3773,10 @@
       "name": "Exception Handling",
       "category": "Language Features",
       "projects": [
+        "gh:NCAA-athletic-recruitment-and-school-sports-news-",
         "gh:tiger-portfolio-automation",
         "gh:TurtleBusinessDesigner",
         "gh:Student-Wellness-Website",
-        "gh:NCAA-athletic-recruitment-and-school-sports-news-",
         "gh:ats-pulse",
         "gh:Log-Processing-Language-Alerting-Pipeline",
         "gh:The-Autonomous-Content-Curator-Summarizer",
@@ -3706,6 +3790,26 @@
         "gh:SGC3.0",
         "gh:SGC",
         "gdb:amazon-locker-management-system-python"
+      ]
+    },
+    {
+      "name": "REST APIs",
+      "category": "Frameworks & Tools",
+      "projects": [
+        "gh:Niche-Plasma-Blood-Tracker",
+        "gh:tiger-portfolio-automation",
+        "gh:ats-pulse",
+        "gh:Log-Processing-Language-Alerting-Pipeline",
+        "gh:SilentExpresser",
+        "gh:Ai-Voice-Agent",
+        "gh:The-Autonomous-Content-Curator-Summarizer",
+        "gh:git-request-triage",
+        "gh:The-Anachronistic-Ecologist-API",
+        "gh:Stacy-GF",
+        "gh:Pho-Finder-CLI",
+        "gh:Nasa-picture-of-the-day",
+        "gh:movie-finder",
+        "gh:Squirrel-BATMAN-Gotham-Protector---Complete-Game"
       ]
     },
     {
@@ -3729,25 +3833,6 @@
       ]
     },
     {
-      "name": "REST APIs",
-      "category": "Frameworks & Tools",
-      "projects": [
-        "gh:tiger-portfolio-automation",
-        "gh:ats-pulse",
-        "gh:Log-Processing-Language-Alerting-Pipeline",
-        "gh:SilentExpresser",
-        "gh:Ai-Voice-Agent",
-        "gh:The-Autonomous-Content-Curator-Summarizer",
-        "gh:git-request-triage",
-        "gh:The-Anachronistic-Ecologist-API",
-        "gh:Stacy-GF",
-        "gh:Pho-Finder-CLI",
-        "gh:Nasa-picture-of-the-day",
-        "gh:movie-finder",
-        "gh:Squirrel-BATMAN-Gotham-Protector---Complete-Game"
-      ]
-    },
-    {
       "name": "Inheritance",
       "category": "OOP & Design",
       "projects": [
@@ -3767,26 +3852,10 @@
       ]
     },
     {
-      "name": "String Manipulation",
-      "category": "Data Structures & Algorithms",
-      "projects": [
-        "gh:tiger-portfolio-automation",
-        "gh:Student-Wellness-Website",
-        "gh:NCAA-athletic-recruitment-and-school-sports-news-",
-        "gh:ats-pulse",
-        "gdb:amazon-locker-management-system-python",
-        "gdb:bst-validity-checker",
-        "gdb:graph-representations",
-        "gdb:grocery-list-editor-with-undo-stack",
-        "gdb:online-shopping-cart-part-2",
-        "gdb:rest-api",
-        "gdb:sorted-number-list-linked-lists"
-      ]
-    },
-    {
       "name": "Recursion",
       "category": "Data Structures & Algorithms",
       "projects": [
+        "gh:Niche-Plasma-Blood-Tracker",
         "gh:tiger-portfolio-automation",
         "gh:The-Autonomous-Content-Curator-Summarizer",
         "gh:World-Cup-Predictor",
@@ -3798,6 +3867,23 @@
         "gdb:min-max-median-generic-methods",
         "gdb:rest-api",
         "gdb:students-generic-class"
+      ]
+    },
+    {
+      "name": "String Manipulation",
+      "category": "Data Structures & Algorithms",
+      "projects": [
+        "gh:NCAA-athletic-recruitment-and-school-sports-news-",
+        "gh:tiger-portfolio-automation",
+        "gh:Student-Wellness-Website",
+        "gh:ats-pulse",
+        "gdb:amazon-locker-management-system-python",
+        "gdb:bst-validity-checker",
+        "gdb:graph-representations",
+        "gdb:grocery-list-editor-with-undo-stack",
+        "gdb:online-shopping-cart-part-2",
+        "gdb:rest-api",
+        "gdb:sorted-number-list-linked-lists"
       ]
     },
     {
@@ -3834,6 +3920,48 @@
       ]
     },
     {
+      "name": "Sorting & Searching",
+      "category": "Data Structures & Algorithms",
+      "projects": [
+        "gh:Niche-Plasma-Blood-Tracker",
+        "gh:tiger-portfolio-automation",
+        "gh:Student-Wellness-Website",
+        "gh:ats-pulse",
+        "gh:World-Cup-Predictor",
+        "gdb:amazon-locker-management-system-python",
+        "gdb:min-max-median-generic-methods",
+        "gdb:students-generic-class"
+      ]
+    },
+    {
+      "name": "Concurrency",
+      "category": "Language Features",
+      "projects": [
+        "gh:Niche-Plasma-Blood-Tracker",
+        "gh:tiger-portfolio-automation",
+        "gh:ats-pulse",
+        "gh:Ai-Voice-Agent",
+        "gh:The-Autonomous-Content-Curator-Summarizer",
+        "gh:git-request-triage",
+        "gh:World-Cup-Predictor",
+        "gh:Stacy-GF"
+      ]
+    },
+    {
+      "name": "LLM Integration",
+      "category": "Frameworks & Tools",
+      "projects": [
+        "gh:Niche-Plasma-Blood-Tracker",
+        "gh:tiger-portfolio-automation",
+        "gh:ats-pulse",
+        "gh:Ai-Voice-Agent",
+        "gh:The-Autonomous-Content-Curator-Summarizer",
+        "gh:git-request-triage",
+        "gh:Stacy-GF",
+        "gh:Ralph-The-Nice-Guy"
+      ]
+    },
+    {
       "name": "Menu-Driven CLI",
       "category": "Engineering Practices",
       "projects": [
@@ -3862,32 +3990,6 @@
       ]
     },
     {
-      "name": "Sorting & Searching",
-      "category": "Data Structures & Algorithms",
-      "projects": [
-        "gh:tiger-portfolio-automation",
-        "gh:Student-Wellness-Website",
-        "gh:ats-pulse",
-        "gh:World-Cup-Predictor",
-        "gdb:amazon-locker-management-system-python",
-        "gdb:min-max-median-generic-methods",
-        "gdb:students-generic-class"
-      ]
-    },
-    {
-      "name": "Concurrency",
-      "category": "Language Features",
-      "projects": [
-        "gh:tiger-portfolio-automation",
-        "gh:ats-pulse",
-        "gh:Ai-Voice-Agent",
-        "gh:The-Autonomous-Content-Curator-Summarizer",
-        "gh:git-request-triage",
-        "gh:World-Cup-Predictor",
-        "gh:Stacy-GF"
-      ]
-    },
-    {
       "name": "SQL / Databases",
       "category": "Frameworks & Tools",
       "projects": [
@@ -3898,19 +4000,6 @@
         "gh:Stacy-GF",
         "gh:Ralph-The-Nice-Guy",
         "gdb:donor-acquisition-loyalty-analysis"
-      ]
-    },
-    {
-      "name": "LLM Integration",
-      "category": "Frameworks & Tools",
-      "projects": [
-        "gh:tiger-portfolio-automation",
-        "gh:ats-pulse",
-        "gh:Ai-Voice-Agent",
-        "gh:The-Autonomous-Content-Curator-Summarizer",
-        "gh:git-request-triage",
-        "gh:Stacy-GF",
-        "gh:Ralph-The-Nice-Guy"
       ]
     },
     {
@@ -3927,6 +4016,18 @@
       ]
     },
     {
+      "name": "File I/O",
+      "category": "Language Features",
+      "projects": [
+        "gh:Niche-Plasma-Blood-Tracker",
+        "gh:NCAA-athletic-recruitment-and-school-sports-news-",
+        "gh:tiger-portfolio-automation",
+        "gh:Log-Processing-Language-Alerting-Pipeline",
+        "gh:Personal-Finance-Expense-Tracker",
+        "gh:Ralph-The-Nice-Guy"
+      ]
+    },
+    {
       "name": "Hash Maps",
       "category": "Data Structures & Algorithms",
       "projects": [
@@ -3939,14 +4040,14 @@
       ]
     },
     {
-      "name": "File I/O",
-      "category": "Language Features",
+      "name": "GitHub Actions",
+      "category": "Engineering Practices",
       "projects": [
-        "gh:tiger-portfolio-automation",
+        "gh:Niche-Plasma-Blood-Tracker",
         "gh:NCAA-athletic-recruitment-and-school-sports-news-",
-        "gh:Log-Processing-Language-Alerting-Pipeline",
-        "gh:Personal-Finance-Expense-Tracker",
-        "gh:Ralph-The-Nice-Guy"
+        "gh:tiger-portfolio-automation",
+        "gh:Project-Vought-Cpp",
+        "gh:The-Autonomous-Content-Curator-Summarizer"
       ]
     },
     {
@@ -3972,6 +4073,26 @@
       ]
     },
     {
+      "name": "Node.js",
+      "category": "Frameworks & Tools",
+      "projects": [
+        "gh:Niche-Plasma-Blood-Tracker",
+        "gh:tiger-portfolio-automation",
+        "gh:Ai-Voice-Agent",
+        "gh:The-Autonomous-Content-Curator-Summarizer"
+      ]
+    },
+    {
+      "name": "Web Scraping",
+      "category": "Frameworks & Tools",
+      "projects": [
+        "gh:NCAA-athletic-recruitment-and-school-sports-news-",
+        "gh:Ai-Voice-Agent",
+        "gh:The-Autonomous-Content-Curator-Summarizer",
+        "gh:system-monitoring-engine"
+      ]
+    },
+    {
       "name": "Linked Structures",
       "category": "Data Structures & Algorithms",
       "projects": [
@@ -3992,41 +4113,12 @@
       ]
     },
     {
-      "name": "GitHub Actions",
-      "category": "Engineering Practices",
-      "projects": [
-        "gh:tiger-portfolio-automation",
-        "gh:NCAA-athletic-recruitment-and-school-sports-news-",
-        "gh:Project-Vought-Cpp",
-        "gh:The-Autonomous-Content-Curator-Summarizer"
-      ]
-    },
-    {
-      "name": "Web Scraping",
-      "category": "Frameworks & Tools",
-      "projects": [
-        "gh:NCAA-athletic-recruitment-and-school-sports-news-",
-        "gh:Ai-Voice-Agent",
-        "gh:The-Autonomous-Content-Curator-Summarizer",
-        "gh:system-monitoring-engine"
-      ]
-    },
-    {
       "name": "2D Arrays / Grids",
       "category": "Data Structures & Algorithms",
       "projects": [
         "gh:tiger-portfolio-automation",
         "gh:Project-Vought-Cpp",
         "gh:SGC3.0"
-      ]
-    },
-    {
-      "name": "Node.js",
-      "category": "Frameworks & Tools",
-      "projects": [
-        "gh:tiger-portfolio-automation",
-        "gh:Ai-Voice-Agent",
-        "gh:The-Autonomous-Content-Curator-Summarizer"
       ]
     },
     {

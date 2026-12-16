@@ -291,7 +291,7 @@
   }
  },
  "NCAA-athletic-recruitment-and-school-sports-news-": {
-  "pushedAt": "2026-12-08T04:05:54Z",
+  "pushedAt": "2026-12-15T11:53:44Z",
   "project": {
    "id": "gh:NCAA-athletic-recruitment-and-school-sports-news-",
    "source": "github",
@@ -331,7 +331,7 @@
    "level": "Foundations",
    "loc": 59,
    "stars": 0,
-   "updatedAt": "2026-12-08T04:05:54Z",
+   "updatedAt": "2026-12-15T11:53:44Z",
    "createdAt": "2026-11-02T03:43:50Z"
   }
  },
@@ -1465,7 +1465,7 @@
   }
  },
  "tiger-portfolio-automation": {
-  "pushedAt": "2026-12-14T03:23:23Z",
+  "pushedAt": "2026-12-15T09:33:36Z",
   "project": {
    "id": "gh:tiger-portfolio-automation",
    "source": "github",
@@ -1584,7 +1584,7 @@
    "level": "Advanced",
    "loc": 454,
    "stars": 0,
-   "updatedAt": "2026-12-14T03:23:23Z",
+   "updatedAt": "2026-12-15T09:33:36Z",
    "createdAt": "2026-12-06T23:42:33Z"
   }
  },
@@ -1626,6 +1626,63 @@
    "stars": 0,
    "updatedAt": "2026-12-12T22:10:00Z",
    "createdAt": "2026-12-12T22:08:03Z"
+  }
+ },
+ "Niche-Plasma-Blood-Tracker": {
+  "pushedAt": "2026-12-16T05:12:37Z",
+  "project": {
+   "id": "gh:Niche-Plasma-Blood-Tracker",
+   "source": "github",
+   "title": "Niche Plasma Blood Tracker",
+   "repo": "Niche-Plasma-Blood-Tracker",
+   "url": "https://github.com/scottynice12/Niche-Plasma-Blood-Tracker",
+   "homepage": "https://scottynice12.github.io/Niche-Plasma-Blood-Tracker/",
+   "language": "Python",
+   "languages": [
+    "Python"
+   ],
+   "summary": "Python automated based tracker that updates weekly research for plasma blood cells that help patients",
+   "hasDescription": true,
+   "skills": [
+    {
+     "name": "Recursion",
+     "category": "Data Structures & Algorithms"
+    },
+    {
+     "name": "Sorting & Searching",
+     "category": "Data Structures & Algorithms"
+    },
+    {
+     "name": "Concurrency",
+     "category": "Language Features"
+    },
+    {
+     "name": "File I/O",
+     "category": "Language Features"
+    },
+    {
+     "name": "Node.js",
+     "category": "Frameworks & Tools"
+    },
+    {
+     "name": "REST APIs",
+     "category": "Frameworks & Tools"
+    },
+    {
+     "name": "LLM Integration",
+     "category": "Frameworks & Tools"
+    },
+    {
+     "name": "GitHub Actions",
+     "category": "Engineering Practices"
+    }
+   ],
+   "proof": "Shows the developer integrates large language models into a working product, works with concurrent or asynchronous code and automates builds and checks with CI.",
+   "level": "Intermediate",
+   "loc": 151,
+   "stars": 0,
+   "updatedAt": "2026-12-16T05:12:37Z",
+   "createdAt": "2026-12-16T04:39:59Z"
   }
  }
 }
