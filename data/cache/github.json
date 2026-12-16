@@ -125,7 +125,7 @@
   }
  },
  "Student-Wellness-Website": {
-  "pushedAt": "2026-12-08T21:02:10Z",
+  "pushedAt": "2026-12-16T20:32:40Z",
   "project": {
    "id": "gh:Student-Wellness-Website",
    "source": "github",
@@ -155,7 +155,15 @@
      "category": "Data Structures & Algorithms"
     },
     {
+     "name": "Recursion",
+     "category": "Data Structures & Algorithms"
+    },
+    {
      "name": "String Manipulation",
+     "category": "Data Structures & Algorithms"
+    },
+    {
+     "name": "Hash Maps",
      "category": "Data Structures & Algorithms"
     },
     {
@@ -163,7 +171,27 @@
      "category": "Language Features"
     },
     {
+     "name": "File I/O",
+     "category": "Language Features"
+    },
+    {
+     "name": "Concurrency",
+     "category": "Language Features"
+    },
+    {
+     "name": "Lambdas",
+     "category": "Language Features"
+    },
+    {
+     "name": "FastAPI",
+     "category": "Frameworks & Tools"
+    },
+    {
      "name": "SQL / Databases",
+     "category": "Frameworks & Tools"
+    },
+    {
+     "name": "REST APIs",
      "category": "Frameworks & Tools"
     },
     {
@@ -173,13 +201,17 @@
     {
      "name": "Randomization / Simulation",
      "category": "Engineering Practices"
+    },
+    {
+     "name": "Input Validation",
+     "category": "Engineering Practices"
     }
    ],
-   "proof": "Shows the developer works with relational databases, separates what a component does from how it does it and protects object state behind a clean public interface.",
-   "level": "Intermediate",
-   "loc": 304,
+   "proof": "Shows the developer works with relational databases, separates what a component does from how it does it and works with concurrent or asynchronous code.",
+   "level": "Advanced",
+   "loc": 782,
    "stars": 0,
-   "updatedAt": "2026-12-08T21:02:10Z",
+   "updatedAt": "2026-12-16T20:32:40Z",
    "createdAt": "2026-10-18T06:55:33Z"
   }
  },
@@ -1465,7 +1497,7 @@
   }
  },
  "tiger-portfolio-automation": {
-  "pushedAt": "2026-12-15T09:33:36Z",
+  "pushedAt": "2026-12-16T05:36:49Z",
   "project": {
    "id": "gh:tiger-portfolio-automation",
    "source": "github",
@@ -1584,7 +1616,7 @@
    "level": "Advanced",
    "loc": 454,
    "stars": 0,
-   "updatedAt": "2026-12-15T09:33:36Z",
+   "updatedAt": "2026-12-16T05:36:49Z",
    "createdAt": "2026-12-06T23:42:33Z"
   }
  },
