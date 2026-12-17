@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T20:49:35.669Z",
+  "generatedAt": "2026-12-17T17:41:06.811Z",
   "week": "2026-W51",
   "profile": {
     "name": "Scott Tran",
@@ -68,7 +68,7 @@
       "name": "Game & Interactive Development"
     }
   ],
-  "spotlight": "gh:Log-Processing-Language-Alerting-Pipeline",
+  "spotlight": "gh:tiger-portfolio-automation",
   "featured": [
     {
       "id": "gdb:amazon-locker-management-system-python",
@@ -495,34 +495,53 @@
       "level": "Advanced",
       "loc": 454,
       "stars": 0,
-      "updatedAt": "2026-12-16T05:36:49Z",
+      "updatedAt": "2026-12-16T20:49:36Z",
       "createdAt": "2026-12-06T23:42:33Z",
       "fit": 7.6
     },
     {
-      "id": "gh:Niche-Plasma-Blood-Tracker",
+      "id": "gh:Student-Wellness-Website",
       "source": "github",
-      "title": "Niche Plasma Blood Tracker",
-      "repo": "Niche-Plasma-Blood-Tracker",
-      "url": "https://github.com/scottynice12/Niche-Plasma-Blood-Tracker",
-      "homepage": "https://scottynice12.github.io/Niche-Plasma-Blood-Tracker/",
-      "language": "Python",
+      "title": "Student Wellness Website",
+      "repo": "Student-Wellness-Website",
+      "url": "https://github.com/scottynice12/Student-Wellness-Website",
+      "homepage": "https://studentwellness.devs.li/",
+      "language": "HTML",
       "languages": [
+        "HTML",
+        "JavaScript",
+        "CSS",
         "Python"
       ],
-      "summary": "Python automated based tracker that updates weekly research for plasma blood cells that help patients",
+      "summary": "A gentle, Scripture-rooted wellness hub for students — daily verses, breathing tools, and a private journal to steady your heart and mind.",
       "hasDescription": true,
       "skills": [
         {
-          "name": "Recursion",
-          "category": "Data Structures & Algorithms"
+          "name": "Abstraction & Interfaces",
+          "category": "OOP & Design"
+        },
+        {
+          "name": "Encapsulation",
+          "category": "OOP & Design"
         },
         {
           "name": "Sorting & Searching",
           "category": "Data Structures & Algorithms"
         },
         {
-          "name": "Concurrency",
+          "name": "String Manipulation",
+          "category": "Data Structures & Algorithms"
+        },
+        {
+          "name": "Recursion",
+          "category": "Data Structures & Algorithms"
+        },
+        {
+          "name": "Hash Maps",
+          "category": "Data Structures & Algorithms"
+        },
+        {
+          "name": "Exception Handling",
           "category": "Language Features"
         },
         {
@@ -530,7 +549,19 @@
           "category": "Language Features"
         },
         {
-          "name": "Node.js",
+          "name": "Concurrency",
+          "category": "Language Features"
+        },
+        {
+          "name": "Lambdas",
+          "category": "Language Features"
+        },
+        {
+          "name": "FastAPI",
+          "category": "Frameworks & Tools"
+        },
+        {
+          "name": "SQL / Databases",
           "category": "Frameworks & Tools"
         },
         {
@@ -538,21 +569,25 @@
           "category": "Frameworks & Tools"
         },
         {
-          "name": "LLM Integration",
+          "name": "HTML / CSS / JavaScript",
           "category": "Frameworks & Tools"
         },
         {
-          "name": "GitHub Actions",
+          "name": "Randomization / Simulation",
+          "category": "Engineering Practices"
+        },
+        {
+          "name": "Input Validation",
           "category": "Engineering Practices"
         }
       ],
-      "proof": "Shows the developer integrates large language models into a working product, works with concurrent or asynchronous code and automates builds and checks with CI.",
-      "level": "Intermediate",
-      "loc": 151,
+      "proof": "Shows the developer works with relational databases, separates what a component does from how it does it and works with concurrent or asynchronous code.",
+      "level": "Advanced",
+      "loc": 804,
       "stars": 0,
-      "updatedAt": "2026-12-16T05:12:37Z",
-      "createdAt": "2026-12-16T04:39:59Z",
-      "fit": 7.4
+      "updatedAt": "2026-12-16T21:42:44Z",
+      "createdAt": "2026-10-18T06:55:33Z",
+      "fit": 5
     }
   ],
   "fresh": [
@@ -614,8 +649,9 @@
       "language": "HTML",
       "languages": [
         "HTML",
+        "JavaScript",
         "CSS",
-        "JavaScript"
+        "Python"
       ],
       "summary": "A gentle, Scripture-rooted wellness hub for students — daily verses, breathing tools, and a private journal to steady your heart and mind.",
       "hasDescription": true,
@@ -633,11 +669,11 @@
           "category": "Data Structures & Algorithms"
         },
         {
-          "name": "Recursion",
+          "name": "String Manipulation",
           "category": "Data Structures & Algorithms"
         },
         {
-          "name": "String Manipulation",
+          "name": "Recursion",
           "category": "Data Structures & Algorithms"
         },
         {
@@ -687,9 +723,9 @@
       ],
       "proof": "Shows the developer works with relational databases, separates what a component does from how it does it and works with concurrent or asynchronous code.",
       "level": "Advanced",
-      "loc": 782,
+      "loc": 804,
       "stars": 0,
-      "updatedAt": "2026-12-16T20:32:40Z",
+      "updatedAt": "2026-12-16T21:42:44Z",
       "createdAt": "2026-10-18T06:55:33Z",
       "tracks": [
         "ai-apps",
@@ -697,6 +733,67 @@
         "oop-systems",
         "data-automation",
         "fullstack",
+        "devops-cloud"
+      ]
+    },
+    {
+      "id": "gh:Niche-Plasma-Blood-Tracker",
+      "source": "github",
+      "title": "Niche Plasma Blood Tracker",
+      "repo": "Niche-Plasma-Blood-Tracker",
+      "url": "https://github.com/scottynice12/Niche-Plasma-Blood-Tracker",
+      "homepage": "https://scottynice12.github.io/Niche-Plasma-Blood-Tracker/",
+      "language": "HTML",
+      "languages": [
+        "HTML",
+        "JavaScript",
+        "Python"
+      ],
+      "summary": "Python automated based tracker that updates weekly research for plasma blood cells that help patients",
+      "hasDescription": true,
+      "skills": [
+        {
+          "name": "Recursion",
+          "category": "Data Structures & Algorithms"
+        },
+        {
+          "name": "Sorting & Searching",
+          "category": "Data Structures & Algorithms"
+        },
+        {
+          "name": "Concurrency",
+          "category": "Language Features"
+        },
+        {
+          "name": "File I/O",
+          "category": "Language Features"
+        },
+        {
+          "name": "Node.js",
+          "category": "Frameworks & Tools"
+        },
+        {
+          "name": "REST APIs",
+          "category": "Frameworks & Tools"
+        },
+        {
+          "name": "LLM Integration",
+          "category": "Frameworks & Tools"
+        },
+        {
+          "name": "GitHub Actions",
+          "category": "Engineering Practices"
+        }
+      ],
+      "proof": "Shows the developer integrates large language models into a working product, works with concurrent or asynchronous code and automates builds and checks with CI.",
+      "level": "Intermediate",
+      "loc": 155,
+      "stars": 0,
+      "updatedAt": "2026-12-16T21:17:34Z",
+      "createdAt": "2026-12-16T04:39:59Z",
+      "tracks": [
+        "ai-apps",
+        "data-automation",
         "devops-cloud"
       ]
     },
@@ -818,7 +915,7 @@
       "level": "Advanced",
       "loc": 454,
       "stars": 0,
-      "updatedAt": "2026-12-16T05:36:49Z",
+      "updatedAt": "2026-12-16T20:49:36Z",
       "createdAt": "2026-12-06T23:42:33Z",
       "tracks": [
         "ai-apps",
@@ -826,66 +923,6 @@
         "oop-systems",
         "data-automation",
         "fullstack",
-        "devops-cloud"
-      ]
-    },
-    {
-      "id": "gh:Niche-Plasma-Blood-Tracker",
-      "source": "github",
-      "title": "Niche Plasma Blood Tracker",
-      "repo": "Niche-Plasma-Blood-Tracker",
-      "url": "https://github.com/scottynice12/Niche-Plasma-Blood-Tracker",
-      "homepage": "https://scottynice12.github.io/Niche-Plasma-Blood-Tracker/",
-      "language": "Python",
-      "languages": [
-        "Python"
-      ],
-      "summary": "Python automated based tracker that updates weekly research for plasma blood cells that help patients",
-      "hasDescription": true,
-      "skills": [
-        {
-          "name": "Recursion",
-          "category": "Data Structures & Algorithms"
-        },
-        {
-          "name": "Sorting & Searching",
-          "category": "Data Structures & Algorithms"
-        },
-        {
-          "name": "Concurrency",
-          "category": "Language Features"
-        },
-        {
-          "name": "File I/O",
-          "category": "Language Features"
-        },
-        {
-          "name": "Node.js",
-          "category": "Frameworks & Tools"
-        },
-        {
-          "name": "REST APIs",
-          "category": "Frameworks & Tools"
-        },
-        {
-          "name": "LLM Integration",
-          "category": "Frameworks & Tools"
-        },
-        {
-          "name": "GitHub Actions",
-          "category": "Engineering Practices"
-        }
-      ],
-      "proof": "Shows the developer integrates large language models into a working product, works with concurrent or asynchronous code and automates builds and checks with CI.",
-      "level": "Intermediate",
-      "loc": 151,
-      "stars": 0,
-      "updatedAt": "2026-12-16T05:12:37Z",
-      "createdAt": "2026-12-16T04:39:59Z",
-      "tracks": [
-        "ai-apps",
-        "backend",
-        "data-automation",
         "devops-cloud"
       ]
     },
@@ -3832,8 +3869,8 @@
       "category": "Frameworks & Tools",
       "projects": [
         "gh:Student-Wellness-Website",
-        "gh:tiger-portfolio-automation",
         "gh:Niche-Plasma-Blood-Tracker",
+        "gh:tiger-portfolio-automation",
         "gh:ats-pulse",
         "gh:Log-Processing-Language-Alerting-Pipeline",
         "gh:SilentExpresser",
@@ -3873,8 +3910,8 @@
       "category": "Data Structures & Algorithms",
       "projects": [
         "gh:Student-Wellness-Website",
-        "gh:tiger-portfolio-automation",
         "gh:Niche-Plasma-Blood-Tracker",
+        "gh:tiger-portfolio-automation",
         "gh:The-Autonomous-Content-Curator-Summarizer",
         "gh:World-Cup-Predictor",
         "gdb:artwork",
@@ -3961,8 +3998,8 @@
       "category": "Language Features",
       "projects": [
         "gh:Student-Wellness-Website",
-        "gh:tiger-portfolio-automation",
         "gh:Niche-Plasma-Blood-Tracker",
+        "gh:tiger-portfolio-automation",
         "gh:ats-pulse",
         "gh:Ai-Voice-Agent",
         "gh:The-Autonomous-Content-Curator-Summarizer",
@@ -3976,8 +4013,8 @@
       "category": "Data Structures & Algorithms",
       "projects": [
         "gh:Student-Wellness-Website",
-        "gh:tiger-portfolio-automation",
         "gh:Niche-Plasma-Blood-Tracker",
+        "gh:tiger-portfolio-automation",
         "gh:ats-pulse",
         "gh:World-Cup-Predictor",
         "gdb:amazon-locker-management-system-python",
@@ -4017,8 +4054,8 @@
       "name": "LLM Integration",
       "category": "Frameworks & Tools",
       "projects": [
-        "gh:tiger-portfolio-automation",
         "gh:Niche-Plasma-Blood-Tracker",
+        "gh:tiger-portfolio-automation",
         "gh:ats-pulse",
         "gh:Ai-Voice-Agent",
         "gh:The-Autonomous-Content-Curator-Summarizer",
@@ -4059,8 +4096,8 @@
       "category": "Language Features",
       "projects": [
         "gh:Student-Wellness-Website",
-        "gh:tiger-portfolio-automation",
         "gh:Niche-Plasma-Blood-Tracker",
+        "gh:tiger-portfolio-automation",
         "gh:NCAA-athletic-recruitment-and-school-sports-news-",
         "gh:Log-Processing-Language-Alerting-Pipeline",
         "gh:Personal-Finance-Expense-Tracker",
@@ -4106,8 +4143,8 @@
       "name": "GitHub Actions",
       "category": "Engineering Practices",
       "projects": [
-        "gh:tiger-portfolio-automation",
         "gh:Niche-Plasma-Blood-Tracker",
+        "gh:tiger-portfolio-automation",
         "gh:NCAA-athletic-recruitment-and-school-sports-news-",
         "gh:Project-Vought-Cpp",
         "gh:The-Autonomous-Content-Curator-Summarizer"
@@ -4125,6 +4162,16 @@
       ]
     },
     {
+      "name": "Node.js",
+      "category": "Frameworks & Tools",
+      "projects": [
+        "gh:Niche-Plasma-Blood-Tracker",
+        "gh:tiger-portfolio-automation",
+        "gh:Ai-Voice-Agent",
+        "gh:The-Autonomous-Content-Curator-Summarizer"
+      ]
+    },
+    {
       "name": "Linked Structures",
       "category": "Data Structures & Algorithms",
       "projects": [
@@ -4132,16 +4179,6 @@
         "gdb:bst-validity-checker",
         "gdb:linked-list-random-node-java",
         "gdb:sorted-number-list-linked-lists"
-      ]
-    },
-    {
-      "name": "Node.js",
-      "category": "Frameworks & Tools",
-      "projects": [
-        "gh:tiger-portfolio-automation",
-        "gh:Niche-Plasma-Blood-Tracker",
-        "gh:Ai-Voice-Agent",
-        "gh:The-Autonomous-Content-Curator-Summarizer"
       ]
     },
     {

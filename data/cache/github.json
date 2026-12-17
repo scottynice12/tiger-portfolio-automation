@@ -125,7 +125,7 @@
   }
  },
  "Student-Wellness-Website": {
-  "pushedAt": "2026-12-16T20:32:40Z",
+  "pushedAt": "2026-12-16T21:42:44Z",
   "project": {
    "id": "gh:Student-Wellness-Website",
    "source": "github",
@@ -136,8 +136,9 @@
    "language": "HTML",
    "languages": [
     "HTML",
+    "JavaScript",
     "CSS",
-    "JavaScript"
+    "Python"
    ],
    "summary": "A gentle, Scripture-rooted wellness hub for students — daily verses, breathing tools, and a private journal to steady your heart and mind.",
    "hasDescription": true,
@@ -155,11 +156,11 @@
      "category": "Data Structures & Algorithms"
     },
     {
-     "name": "Recursion",
+     "name": "String Manipulation",
      "category": "Data Structures & Algorithms"
     },
     {
-     "name": "String Manipulation",
+     "name": "Recursion",
      "category": "Data Structures & Algorithms"
     },
     {
@@ -209,9 +210,9 @@
    ],
    "proof": "Shows the developer works with relational databases, separates what a component does from how it does it and works with concurrent or asynchronous code.",
    "level": "Advanced",
-   "loc": 782,
+   "loc": 804,
    "stars": 0,
-   "updatedAt": "2026-12-16T20:32:40Z",
+   "updatedAt": "2026-12-16T21:42:44Z",
    "createdAt": "2026-10-18T06:55:33Z"
   }
  },
@@ -1497,7 +1498,7 @@
   }
  },
  "tiger-portfolio-automation": {
-  "pushedAt": "2026-12-16T05:36:49Z",
+  "pushedAt": "2026-12-16T20:49:36Z",
   "project": {
    "id": "gh:tiger-portfolio-automation",
    "source": "github",
@@ -1616,7 +1617,7 @@
    "level": "Advanced",
    "loc": 454,
    "stars": 0,
-   "updatedAt": "2026-12-16T05:36:49Z",
+   "updatedAt": "2026-12-16T20:49:36Z",
    "createdAt": "2026-12-06T23:42:33Z"
   }
  },
@@ -1661,7 +1662,7 @@
   }
  },
  "Niche-Plasma-Blood-Tracker": {
-  "pushedAt": "2026-12-16T05:12:37Z",
+  "pushedAt": "2026-12-16T21:17:34Z",
   "project": {
    "id": "gh:Niche-Plasma-Blood-Tracker",
    "source": "github",
@@ -1669,8 +1670,10 @@
    "repo": "Niche-Plasma-Blood-Tracker",
    "url": "https://github.com/scottynice12/Niche-Plasma-Blood-Tracker",
    "homepage": "https://scottynice12.github.io/Niche-Plasma-Blood-Tracker/",
-   "language": "Python",
+   "language": "HTML",
    "languages": [
+    "HTML",
+    "JavaScript",
     "Python"
    ],
    "summary": "Python automated based tracker that updates weekly research for plasma blood cells that help patients",
@@ -1711,9 +1714,9 @@
    ],
    "proof": "Shows the developer integrates large language models into a working product, works with concurrent or asynchronous code and automates builds and checks with CI.",
    "level": "Intermediate",
-   "loc": 151,
+   "loc": 155,
    "stars": 0,
-   "updatedAt": "2026-12-16T05:12:37Z",
+   "updatedAt": "2026-12-16T21:17:34Z",
    "createdAt": "2026-12-16T04:39:59Z"
   }
  }
