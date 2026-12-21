@@ -1,46 +1,46 @@
 {
-  "week": "2026-W51",
-  "measuredAt": "2026-12-14T03:23:22.019Z",
+  "week": "2026-W52",
+  "measuredAt": "2026-12-21T20:53:03.152Z",
   "momentum": {
     "ai-apps": {
-      "thisWeek": 75734,
-      "lastWeek": 95399,
-      "change": -0.2061342362079267
+      "thisWeek": 69059,
+      "lastWeek": 75417,
+      "change": -0.0843045997586751
     },
     "backend": {
-      "thisWeek": 4561,
-      "lastWeek": 4890,
-      "change": -0.067280163599182
+      "thisWeek": 4861,
+      "lastWeek": 5214,
+      "change": -0.06770233985423858
     },
     "oop-systems": {
-      "thisWeek": 2538,
-      "lastWeek": 2968,
-      "change": -0.14487870619946092
+      "thisWeek": 3120,
+      "lastWeek": 2896,
+      "change": 0.07734806629834254
     },
     "data-automation": {
-      "thisWeek": 2635,
-      "lastWeek": 2474,
-      "change": 0.0650767987065481
+      "thisWeek": 3681,
+      "lastWeek": 2869,
+      "change": 0.28302544440571625
     },
     "fullstack": {
-      "thisWeek": 15739,
-      "lastWeek": 17209,
-      "change": -0.08542041954791098
+      "thisWeek": 17034,
+      "lastWeek": 17662,
+      "change": -0.03555656211074623
     },
     "embedded": {
-      "thisWeek": 1263,
-      "lastWeek": 1273,
-      "change": -0.007855459544383346
+      "thisWeek": 1566,
+      "lastWeek": 1432,
+      "change": 0.0935754189944134
     },
     "devops-cloud": {
-      "thisWeek": 2822,
-      "lastWeek": 2871,
-      "change": -0.017067223963775687
+      "thisWeek": 3267,
+      "lastWeek": 3162,
+      "change": 0.03320683111954459
     },
     "gamedev": {
-      "thisWeek": 803,
-      "lastWeek": 697,
-      "change": 0.15208034433285508
+      "thisWeek": 1000,
+      "lastWeek": 896,
+      "change": 0.11607142857142858
     }
   }
 }

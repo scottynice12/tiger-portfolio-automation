@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-20T16:52:54.839Z",
-  "week": "2026-W51",
+  "generatedAt": "2026-12-21T20:53:03.156Z",
+  "week": "2026-W52",
   "profile": {
     "name": "Scott Tran",
     "headline": "Software developer: object-oriented design, backend services, embedded systems and AI tooling",
@@ -9,29 +9,29 @@
     }
   },
   "focus": {
-    "id": "data-automation",
-    "name": "Data Pipelines & Automation",
-    "pitch": "Companies want people who can turn messy logs, feeds and spreadsheets into clean, automated reports without hand work.",
-    "momentum": 0.0650767987065481,
-    "trendMeasuredAt": "2026-12-14T03:23:22.019Z",
+    "id": "ai-apps",
+    "name": "AI & LLM Applications",
+    "pitch": "Teams are shipping features on top of large language models and need engineers who can wire AI into real products, not just call an API once.",
+    "momentum": -0.0843045997586751,
+    "trendMeasuredAt": "2026-12-21T20:53:03.152Z",
     "trendTopics": [
-      "data-pipeline",
-      "automation",
-      "etl"
+      "llm",
+      "ai-agents",
+      "generative-ai"
     ]
   },
   "upcoming": [
     {
-      "id": "ai-apps",
-      "name": "AI & LLM Applications"
-    },
-    {
-      "id": "devops-cloud",
-      "name": "Cloud, CI/CD & Observability"
+      "id": "backend",
+      "name": "Backend Services & APIs"
     },
     {
       "id": "fullstack",
       "name": "Full-Stack Web Development"
+    },
+    {
+      "id": "devops-cloud",
+      "name": "Cloud, CI/CD & Observability"
     }
   ],
   "tracks": [
@@ -68,7 +68,7 @@
       "name": "Game & Interactive Development"
     }
   ],
-  "spotlight": "gh:ats-pulse",
+  "spotlight": "gdb:amazon-locker-management-system-python",
   "featured": [
     {
       "id": "gdb:amazon-locker-management-system-python",
@@ -142,54 +142,7 @@
       "described": false,
       "sourceKey": "d523eeb8502e813d",
       "example": false,
-      "fit": 6.2
-    },
-    {
-      "id": "gdb:donor-acquisition-loyalty-analysis",
-      "source": "onlinegdb",
-      "title": "Donor Acquisition & Loyalty Analysis",
-      "url": "https://www.onlinegdb.com/UogSYr78L",
-      "language": "SQL",
-      "languages": [
-        "SQL"
-      ],
-      "summary": "Relational schema for a nonprofit's donors and donations, built to measure how fast new donors give and how loyal they stay.",
-      "hasDescription": true,
-      "skills": [
-        {
-          "name": "Schema Design",
-          "category": "SQL & Data"
-        },
-        {
-          "name": "Constraints & Keys",
-          "category": "SQL & Data"
-        },
-        {
-          "name": "SQL / Databases",
-          "category": "Frameworks & Tools"
-        }
-      ],
-      "proof": "Shows the developer works with relational databases and designs relational tables from scratch.",
-      "level": "Foundations",
-      "loc": 30,
-      "classes": [
-        "donors",
-        "donations"
-      ],
-      "files": [
-        "main.sql"
-      ],
-      "preview": {
-        "file": "main.sql",
-        "code": "You are managing the database for a major advocacy cause. Your marketing team launches continuous campaigns to acquire new donors. They want to understand the distribution of donor acquisition speed and how loyal these donors are over time.\nYou have two tables: donors and donations.\n*******************************************************************************/\n-- Table 1: donors\nCREATE TABLE donors (\n    donor_id INT PRIMARY KEY,\n    donor_name VARCHAR(100),\n    signup_date DATE,\n    acquisition_channel VARCHAR(50) -- e.g., 'Social Media', 'Email', 'Event'\n);\n\n-- Table 2: donations\nCREATE TABLE donations (\n    donation_id INT PRIMARY KEY,\n    donor_id INT,\n    donation_date DATE,\n    amount DECIMAL(10, 2),\n    FOREIGN KEY (donor_id) REFERENCES donors(donor_id)\n);\n\n-- Sample Data\nINSERT INTO donors (donor_id, donor_name, signup_date, acquisition_channel) VALUES\n(1, 'Alice Smith', '2025-01-10', 'Social Media'),\n(2, 'Bob Jones', '2025-01-15', 'Email'),\n(3, 'Charlie Brown', '2025-02-01', 'Social Media'),\n(4, 'Diana Prince', '2025-02-10', 'Event'),\n(5, 'Evan Wright', '2025-03-05', 'Email'),\n(6, 'Fiona Gallagher', '2025-03-12', 'Social Media');\n\nINSERT INTO donations (donation_id, donor_id, donation_date, amount) VALUES\n(101, 1', '2025-01-10', 50.00),\n(102, 1, '2025-02-10', 50.00), -- Alice's 2nd donation (30 days later)\n(103, 2, '2025-01-15', 100.00),\n(104, 3, '2025-02-01', 25.00),\n(105, 3, '2025-02-05', 25.00), -- Charlie's 2nd donation (4 days later)\n(106, 3, '2025-03-01', 25.00), -- Charlie's 3rd donation (28 days later)\n(107, 4, '2025-02-10', 200.00),\n(108, 5, '2025-03-05', 75.00),\n(109, 6, '2025-03-12', 150.00);"
-      },
-      "updatedAt": "2026-12-06T22:26:29.599Z",
-      "createdAt": "2026-12-06T22:26:29.599Z",
-      "baseline": false,
-      "described": true,
-      "sourceKey": "94a233834849121b",
-      "example": false,
-      "fit": 5.9
+      "fit": 3.2
     },
     {
       "id": "gh:ats-pulse",
@@ -312,26 +265,24 @@
       "stars": 0,
       "updatedAt": "2026-12-07T00:12:40Z",
       "createdAt": "2026-06-09T02:10:08Z",
-      "fit": 10.7
+      "fit": 10.9
     },
     {
-      "id": "gh:Log-Processing-Language-Alerting-Pipeline",
+      "id": "gh:Ai-Voice-Agent",
       "source": "github",
-      "title": "Log Processing Language Alerting Pipeline",
-      "repo": "Log-Processing-Language-Alerting-Pipeline",
-      "url": "https://github.com/scottynice12/Log-Processing-Language-Alerting-Pipeline",
-      "homepage": "",
-      "language": "Java",
+      "title": "AI Voice Agent",
+      "repo": "Ai-Voice-Agent",
+      "url": "https://github.com/scottynice12/Ai-Voice-Agent",
+      "homepage": "https://ai-voice-agent-4z9j.onrender.com/",
+      "language": "TypeScript",
       "languages": [
-        "Java"
+        "TypeScript",
+        "CSS",
+        "HTML"
       ],
-      "summary": "I built a Java log-processing CLI that parses application logs by severity, extracts API latency metrics, deduplicates repeated errors with a HashMap, triggers threshold alerts, and exports incident reports",
+      "summary": "Smart Ai voice agent",
       "hasDescription": true,
       "skills": [
-        {
-          "name": "Classes & Objects",
-          "category": "OOP & Design"
-        },
         {
           "name": "Abstraction & Interfaces",
           "category": "OOP & Design"
@@ -341,121 +292,15 @@
           "category": "OOP & Design"
         },
         {
-          "name": "Dynamic Arrays",
-          "category": "Data Structures & Algorithms"
-        },
-        {
-          "name": "Hash Maps",
-          "category": "Data Structures & Algorithms"
-        },
-        {
-          "name": "Exception Handling",
-          "category": "Language Features"
-        },
-        {
-          "name": "File I/O",
-          "category": "Language Features"
-        },
-        {
-          "name": "SQL / Databases",
-          "category": "Frameworks & Tools"
-        },
-        {
-          "name": "REST APIs",
-          "category": "Frameworks & Tools"
-        },
-        {
-          "name": "Menu-Driven CLI",
-          "category": "Engineering Practices"
-        }
-      ],
-      "proof": "Shows the developer designs and queries a real database, separates what a component does from how it does it and builds or consumes web APIs.",
-      "level": "Advanced",
-      "loc": 164,
-      "stars": 0,
-      "updatedAt": "2026-12-04T05:40:00Z",
-      "createdAt": "2026-06-05T04:40:45Z",
-      "fit": 9.2
-    },
-    {
-      "id": "gh:tiger-portfolio-automation",
-      "source": "github",
-      "title": "Tiger Portfolio Automation",
-      "repo": "tiger-portfolio-automation",
-      "url": "https://github.com/scottynice12/tiger-portfolio-automation",
-      "homepage": "https://tigerportfolioautomation.devs.li",
-      "language": "Java",
-      "languages": [
-        "Java",
-        "JavaScript",
-        "Python",
-        "C++"
-      ],
-      "summary": "Self-updating developer portfolio: pulls GitHub and OnlineGDB work, detects the skills in each project, and rotates featured projects weekly by industry demand.",
-      "hasDescription": true,
-      "skills": [
-        {
-          "name": "Classes & Objects",
-          "category": "OOP & Design"
-        },
-        {
-          "name": "Polymorphism",
-          "category": "OOP & Design"
-        },
-        {
-          "name": "Abstraction & Interfaces",
-          "category": "OOP & Design"
-        },
-        {
-          "name": "Hash Maps",
-          "category": "Data Structures & Algorithms"
-        },
-        {
-          "name": "Stacks & Queues",
-          "category": "Data Structures & Algorithms"
-        },
-        {
-          "name": "Linked Structures",
-          "category": "Data Structures & Algorithms"
-        },
-        {
-          "name": "Sorting & Searching",
-          "category": "Data Structures & Algorithms"
-        },
-        {
-          "name": "String Manipulation",
-          "category": "Data Structures & Algorithms"
-        },
-        {
-          "name": "2D Arrays / Grids",
-          "category": "Data Structures & Algorithms"
-        },
-        {
-          "name": "Recursion",
-          "category": "Data Structures & Algorithms"
-        },
-        {
-          "name": "Smart Pointers",
-          "category": "Language Features"
-        },
-        {
-          "name": "File I/O",
-          "category": "Language Features"
-        },
-        {
           "name": "Concurrency",
           "category": "Language Features"
         },
         {
-          "name": "Exception Handling",
-          "category": "Language Features"
-        },
-        {
-          "name": "Node.js",
+          "name": "React",
           "category": "Frameworks & Tools"
         },
         {
-          "name": "SQL / Databases",
+          "name": "Node.js",
           "category": "Frameworks & Tools"
         },
         {
@@ -467,37 +312,76 @@
           "category": "Frameworks & Tools"
         },
         {
-          "name": "HTML / CSS / JavaScript",
+          "name": "Docker",
           "category": "Frameworks & Tools"
         },
         {
-          "name": "Input Validation",
-          "category": "Engineering Practices"
-        },
-        {
-          "name": "Menu-Driven CLI",
-          "category": "Engineering Practices"
-        },
-        {
-          "name": "Testing",
-          "category": "Engineering Practices"
+          "name": "Web Scraping",
+          "category": "Frameworks & Tools"
         },
         {
           "name": "Randomization / Simulation",
           "category": "Engineering Practices"
-        },
-        {
-          "name": "GitHub Actions",
-          "category": "Engineering Practices"
         }
       ],
-      "proof": "Shows the developer integrates large language models into a working product, uses polymorphism so new types plug in without rewriting callers and works with relational databases.",
+      "proof": "Shows the developer integrates large language models into a working product, separates what a component does from how it does it and works with concurrent or asynchronous code.",
       "level": "Advanced",
-      "loc": 454,
+      "loc": 2229,
       "stars": 0,
-      "updatedAt": "2026-12-19T16:35:12Z",
-      "createdAt": "2026-12-06T23:42:33Z",
-      "fit": 7.6
+      "updatedAt": "2026-11-13T05:34:32Z",
+      "createdAt": "2026-11-13T05:17:50Z",
+      "fit": 10.1
+    },
+    {
+      "id": "gh:git-request-triage",
+      "source": "github",
+      "title": "Git Request Triage",
+      "repo": "git-request-triage",
+      "url": "https://github.com/scottynice12/git-request-triage",
+      "homepage": "https://git-request-triage.onrender.com/",
+      "language": "Python",
+      "languages": [
+        "Python"
+      ],
+      "summary": "AI-powered request triage tool that transforms messy team communications into structured, actionable developer data using FastAPI and Gemini.",
+      "hasDescription": true,
+      "skills": [
+        {
+          "name": "Classes & Objects",
+          "category": "OOP & Design"
+        },
+        {
+          "name": "Inheritance",
+          "category": "OOP & Design"
+        },
+        {
+          "name": "Exception Handling",
+          "category": "Language Features"
+        },
+        {
+          "name": "Concurrency",
+          "category": "Language Features"
+        },
+        {
+          "name": "FastAPI",
+          "category": "Frameworks & Tools"
+        },
+        {
+          "name": "REST APIs",
+          "category": "Frameworks & Tools"
+        },
+        {
+          "name": "LLM Integration",
+          "category": "Frameworks & Tools"
+        }
+      ],
+      "proof": "Shows the developer integrates large language models into a working product, builds class hierarchies so shared behavior lives in one place and works with concurrent or asynchronous code.",
+      "level": "Intermediate",
+      "loc": 106,
+      "stars": 0,
+      "updatedAt": "2026-10-13T21:07:39Z",
+      "createdAt": "2026-10-13T19:51:44Z",
+      "fit": 11.6
     },
     {
       "id": "gh:Student-Wellness-Website",
@@ -587,58 +471,8 @@
       "stars": 0,
       "updatedAt": "2026-12-16T21:42:44Z",
       "createdAt": "2026-10-18T06:55:33Z",
-      "fit": 5
-    }
-  ],
-  "fresh": [
-    {
-      "id": "gdb:donor-acquisition-loyalty-analysis",
-      "source": "onlinegdb",
-      "title": "Donor Acquisition & Loyalty Analysis",
-      "url": "https://www.onlinegdb.com/UogSYr78L",
-      "language": "SQL",
-      "languages": [
-        "SQL"
-      ],
-      "summary": "Relational schema for a nonprofit's donors and donations, built to measure how fast new donors give and how loyal they stay.",
-      "hasDescription": true,
-      "skills": [
-        {
-          "name": "Schema Design",
-          "category": "SQL & Data"
-        },
-        {
-          "name": "Constraints & Keys",
-          "category": "SQL & Data"
-        },
-        {
-          "name": "SQL / Databases",
-          "category": "Frameworks & Tools"
-        }
-      ],
-      "proof": "Shows the developer works with relational databases and designs relational tables from scratch.",
-      "level": "Foundations",
-      "loc": 30,
-      "classes": [
-        "donors",
-        "donations"
-      ],
-      "files": [
-        "main.sql"
-      ],
-      "preview": {
-        "file": "main.sql",
-        "code": "You are managing the database for a major advocacy cause. Your marketing team launches continuous campaigns to acquire new donors. They want to understand the distribution of donor acquisition speed and how loyal these donors are over time.\nYou have two tables: donors and donations.\n*******************************************************************************/\n-- Table 1: donors\nCREATE TABLE donors (\n    donor_id INT PRIMARY KEY,\n    donor_name VARCHAR(100),\n    signup_date DATE,\n    acquisition_channel VARCHAR(50) -- e.g., 'Social Media', 'Email', 'Event'\n);\n\n-- Table 2: donations\nCREATE TABLE donations (\n    donation_id INT PRIMARY KEY,\n    donor_id INT,\n    donation_date DATE,\n    amount DECIMAL(10, 2),\n    FOREIGN KEY (donor_id) REFERENCES donors(donor_id)\n);\n\n-- Sample Data\nINSERT INTO donors (donor_id, donor_name, signup_date, acquisition_channel) VALUES\n(1, 'Alice Smith', '2025-01-10', 'Social Media'),\n(2, 'Bob Jones', '2025-01-15', 'Email'),\n(3, 'Charlie Brown', '2025-02-01', 'Social Media'),\n(4, 'Diana Prince', '2025-02-10', 'Event'),\n(5, 'Evan Wright', '2025-03-05', 'Email'),\n(6, 'Fiona Gallagher', '2025-03-12', 'Social Media');\n\nINSERT INTO donations (donation_id, donor_id, donation_date, amount) VALUES\n(101, 1', '2025-01-10', 50.00),\n(102, 1, '2025-02-10', 50.00), -- Alice's 2nd donation (30 days later)\n(103, 2, '2025-01-15', 100.00),\n(104, 3, '2025-02-01', 25.00),\n(105, 3, '2025-02-05', 25.00), -- Charlie's 2nd donation (4 days later)\n(106, 3, '2025-03-01', 25.00), -- Charlie's 3rd donation (28 days later)\n(107, 4, '2025-02-10', 200.00),\n(108, 5, '2025-03-05', 75.00),\n(109, 6, '2025-03-12', 150.00);"
-      },
-      "updatedAt": "2026-12-06T22:26:29.599Z",
-      "createdAt": "2026-12-06T22:26:29.599Z",
-      "baseline": false,
-      "described": true,
-      "sourceKey": "94a233834849121b",
-      "example": false
-    }
-  ],
-  "all": [
+      "fit": 6.2
+    },
     {
       "id": "gh:tiger-portfolio-automation",
       "source": "github",
@@ -757,32 +591,82 @@
       "level": "Advanced",
       "loc": 454,
       "stars": 0,
-      "updatedAt": "2026-12-19T16:35:12Z",
+      "updatedAt": "2026-12-20T16:52:55Z",
       "createdAt": "2026-12-06T23:42:33Z",
+      "fit": 6
+    }
+  ],
+  "fresh": [],
+  "all": [
+    {
+      "id": "gh:SilentExpresser",
+      "source": "github",
+      "title": "SilentExpresser",
+      "repo": "SilentExpresser",
+      "url": "https://github.com/scottynice12/SilentExpresser",
+      "homepage": "https://wokwi.com/projects/480862327150861313",
+      "language": "JavaScript",
+      "languages": [
+        "JavaScript",
+        "C++"
+      ],
+      "summary": "An Arduino-based embedded system designed to help non-verbal individuals communicate their moods and needs via an LCD screen.",
+      "hasDescription": true,
+      "skills": [
+        {
+          "name": "Recursion",
+          "category": "Data Structures & Algorithms"
+        },
+        {
+          "name": "Exception Handling",
+          "category": "Language Features"
+        },
+        {
+          "name": "Concurrency",
+          "category": "Language Features"
+        },
+        {
+          "name": "Node.js",
+          "category": "Frameworks & Tools"
+        },
+        {
+          "name": "REST APIs",
+          "category": "Frameworks & Tools"
+        },
+        {
+          "name": "Arduino",
+          "category": "Frameworks & Tools"
+        },
+        {
+          "name": "GitHub Actions",
+          "category": "Engineering Practices"
+        }
+      ],
+      "proof": "Shows the developer works with concurrent or asynchronous code, automates builds and checks with CI and programs real hardware with C++ firmware.",
+      "level": "Intermediate",
+      "loc": 360,
+      "stars": 0,
+      "updatedAt": "2026-12-21T04:46:38Z",
+      "createdAt": "2026-11-16T00:54:58Z",
       "tracks": [
         "ai-apps",
         "backend",
-        "oop-systems",
-        "data-automation",
-        "fullstack",
+        "embedded",
         "devops-cloud"
       ]
     },
     {
-      "id": "gh:Student-Wellness-Website",
+      "id": "gh:edge-plc-validator",
       "source": "github",
-      "title": "Student Wellness Website",
-      "repo": "Student-Wellness-Website",
-      "url": "https://github.com/scottynice12/Student-Wellness-Website",
-      "homepage": "https://studentwellness.devs.li/",
-      "language": "HTML",
+      "title": "Edge Plc Validator",
+      "repo": "edge-plc-validator",
+      "url": "https://github.com/scottynice12/edge-plc-validator",
+      "homepage": "",
+      "language": "JavaScript",
       "languages": [
-        "HTML",
-        "JavaScript",
-        "CSS",
-        "Python"
+        "JavaScript"
       ],
-      "summary": "A gentle, Scripture-rooted wellness hub for students — daily verses, breathing tools, and a private journal to steady your heart and mind.",
+      "summary": "A Cloudflare Worker that validates industrial control logic (PLC-style programs) at the network edge before they are sent to physical hardware. It includes a tiny stack VM, a deterministic safety/trust scorer, and a JSON API. No LLM keys are required",
       "hasDescription": true,
       "skills": [
         {
@@ -790,11 +674,11 @@
           "category": "OOP & Design"
         },
         {
-          "name": "Encapsulation",
-          "category": "OOP & Design"
+          "name": "Hash Maps",
+          "category": "Data Structures & Algorithms"
         },
         {
-          "name": "Sorting & Searching",
+          "name": "Stacks & Queues",
           "category": "Data Structures & Algorithms"
         },
         {
@@ -806,15 +690,7 @@
           "category": "Data Structures & Algorithms"
         },
         {
-          "name": "Hash Maps",
-          "category": "Data Structures & Algorithms"
-        },
-        {
           "name": "Exception Handling",
-          "category": "Language Features"
-        },
-        {
-          "name": "File I/O",
           "category": "Language Features"
         },
         {
@@ -822,19 +698,11 @@
           "category": "Language Features"
         },
         {
-          "name": "Lambdas",
-          "category": "Language Features"
-        },
-        {
-          "name": "FastAPI",
-          "category": "Frameworks & Tools"
-        },
-        {
-          "name": "SQL / Databases",
-          "category": "Frameworks & Tools"
-        },
-        {
           "name": "REST APIs",
+          "category": "Frameworks & Tools"
+        },
+        {
+          "name": "LLM Integration",
           "category": "Frameworks & Tools"
         },
         {
@@ -842,25 +710,19 @@
           "category": "Frameworks & Tools"
         },
         {
-          "name": "Randomization / Simulation",
-          "category": "Engineering Practices"
-        },
-        {
-          "name": "Input Validation",
+          "name": "GitHub Actions",
           "category": "Engineering Practices"
         }
       ],
-      "proof": "Shows the developer works with relational databases, separates what a component does from how it does it and works with concurrent or asynchronous code.",
+      "proof": "Shows the developer integrates large language models into a working product, separates what a component does from how it does it and works with concurrent or asynchronous code.",
       "level": "Advanced",
-      "loc": 804,
+      "loc": 524,
       "stars": 0,
-      "updatedAt": "2026-12-16T21:42:44Z",
-      "createdAt": "2026-10-18T06:55:33Z",
+      "updatedAt": "2026-12-21T04:09:58Z",
+      "createdAt": "2026-12-21T03:38:55Z",
       "tracks": [
         "ai-apps",
         "backend",
-        "oop-systems",
-        "data-automation",
         "fullstack",
         "devops-cloud"
       ]
@@ -918,11 +780,237 @@
       "level": "Intermediate",
       "loc": 155,
       "stars": 0,
-      "updatedAt": "2026-12-16T21:17:34Z",
+      "updatedAt": "2026-12-20T21:03:16Z",
       "createdAt": "2026-12-16T04:39:59Z",
       "tracks": [
         "ai-apps",
         "data-automation",
+        "devops-cloud"
+      ]
+    },
+    {
+      "id": "gh:tiger-portfolio-automation",
+      "source": "github",
+      "title": "Tiger Portfolio Automation",
+      "repo": "tiger-portfolio-automation",
+      "url": "https://github.com/scottynice12/tiger-portfolio-automation",
+      "homepage": "https://tigerportfolioautomation.devs.li",
+      "language": "Java",
+      "languages": [
+        "Java",
+        "JavaScript",
+        "Python",
+        "C++"
+      ],
+      "summary": "Self-updating developer portfolio: pulls GitHub and OnlineGDB work, detects the skills in each project, and rotates featured projects weekly by industry demand.",
+      "hasDescription": true,
+      "skills": [
+        {
+          "name": "Classes & Objects",
+          "category": "OOP & Design"
+        },
+        {
+          "name": "Polymorphism",
+          "category": "OOP & Design"
+        },
+        {
+          "name": "Abstraction & Interfaces",
+          "category": "OOP & Design"
+        },
+        {
+          "name": "Hash Maps",
+          "category": "Data Structures & Algorithms"
+        },
+        {
+          "name": "Stacks & Queues",
+          "category": "Data Structures & Algorithms"
+        },
+        {
+          "name": "Linked Structures",
+          "category": "Data Structures & Algorithms"
+        },
+        {
+          "name": "Sorting & Searching",
+          "category": "Data Structures & Algorithms"
+        },
+        {
+          "name": "String Manipulation",
+          "category": "Data Structures & Algorithms"
+        },
+        {
+          "name": "2D Arrays / Grids",
+          "category": "Data Structures & Algorithms"
+        },
+        {
+          "name": "Recursion",
+          "category": "Data Structures & Algorithms"
+        },
+        {
+          "name": "Smart Pointers",
+          "category": "Language Features"
+        },
+        {
+          "name": "File I/O",
+          "category": "Language Features"
+        },
+        {
+          "name": "Concurrency",
+          "category": "Language Features"
+        },
+        {
+          "name": "Exception Handling",
+          "category": "Language Features"
+        },
+        {
+          "name": "Node.js",
+          "category": "Frameworks & Tools"
+        },
+        {
+          "name": "SQL / Databases",
+          "category": "Frameworks & Tools"
+        },
+        {
+          "name": "REST APIs",
+          "category": "Frameworks & Tools"
+        },
+        {
+          "name": "LLM Integration",
+          "category": "Frameworks & Tools"
+        },
+        {
+          "name": "HTML / CSS / JavaScript",
+          "category": "Frameworks & Tools"
+        },
+        {
+          "name": "Input Validation",
+          "category": "Engineering Practices"
+        },
+        {
+          "name": "Menu-Driven CLI",
+          "category": "Engineering Practices"
+        },
+        {
+          "name": "Testing",
+          "category": "Engineering Practices"
+        },
+        {
+          "name": "Randomization / Simulation",
+          "category": "Engineering Practices"
+        },
+        {
+          "name": "GitHub Actions",
+          "category": "Engineering Practices"
+        }
+      ],
+      "proof": "Shows the developer integrates large language models into a working product, uses polymorphism so new types plug in without rewriting callers and works with relational databases.",
+      "level": "Advanced",
+      "loc": 454,
+      "stars": 0,
+      "updatedAt": "2026-12-20T16:52:55Z",
+      "createdAt": "2026-12-06T23:42:33Z",
+      "tracks": [
+        "ai-apps",
+        "backend",
+        "oop-systems",
+        "data-automation",
+        "fullstack",
+        "devops-cloud"
+      ]
+    },
+    {
+      "id": "gh:Student-Wellness-Website",
+      "source": "github",
+      "title": "Student Wellness Website",
+      "repo": "Student-Wellness-Website",
+      "url": "https://github.com/scottynice12/Student-Wellness-Website",
+      "homepage": "https://studentwellness.devs.li/",
+      "language": "HTML",
+      "languages": [
+        "HTML",
+        "JavaScript",
+        "CSS",
+        "Python"
+      ],
+      "summary": "A gentle, Scripture-rooted wellness hub for students — daily verses, breathing tools, and a private journal to steady your heart and mind.",
+      "hasDescription": true,
+      "skills": [
+        {
+          "name": "Abstraction & Interfaces",
+          "category": "OOP & Design"
+        },
+        {
+          "name": "Encapsulation",
+          "category": "OOP & Design"
+        },
+        {
+          "name": "Sorting & Searching",
+          "category": "Data Structures & Algorithms"
+        },
+        {
+          "name": "String Manipulation",
+          "category": "Data Structures & Algorithms"
+        },
+        {
+          "name": "Recursion",
+          "category": "Data Structures & Algorithms"
+        },
+        {
+          "name": "Hash Maps",
+          "category": "Data Structures & Algorithms"
+        },
+        {
+          "name": "Exception Handling",
+          "category": "Language Features"
+        },
+        {
+          "name": "File I/O",
+          "category": "Language Features"
+        },
+        {
+          "name": "Concurrency",
+          "category": "Language Features"
+        },
+        {
+          "name": "Lambdas",
+          "category": "Language Features"
+        },
+        {
+          "name": "FastAPI",
+          "category": "Frameworks & Tools"
+        },
+        {
+          "name": "SQL / Databases",
+          "category": "Frameworks & Tools"
+        },
+        {
+          "name": "REST APIs",
+          "category": "Frameworks & Tools"
+        },
+        {
+          "name": "HTML / CSS / JavaScript",
+          "category": "Frameworks & Tools"
+        },
+        {
+          "name": "Randomization / Simulation",
+          "category": "Engineering Practices"
+        },
+        {
+          "name": "Input Validation",
+          "category": "Engineering Practices"
+        }
+      ],
+      "proof": "Shows the developer works with relational databases, separates what a component does from how it does it and works with concurrent or asynchronous code.",
+      "level": "Advanced",
+      "loc": 804,
+      "stars": 0,
+      "updatedAt": "2026-12-16T21:42:44Z",
+      "createdAt": "2026-10-18T06:55:33Z",
+      "tracks": [
+        "ai-apps",
+        "backend",
+        "oop-systems",
+        "data-automation",
+        "fullstack",
         "devops-cloud"
       ]
     },
@@ -1375,39 +1463,6 @@
         "oop-systems",
         "embedded",
         "gamedev"
-      ]
-    },
-    {
-      "id": "gh:SilentExpresser",
-      "source": "github",
-      "title": "SilentExpresser",
-      "repo": "SilentExpresser",
-      "url": "https://github.com/scottynice12/SilentExpresser",
-      "homepage": "https://wokwi.com/projects/480862327150861313",
-      "language": "C++",
-      "languages": [
-        "C++"
-      ],
-      "summary": "An Arduino-based embedded system designed to help non-verbal individuals communicate their moods and needs via an LCD screen.",
-      "hasDescription": true,
-      "skills": [
-        {
-          "name": "REST APIs",
-          "category": "Frameworks & Tools"
-        },
-        {
-          "name": "Arduino",
-          "category": "Frameworks & Tools"
-        }
-      ],
-      "proof": "Shows the developer programs real hardware with C++ firmware and builds or consumes web APIs.",
-      "level": "Foundations",
-      "loc": 45,
-      "stars": 0,
-      "updatedAt": "2026-11-16T03:57:51Z",
-      "createdAt": "2026-11-16T00:54:58Z",
-      "tracks": [
-        "embedded"
       ]
     },
     {
@@ -1875,78 +1930,6 @@
         "backend",
         "oop-systems",
         "data-automation"
-      ]
-    },
-    {
-      "id": "gh:Stacy-GF",
-      "source": "github",
-      "title": "Stacy GF",
-      "repo": "Stacy-GF",
-      "url": "https://github.com/scottynice12/Stacy-GF",
-      "homepage": "",
-      "language": "Java",
-      "languages": [
-        "Java"
-      ],
-      "summary": "Advanced AI companion platform built with JDK 26, showcasing Structured Concurrency (JEP 525), type-safe Sealed Interfaces, and zero-dependency cloud LLM integration.",
-      "hasDescription": true,
-      "skills": [
-        {
-          "name": "Classes & Objects",
-          "category": "OOP & Design"
-        },
-        {
-          "name": "Abstraction & Interfaces",
-          "category": "OOP & Design"
-        },
-        {
-          "name": "Encapsulation",
-          "category": "OOP & Design"
-        },
-        {
-          "name": "Sealed Types & Records",
-          "category": "OOP & Design"
-        },
-        {
-          "name": "Lambdas",
-          "category": "Language Features"
-        },
-        {
-          "name": "Exception Handling",
-          "category": "Language Features"
-        },
-        {
-          "name": "Concurrency",
-          "category": "Language Features"
-        },
-        {
-          "name": "SQL / Databases",
-          "category": "Frameworks & Tools"
-        },
-        {
-          "name": "REST APIs",
-          "category": "Frameworks & Tools"
-        },
-        {
-          "name": "LLM Integration",
-          "category": "Frameworks & Tools"
-        },
-        {
-          "name": "Menu-Driven CLI",
-          "category": "Engineering Practices"
-        }
-      ],
-      "proof": "Shows the developer integrates large language models into a working product, designs and queries a real database and separates what a component does from how it does it.",
-      "level": "Advanced",
-      "loc": 109,
-      "stars": 0,
-      "updatedAt": "2026-05-23T23:06:25Z",
-      "createdAt": "2026-05-23T22:59:03Z",
-      "tracks": [
-        "ai-apps",
-        "backend",
-        "oop-systems",
-        "devops-cloud"
       ]
     },
     {
@@ -3747,7 +3730,6 @@
         "gh:ArcadeGame",
         "gh:World-Cup-Predictor",
         "gh:The-Anachronistic-Ecologist-API",
-        "gh:Stacy-GF",
         "gh:Ralph-The-Nice-Guy",
         "gh:SGC3.0",
         "gh:SGC",
@@ -3784,7 +3766,6 @@
         "gh:velxio-arduino-claw-machine",
         "gh:Ai-Voice-Agent",
         "gh:ArcadeGame",
-        "gh:Stacy-GF",
         "gh:Ralph-The-Nice-Guy",
         "gh:SGC3.0",
         "gh:SGC",
@@ -3814,6 +3795,7 @@
       "name": "Abstraction & Interfaces",
       "category": "OOP & Design",
       "projects": [
+        "gh:edge-plc-validator",
         "gh:tiger-portfolio-automation",
         "gh:Student-Wellness-Website",
         "gh:ats-pulse",
@@ -3822,7 +3804,6 @@
         "gh:Ai-Voice-Agent",
         "gh:ArcadeGame",
         "gh:The-Anachronistic-Ecologist-API",
-        "gh:Stacy-GF",
         "gh:SGC3.0",
         "gdb:bst-validity-checker",
         "gdb:custom-linked-list-int-node-classes",
@@ -3845,6 +3826,8 @@
       "name": "Exception Handling",
       "category": "Language Features",
       "projects": [
+        "gh:SilentExpresser",
+        "gh:edge-plc-validator",
         "gh:tiger-portfolio-automation",
         "gh:Student-Wellness-Website",
         "gh:NCAA-athletic-recruitment-and-school-sports-news-",
@@ -3855,7 +3838,6 @@
         "gh:git-request-triage",
         "gh:Personal-Finance-Expense-Tracker",
         "gh:World-Cup-Predictor",
-        "gh:Stacy-GF",
         "gh:Pho-Finder-CLI",
         "gh:Ralph-The-Nice-Guy",
         "gh:movie-finder",
@@ -3865,20 +3847,41 @@
       ]
     },
     {
+      "name": "Recursion",
+      "category": "Data Structures & Algorithms",
+      "projects": [
+        "gh:SilentExpresser",
+        "gh:edge-plc-validator",
+        "gh:Niche-Plasma-Blood-Tracker",
+        "gh:tiger-portfolio-automation",
+        "gh:Student-Wellness-Website",
+        "gh:The-Autonomous-Content-Curator-Summarizer",
+        "gh:World-Cup-Predictor",
+        "gdb:artwork",
+        "gdb:bst-validity-checker",
+        "gdb:course-information-derived-classes",
+        "gdb:graph-representations",
+        "gdb:lucky-7-dice-roll",
+        "gdb:min-max-median-generic-methods",
+        "gdb:rest-api",
+        "gdb:students-generic-class"
+      ]
+    },
+    {
       "name": "REST APIs",
       "category": "Frameworks & Tools",
       "projects": [
+        "gh:SilentExpresser",
+        "gh:edge-plc-validator",
+        "gh:Niche-Plasma-Blood-Tracker",
         "gh:tiger-portfolio-automation",
         "gh:Student-Wellness-Website",
-        "gh:Niche-Plasma-Blood-Tracker",
         "gh:ats-pulse",
         "gh:Log-Processing-Language-Alerting-Pipeline",
-        "gh:SilentExpresser",
         "gh:Ai-Voice-Agent",
         "gh:The-Autonomous-Content-Curator-Summarizer",
         "gh:git-request-triage",
         "gh:The-Anachronistic-Ecologist-API",
-        "gh:Stacy-GF",
         "gh:Pho-Finder-CLI",
         "gh:Nasa-picture-of-the-day",
         "gh:movie-finder",
@@ -3906,25 +3909,6 @@
       ]
     },
     {
-      "name": "Recursion",
-      "category": "Data Structures & Algorithms",
-      "projects": [
-        "gh:tiger-portfolio-automation",
-        "gh:Student-Wellness-Website",
-        "gh:Niche-Plasma-Blood-Tracker",
-        "gh:The-Autonomous-Content-Curator-Summarizer",
-        "gh:World-Cup-Predictor",
-        "gdb:artwork",
-        "gdb:bst-validity-checker",
-        "gdb:course-information-derived-classes",
-        "gdb:graph-representations",
-        "gdb:lucky-7-dice-roll",
-        "gdb:min-max-median-generic-methods",
-        "gdb:rest-api",
-        "gdb:students-generic-class"
-      ]
-    },
-    {
       "name": "Inheritance",
       "category": "OOP & Design",
       "projects": [
@@ -3947,6 +3931,7 @@
       "name": "String Manipulation",
       "category": "Data Structures & Algorithms",
       "projects": [
+        "gh:edge-plc-validator",
         "gh:tiger-portfolio-automation",
         "gh:Student-Wellness-Website",
         "gh:NCAA-athletic-recruitment-and-school-sports-news-",
@@ -3978,6 +3963,22 @@
       ]
     },
     {
+      "name": "Concurrency",
+      "category": "Language Features",
+      "projects": [
+        "gh:SilentExpresser",
+        "gh:edge-plc-validator",
+        "gh:Niche-Plasma-Blood-Tracker",
+        "gh:tiger-portfolio-automation",
+        "gh:Student-Wellness-Website",
+        "gh:ats-pulse",
+        "gh:Ai-Voice-Agent",
+        "gh:The-Autonomous-Content-Curator-Summarizer",
+        "gh:git-request-triage",
+        "gh:World-Cup-Predictor"
+      ]
+    },
+    {
       "name": "Polymorphism",
       "category": "OOP & Design",
       "projects": [
@@ -3994,60 +3995,45 @@
       ]
     },
     {
-      "name": "Concurrency",
-      "category": "Language Features",
-      "projects": [
-        "gh:tiger-portfolio-automation",
-        "gh:Student-Wellness-Website",
-        "gh:Niche-Plasma-Blood-Tracker",
-        "gh:ats-pulse",
-        "gh:Ai-Voice-Agent",
-        "gh:The-Autonomous-Content-Curator-Summarizer",
-        "gh:git-request-triage",
-        "gh:World-Cup-Predictor",
-        "gh:Stacy-GF"
-      ]
-    },
-    {
-      "name": "Sorting & Searching",
+      "name": "Hash Maps",
       "category": "Data Structures & Algorithms",
       "projects": [
+        "gh:edge-plc-validator",
         "gh:tiger-portfolio-automation",
         "gh:Student-Wellness-Website",
-        "gh:Niche-Plasma-Blood-Tracker",
-        "gh:ats-pulse",
-        "gh:World-Cup-Predictor",
+        "gh:Log-Processing-Language-Alerting-Pipeline",
+        "gh:Personal-Finance-Expense-Tracker",
+        "gh:Ralph-The-Nice-Guy",
         "gdb:amazon-locker-management-system-python",
-        "gdb:min-max-median-generic-methods",
-        "gdb:students-generic-class"
+        "gdb:rest-api"
       ]
     },
     {
       "name": "LLM Integration",
       "category": "Frameworks & Tools",
       "projects": [
-        "gh:tiger-portfolio-automation",
+        "gh:edge-plc-validator",
         "gh:Niche-Plasma-Blood-Tracker",
+        "gh:tiger-portfolio-automation",
         "gh:ats-pulse",
         "gh:Ai-Voice-Agent",
         "gh:The-Autonomous-Content-Curator-Summarizer",
         "gh:git-request-triage",
-        "gh:Stacy-GF",
         "gh:Ralph-The-Nice-Guy"
       ]
     },
     {
-      "name": "Menu-Driven CLI",
-      "category": "Engineering Practices",
+      "name": "Sorting & Searching",
+      "category": "Data Structures & Algorithms",
       "projects": [
+        "gh:Niche-Plasma-Blood-Tracker",
         "gh:tiger-portfolio-automation",
-        "gh:Log-Processing-Language-Alerting-Pipeline",
-        "gh:Personal-Finance-Expense-Tracker",
-        "gh:The-Anachronistic-Ecologist-API",
-        "gh:Stacy-GF",
-        "gh:movie-finder",
-        "gdb:c-student-database",
-        "gdb:lucky-7-dice-roll"
+        "gh:Student-Wellness-Website",
+        "gh:ats-pulse",
+        "gh:World-Cup-Predictor",
+        "gdb:amazon-locker-management-system-python",
+        "gdb:min-max-median-generic-methods",
+        "gdb:students-generic-class"
       ]
     },
     {
@@ -4065,6 +4051,45 @@
       ]
     },
     {
+      "name": "GitHub Actions",
+      "category": "Engineering Practices",
+      "projects": [
+        "gh:SilentExpresser",
+        "gh:edge-plc-validator",
+        "gh:Niche-Plasma-Blood-Tracker",
+        "gh:tiger-portfolio-automation",
+        "gh:NCAA-athletic-recruitment-and-school-sports-news-",
+        "gh:Project-Vought-Cpp",
+        "gh:The-Autonomous-Content-Curator-Summarizer"
+      ]
+    },
+    {
+      "name": "File I/O",
+      "category": "Language Features",
+      "projects": [
+        "gh:Niche-Plasma-Blood-Tracker",
+        "gh:tiger-portfolio-automation",
+        "gh:Student-Wellness-Website",
+        "gh:NCAA-athletic-recruitment-and-school-sports-news-",
+        "gh:Log-Processing-Language-Alerting-Pipeline",
+        "gh:Personal-Finance-Expense-Tracker",
+        "gh:Ralph-The-Nice-Guy"
+      ]
+    },
+    {
+      "name": "Menu-Driven CLI",
+      "category": "Engineering Practices",
+      "projects": [
+        "gh:tiger-portfolio-automation",
+        "gh:Log-Processing-Language-Alerting-Pipeline",
+        "gh:Personal-Finance-Expense-Tracker",
+        "gh:The-Anachronistic-Ecologist-API",
+        "gh:movie-finder",
+        "gdb:c-student-database",
+        "gdb:lucky-7-dice-roll"
+      ]
+    },
+    {
       "name": "Lambdas",
       "category": "Language Features",
       "projects": [
@@ -4072,36 +4097,21 @@
         "gh:ats-pulse",
         "gh:ArcadeGame",
         "gh:World-Cup-Predictor",
-        "gh:Stacy-GF",
         "gh:SGC3.0",
         "gh:SGC",
         "gdb:amazon-locker-management-system-python"
       ]
     },
     {
-      "name": "Hash Maps",
-      "category": "Data Structures & Algorithms",
+      "name": "HTML / CSS / JavaScript",
+      "category": "Frameworks & Tools",
       "projects": [
+        "gh:edge-plc-validator",
         "gh:tiger-portfolio-automation",
         "gh:Student-Wellness-Website",
-        "gh:Log-Processing-Language-Alerting-Pipeline",
-        "gh:Personal-Finance-Expense-Tracker",
-        "gh:Ralph-The-Nice-Guy",
-        "gdb:amazon-locker-management-system-python",
-        "gdb:rest-api"
-      ]
-    },
-    {
-      "name": "File I/O",
-      "category": "Language Features",
-      "projects": [
-        "gh:tiger-portfolio-automation",
-        "gh:Student-Wellness-Website",
-        "gh:Niche-Plasma-Blood-Tracker",
-        "gh:NCAA-athletic-recruitment-and-school-sports-news-",
-        "gh:Log-Processing-Language-Alerting-Pipeline",
-        "gh:Personal-Finance-Expense-Tracker",
-        "gh:Ralph-The-Nice-Guy"
+        "gh:The-Autonomous-Content-Curator-Summarizer",
+        "gh:Snake-Game",
+        "gh:Squirrel-BATMAN-Gotham-Protector---Complete-Game"
       ]
     },
     {
@@ -4112,20 +4122,19 @@
         "gh:Student-Wellness-Website",
         "gh:ats-pulse",
         "gh:Log-Processing-Language-Alerting-Pipeline",
-        "gh:Stacy-GF",
         "gh:Ralph-The-Nice-Guy",
         "gdb:donor-acquisition-loyalty-analysis"
       ]
     },
     {
-      "name": "HTML / CSS / JavaScript",
+      "name": "Node.js",
       "category": "Frameworks & Tools",
       "projects": [
+        "gh:SilentExpresser",
+        "gh:Niche-Plasma-Blood-Tracker",
         "gh:tiger-portfolio-automation",
-        "gh:Student-Wellness-Website",
-        "gh:The-Autonomous-Content-Curator-Summarizer",
-        "gh:Snake-Game",
-        "gh:Squirrel-BATMAN-Gotham-Protector---Complete-Game"
+        "gh:Ai-Voice-Agent",
+        "gh:The-Autonomous-Content-Curator-Summarizer"
       ]
     },
     {
@@ -4137,17 +4146,6 @@
         "gh:Personal-Finance-Expense-Tracker",
         "gh:SGC3.0",
         "gdb:amazon-locker-management-system-python"
-      ]
-    },
-    {
-      "name": "GitHub Actions",
-      "category": "Engineering Practices",
-      "projects": [
-        "gh:tiger-portfolio-automation",
-        "gh:Niche-Plasma-Blood-Tracker",
-        "gh:NCAA-athletic-recruitment-and-school-sports-news-",
-        "gh:Project-Vought-Cpp",
-        "gh:The-Autonomous-Content-Curator-Summarizer"
       ]
     },
     {
@@ -4172,16 +4170,6 @@
       ]
     },
     {
-      "name": "Node.js",
-      "category": "Frameworks & Tools",
-      "projects": [
-        "gh:tiger-portfolio-automation",
-        "gh:Niche-Plasma-Blood-Tracker",
-        "gh:Ai-Voice-Agent",
-        "gh:The-Autonomous-Content-Curator-Summarizer"
-      ]
-    },
-    {
       "name": "Web Scraping",
       "category": "Frameworks & Tools",
       "projects": [
@@ -4189,6 +4177,15 @@
         "gh:Ai-Voice-Agent",
         "gh:The-Autonomous-Content-Curator-Summarizer",
         "gh:system-monitoring-engine"
+      ]
+    },
+    {
+      "name": "Stacks & Queues",
+      "category": "Data Structures & Algorithms",
+      "projects": [
+        "gh:edge-plc-validator",
+        "gh:tiger-portfolio-automation",
+        "gdb:grocery-list-editor-with-undo-stack"
       ]
     },
     {
@@ -4228,11 +4225,11 @@
       ]
     },
     {
-      "name": "Stacks & Queues",
-      "category": "Data Structures & Algorithms",
+      "name": "Arduino",
+      "category": "Frameworks & Tools",
       "projects": [
-        "gh:tiger-portfolio-automation",
-        "gdb:grocery-list-editor-with-undo-stack"
+        "gh:SilentExpresser",
+        "gh:velxio-arduino-claw-machine"
       ]
     },
     {
@@ -4273,22 +4270,6 @@
       "projects": [
         "gh:velxio-arduino-claw-machine",
         "gh:ArcadeGame"
-      ]
-    },
-    {
-      "name": "Arduino",
-      "category": "Frameworks & Tools",
-      "projects": [
-        "gh:velxio-arduino-claw-machine",
-        "gh:SilentExpresser"
-      ]
-    },
-    {
-      "name": "Sealed Types & Records",
-      "category": "OOP & Design",
-      "projects": [
-        "gh:The-Anachronistic-Ecologist-API",
-        "gh:Stacy-GF"
       ]
     },
     {
@@ -4380,6 +4361,13 @@
       "category": "Frameworks & Tools",
       "projects": [
         "gh:ArcadeGame"
+      ]
+    },
+    {
+      "name": "Sealed Types & Records",
+      "category": "OOP & Design",
+      "projects": [
+        "gh:The-Anachronistic-Ecologist-API"
       ]
     },
     {

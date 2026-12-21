@@ -438,7 +438,7 @@
   }
  },
  "SilentExpresser": {
-  "pushedAt": "2026-11-16T03:57:51Z",
+  "pushedAt": "2026-12-21T04:46:38Z",
   "project": {
    "id": "gh:SilentExpresser",
    "source": "github",
@@ -446,13 +446,30 @@
    "repo": "SilentExpresser",
    "url": "https://github.com/scottynice12/SilentExpresser",
    "homepage": "https://wokwi.com/projects/480862327150861313",
-   "language": "C++",
+   "language": "JavaScript",
    "languages": [
+    "JavaScript",
     "C++"
    ],
    "summary": "An Arduino-based embedded system designed to help non-verbal individuals communicate their moods and needs via an LCD screen.",
    "hasDescription": true,
    "skills": [
+    {
+     "name": "Recursion",
+     "category": "Data Structures & Algorithms"
+    },
+    {
+     "name": "Exception Handling",
+     "category": "Language Features"
+    },
+    {
+     "name": "Concurrency",
+     "category": "Language Features"
+    },
+    {
+     "name": "Node.js",
+     "category": "Frameworks & Tools"
+    },
     {
      "name": "REST APIs",
      "category": "Frameworks & Tools"
@@ -460,13 +477,17 @@
     {
      "name": "Arduino",
      "category": "Frameworks & Tools"
+    },
+    {
+     "name": "GitHub Actions",
+     "category": "Engineering Practices"
     }
    ],
-   "proof": "Shows the developer programs real hardware with C++ firmware and builds or consumes web APIs.",
-   "level": "Foundations",
-   "loc": 45,
+   "proof": "Shows the developer works with concurrent or asynchronous code, automates builds and checks with CI and programs real hardware with C++ firmware.",
+   "level": "Intermediate",
+   "loc": 360,
    "stars": 0,
-   "updatedAt": "2026-11-16T03:57:51Z",
+   "updatedAt": "2026-12-21T04:46:38Z",
    "createdAt": "2026-11-16T00:54:58Z"
   }
  },
@@ -1498,7 +1519,7 @@
   }
  },
  "tiger-portfolio-automation": {
-  "pushedAt": "2026-12-19T16:35:12Z",
+  "pushedAt": "2026-12-20T16:52:55Z",
   "project": {
    "id": "gh:tiger-portfolio-automation",
    "source": "github",
@@ -1617,7 +1638,7 @@
    "level": "Advanced",
    "loc": 454,
    "stars": 0,
-   "updatedAt": "2026-12-19T16:35:12Z",
+   "updatedAt": "2026-12-20T16:52:55Z",
    "createdAt": "2026-12-06T23:42:33Z"
   }
  },
@@ -1662,7 +1683,7 @@
   }
  },
  "Niche-Plasma-Blood-Tracker": {
-  "pushedAt": "2026-12-16T21:17:34Z",
+  "pushedAt": "2026-12-20T21:03:16Z",
   "project": {
    "id": "gh:Niche-Plasma-Blood-Tracker",
    "source": "github",
@@ -1716,8 +1737,77 @@
    "level": "Intermediate",
    "loc": 155,
    "stars": 0,
-   "updatedAt": "2026-12-16T21:17:34Z",
+   "updatedAt": "2026-12-20T21:03:16Z",
    "createdAt": "2026-12-16T04:39:59Z"
+  }
+ },
+ "edge-plc-validator": {
+  "pushedAt": "2026-12-21T04:09:58Z",
+  "project": {
+   "id": "gh:edge-plc-validator",
+   "source": "github",
+   "title": "Edge Plc Validator",
+   "repo": "edge-plc-validator",
+   "url": "https://github.com/scottynice12/edge-plc-validator",
+   "homepage": "",
+   "language": "JavaScript",
+   "languages": [
+    "JavaScript"
+   ],
+   "summary": "A Cloudflare Worker that validates industrial control logic (PLC-style programs) at the network edge before they are sent to physical hardware. It includes a tiny stack VM, a deterministic safety/trust scorer, and a JSON API. No LLM keys are required",
+   "hasDescription": true,
+   "skills": [
+    {
+     "name": "Abstraction & Interfaces",
+     "category": "OOP & Design"
+    },
+    {
+     "name": "Hash Maps",
+     "category": "Data Structures & Algorithms"
+    },
+    {
+     "name": "Stacks & Queues",
+     "category": "Data Structures & Algorithms"
+    },
+    {
+     "name": "String Manipulation",
+     "category": "Data Structures & Algorithms"
+    },
+    {
+     "name": "Recursion",
+     "category": "Data Structures & Algorithms"
+    },
+    {
+     "name": "Exception Handling",
+     "category": "Language Features"
+    },
+    {
+     "name": "Concurrency",
+     "category": "Language Features"
+    },
+    {
+     "name": "REST APIs",
+     "category": "Frameworks & Tools"
+    },
+    {
+     "name": "LLM Integration",
+     "category": "Frameworks & Tools"
+    },
+    {
+     "name": "HTML / CSS / JavaScript",
+     "category": "Frameworks & Tools"
+    },
+    {
+     "name": "GitHub Actions",
+     "category": "Engineering Practices"
+    }
+   ],
+   "proof": "Shows the developer integrates large language models into a working product, separates what a component does from how it does it and works with concurrent or asynchronous code.",
+   "level": "Advanced",
+   "loc": 524,
+   "stars": 0,
+   "updatedAt": "2026-12-21T04:09:58Z",
+   "createdAt": "2026-12-21T03:38:55Z"
   }
  }
 }
