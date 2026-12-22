@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T20:53:03.156Z",
+  "generatedAt": "2026-12-22T18:47:59.899Z",
   "week": "2026-W52",
   "profile": {
     "name": "Scott Tran",
@@ -68,7 +68,7 @@
       "name": "Game & Interactive Development"
     }
   ],
-  "spotlight": "gdb:amazon-locker-management-system-python",
+  "spotlight": "gh:ats-pulse",
   "featured": [
     {
       "id": "gdb:amazon-locker-management-system-python",
@@ -591,13 +591,189 @@
       "level": "Advanced",
       "loc": 454,
       "stars": 0,
-      "updatedAt": "2026-12-20T16:52:55Z",
+      "updatedAt": "2026-12-21T20:53:04Z",
       "createdAt": "2026-12-06T23:42:33Z",
       "fit": 6
     }
   ],
   "fresh": [],
   "all": [
+    {
+      "id": "gh:NCAA-athletic-recruitment-and-school-sports-news-",
+      "source": "github",
+      "title": "NCAA Athletic Recruitment And School Sports News",
+      "repo": "NCAA-athletic-recruitment-and-school-sports-news-",
+      "url": "https://github.com/scottynice12/NCAA-athletic-recruitment-and-school-sports-news-",
+      "homepage": "",
+      "language": "Python",
+      "languages": [
+        "Python"
+      ],
+      "summary": "A python-driven workflow that tracks athletic recruits and sports media",
+      "hasDescription": true,
+      "skills": [
+        {
+          "name": "String Manipulation",
+          "category": "Data Structures & Algorithms"
+        },
+        {
+          "name": "Exception Handling",
+          "category": "Language Features"
+        },
+        {
+          "name": "File I/O",
+          "category": "Language Features"
+        },
+        {
+          "name": "Web Scraping",
+          "category": "Frameworks & Tools"
+        },
+        {
+          "name": "GitHub Actions",
+          "category": "Engineering Practices"
+        }
+      ],
+      "proof": "Shows the developer automates builds and checks with CI, handles failure cases instead of letting the program crash and reads and writes real data files.",
+      "level": "Foundations",
+      "loc": 59,
+      "stars": 0,
+      "updatedAt": "2026-12-21T22:26:27Z",
+      "createdAt": "2026-11-02T03:43:50Z",
+      "tracks": [
+        "backend",
+        "data-automation",
+        "devops-cloud"
+      ]
+    },
+    {
+      "id": "gh:tiger-portfolio-automation",
+      "source": "github",
+      "title": "Tiger Portfolio Automation",
+      "repo": "tiger-portfolio-automation",
+      "url": "https://github.com/scottynice12/tiger-portfolio-automation",
+      "homepage": "https://tigerportfolioautomation.devs.li",
+      "language": "Java",
+      "languages": [
+        "Java",
+        "JavaScript",
+        "Python",
+        "C++"
+      ],
+      "summary": "Self-updating developer portfolio: pulls GitHub and OnlineGDB work, detects the skills in each project, and rotates featured projects weekly by industry demand.",
+      "hasDescription": true,
+      "skills": [
+        {
+          "name": "Classes & Objects",
+          "category": "OOP & Design"
+        },
+        {
+          "name": "Polymorphism",
+          "category": "OOP & Design"
+        },
+        {
+          "name": "Abstraction & Interfaces",
+          "category": "OOP & Design"
+        },
+        {
+          "name": "Hash Maps",
+          "category": "Data Structures & Algorithms"
+        },
+        {
+          "name": "Stacks & Queues",
+          "category": "Data Structures & Algorithms"
+        },
+        {
+          "name": "Linked Structures",
+          "category": "Data Structures & Algorithms"
+        },
+        {
+          "name": "Sorting & Searching",
+          "category": "Data Structures & Algorithms"
+        },
+        {
+          "name": "String Manipulation",
+          "category": "Data Structures & Algorithms"
+        },
+        {
+          "name": "2D Arrays / Grids",
+          "category": "Data Structures & Algorithms"
+        },
+        {
+          "name": "Recursion",
+          "category": "Data Structures & Algorithms"
+        },
+        {
+          "name": "Smart Pointers",
+          "category": "Language Features"
+        },
+        {
+          "name": "File I/O",
+          "category": "Language Features"
+        },
+        {
+          "name": "Concurrency",
+          "category": "Language Features"
+        },
+        {
+          "name": "Exception Handling",
+          "category": "Language Features"
+        },
+        {
+          "name": "Node.js",
+          "category": "Frameworks & Tools"
+        },
+        {
+          "name": "SQL / Databases",
+          "category": "Frameworks & Tools"
+        },
+        {
+          "name": "REST APIs",
+          "category": "Frameworks & Tools"
+        },
+        {
+          "name": "LLM Integration",
+          "category": "Frameworks & Tools"
+        },
+        {
+          "name": "HTML / CSS / JavaScript",
+          "category": "Frameworks & Tools"
+        },
+        {
+          "name": "Input Validation",
+          "category": "Engineering Practices"
+        },
+        {
+          "name": "Menu-Driven CLI",
+          "category": "Engineering Practices"
+        },
+        {
+          "name": "Testing",
+          "category": "Engineering Practices"
+        },
+        {
+          "name": "Randomization / Simulation",
+          "category": "Engineering Practices"
+        },
+        {
+          "name": "GitHub Actions",
+          "category": "Engineering Practices"
+        }
+      ],
+      "proof": "Shows the developer integrates large language models into a working product, uses polymorphism so new types plug in without rewriting callers and works with relational databases.",
+      "level": "Advanced",
+      "loc": 454,
+      "stars": 0,
+      "updatedAt": "2026-12-21T20:53:04Z",
+      "createdAt": "2026-12-06T23:42:33Z",
+      "tracks": [
+        "ai-apps",
+        "backend",
+        "oop-systems",
+        "data-automation",
+        "fullstack",
+        "devops-cloud"
+      ]
+    },
     {
       "id": "gh:SilentExpresser",
       "source": "github",
@@ -789,135 +965,6 @@
       ]
     },
     {
-      "id": "gh:tiger-portfolio-automation",
-      "source": "github",
-      "title": "Tiger Portfolio Automation",
-      "repo": "tiger-portfolio-automation",
-      "url": "https://github.com/scottynice12/tiger-portfolio-automation",
-      "homepage": "https://tigerportfolioautomation.devs.li",
-      "language": "Java",
-      "languages": [
-        "Java",
-        "JavaScript",
-        "Python",
-        "C++"
-      ],
-      "summary": "Self-updating developer portfolio: pulls GitHub and OnlineGDB work, detects the skills in each project, and rotates featured projects weekly by industry demand.",
-      "hasDescription": true,
-      "skills": [
-        {
-          "name": "Classes & Objects",
-          "category": "OOP & Design"
-        },
-        {
-          "name": "Polymorphism",
-          "category": "OOP & Design"
-        },
-        {
-          "name": "Abstraction & Interfaces",
-          "category": "OOP & Design"
-        },
-        {
-          "name": "Hash Maps",
-          "category": "Data Structures & Algorithms"
-        },
-        {
-          "name": "Stacks & Queues",
-          "category": "Data Structures & Algorithms"
-        },
-        {
-          "name": "Linked Structures",
-          "category": "Data Structures & Algorithms"
-        },
-        {
-          "name": "Sorting & Searching",
-          "category": "Data Structures & Algorithms"
-        },
-        {
-          "name": "String Manipulation",
-          "category": "Data Structures & Algorithms"
-        },
-        {
-          "name": "2D Arrays / Grids",
-          "category": "Data Structures & Algorithms"
-        },
-        {
-          "name": "Recursion",
-          "category": "Data Structures & Algorithms"
-        },
-        {
-          "name": "Smart Pointers",
-          "category": "Language Features"
-        },
-        {
-          "name": "File I/O",
-          "category": "Language Features"
-        },
-        {
-          "name": "Concurrency",
-          "category": "Language Features"
-        },
-        {
-          "name": "Exception Handling",
-          "category": "Language Features"
-        },
-        {
-          "name": "Node.js",
-          "category": "Frameworks & Tools"
-        },
-        {
-          "name": "SQL / Databases",
-          "category": "Frameworks & Tools"
-        },
-        {
-          "name": "REST APIs",
-          "category": "Frameworks & Tools"
-        },
-        {
-          "name": "LLM Integration",
-          "category": "Frameworks & Tools"
-        },
-        {
-          "name": "HTML / CSS / JavaScript",
-          "category": "Frameworks & Tools"
-        },
-        {
-          "name": "Input Validation",
-          "category": "Engineering Practices"
-        },
-        {
-          "name": "Menu-Driven CLI",
-          "category": "Engineering Practices"
-        },
-        {
-          "name": "Testing",
-          "category": "Engineering Practices"
-        },
-        {
-          "name": "Randomization / Simulation",
-          "category": "Engineering Practices"
-        },
-        {
-          "name": "GitHub Actions",
-          "category": "Engineering Practices"
-        }
-      ],
-      "proof": "Shows the developer integrates large language models into a working product, uses polymorphism so new types plug in without rewriting callers and works with relational databases.",
-      "level": "Advanced",
-      "loc": 454,
-      "stars": 0,
-      "updatedAt": "2026-12-20T16:52:55Z",
-      "createdAt": "2026-12-06T23:42:33Z",
-      "tracks": [
-        "ai-apps",
-        "backend",
-        "oop-systems",
-        "data-automation",
-        "fullstack",
-        "devops-cloud"
-      ]
-    },
-    {
       "id": "gh:Student-Wellness-Website",
       "source": "github",
       "title": "Student Wellness Website",
@@ -1011,53 +1058,6 @@
         "oop-systems",
         "data-automation",
         "fullstack",
-        "devops-cloud"
-      ]
-    },
-    {
-      "id": "gh:NCAA-athletic-recruitment-and-school-sports-news-",
-      "source": "github",
-      "title": "NCAA Athletic Recruitment And School Sports News",
-      "repo": "NCAA-athletic-recruitment-and-school-sports-news-",
-      "url": "https://github.com/scottynice12/NCAA-athletic-recruitment-and-school-sports-news-",
-      "homepage": "",
-      "language": "Python",
-      "languages": [
-        "Python"
-      ],
-      "summary": "A python-driven workflow that tracks athletic recruits and sports media",
-      "hasDescription": true,
-      "skills": [
-        {
-          "name": "String Manipulation",
-          "category": "Data Structures & Algorithms"
-        },
-        {
-          "name": "Exception Handling",
-          "category": "Language Features"
-        },
-        {
-          "name": "File I/O",
-          "category": "Language Features"
-        },
-        {
-          "name": "Web Scraping",
-          "category": "Frameworks & Tools"
-        },
-        {
-          "name": "GitHub Actions",
-          "category": "Engineering Practices"
-        }
-      ],
-      "proof": "Shows the developer automates builds and checks with CI, handles failure cases instead of letting the program crash and reads and writes real data files.",
-      "level": "Foundations",
-      "loc": 59,
-      "stars": 0,
-      "updatedAt": "2026-12-15T11:53:44Z",
-      "createdAt": "2026-11-02T03:43:50Z",
-      "tracks": [
-        "backend",
-        "data-automation",
         "devops-cloud"
       ]
     },
@@ -3795,8 +3795,8 @@
       "name": "Abstraction & Interfaces",
       "category": "OOP & Design",
       "projects": [
-        "gh:edge-plc-validator",
         "gh:tiger-portfolio-automation",
+        "gh:edge-plc-validator",
         "gh:Student-Wellness-Website",
         "gh:ats-pulse",
         "gh:Log-Processing-Language-Alerting-Pipeline",
@@ -3826,11 +3826,11 @@
       "name": "Exception Handling",
       "category": "Language Features",
       "projects": [
+        "gh:NCAA-athletic-recruitment-and-school-sports-news-",
+        "gh:tiger-portfolio-automation",
         "gh:SilentExpresser",
         "gh:edge-plc-validator",
-        "gh:tiger-portfolio-automation",
         "gh:Student-Wellness-Website",
-        "gh:NCAA-athletic-recruitment-and-school-sports-news-",
         "gh:TurtleBusinessDesigner",
         "gh:ats-pulse",
         "gh:Log-Processing-Language-Alerting-Pipeline",
@@ -3850,10 +3850,10 @@
       "name": "Recursion",
       "category": "Data Structures & Algorithms",
       "projects": [
+        "gh:tiger-portfolio-automation",
         "gh:SilentExpresser",
         "gh:edge-plc-validator",
         "gh:Niche-Plasma-Blood-Tracker",
-        "gh:tiger-portfolio-automation",
         "gh:Student-Wellness-Website",
         "gh:The-Autonomous-Content-Curator-Summarizer",
         "gh:World-Cup-Predictor",
@@ -3871,10 +3871,10 @@
       "name": "REST APIs",
       "category": "Frameworks & Tools",
       "projects": [
+        "gh:tiger-portfolio-automation",
         "gh:SilentExpresser",
         "gh:edge-plc-validator",
         "gh:Niche-Plasma-Blood-Tracker",
-        "gh:tiger-portfolio-automation",
         "gh:Student-Wellness-Website",
         "gh:ats-pulse",
         "gh:Log-Processing-Language-Alerting-Pipeline",
@@ -3931,10 +3931,10 @@
       "name": "String Manipulation",
       "category": "Data Structures & Algorithms",
       "projects": [
-        "gh:edge-plc-validator",
-        "gh:tiger-portfolio-automation",
-        "gh:Student-Wellness-Website",
         "gh:NCAA-athletic-recruitment-and-school-sports-news-",
+        "gh:tiger-portfolio-automation",
+        "gh:edge-plc-validator",
+        "gh:Student-Wellness-Website",
         "gh:ats-pulse",
         "gdb:amazon-locker-management-system-python",
         "gdb:bst-validity-checker",
@@ -3963,22 +3963,6 @@
       ]
     },
     {
-      "name": "Concurrency",
-      "category": "Language Features",
-      "projects": [
-        "gh:SilentExpresser",
-        "gh:edge-plc-validator",
-        "gh:Niche-Plasma-Blood-Tracker",
-        "gh:tiger-portfolio-automation",
-        "gh:Student-Wellness-Website",
-        "gh:ats-pulse",
-        "gh:Ai-Voice-Agent",
-        "gh:The-Autonomous-Content-Curator-Summarizer",
-        "gh:git-request-triage",
-        "gh:World-Cup-Predictor"
-      ]
-    },
-    {
       "name": "Polymorphism",
       "category": "OOP & Design",
       "projects": [
@@ -3995,11 +3979,27 @@
       ]
     },
     {
+      "name": "Concurrency",
+      "category": "Language Features",
+      "projects": [
+        "gh:tiger-portfolio-automation",
+        "gh:SilentExpresser",
+        "gh:edge-plc-validator",
+        "gh:Niche-Plasma-Blood-Tracker",
+        "gh:Student-Wellness-Website",
+        "gh:ats-pulse",
+        "gh:Ai-Voice-Agent",
+        "gh:The-Autonomous-Content-Curator-Summarizer",
+        "gh:git-request-triage",
+        "gh:World-Cup-Predictor"
+      ]
+    },
+    {
       "name": "Hash Maps",
       "category": "Data Structures & Algorithms",
       "projects": [
-        "gh:edge-plc-validator",
         "gh:tiger-portfolio-automation",
+        "gh:edge-plc-validator",
         "gh:Student-Wellness-Website",
         "gh:Log-Processing-Language-Alerting-Pipeline",
         "gh:Personal-Finance-Expense-Tracker",
@@ -4009,31 +4009,31 @@
       ]
     },
     {
-      "name": "LLM Integration",
-      "category": "Frameworks & Tools",
-      "projects": [
-        "gh:edge-plc-validator",
-        "gh:Niche-Plasma-Blood-Tracker",
-        "gh:tiger-portfolio-automation",
-        "gh:ats-pulse",
-        "gh:Ai-Voice-Agent",
-        "gh:The-Autonomous-Content-Curator-Summarizer",
-        "gh:git-request-triage",
-        "gh:Ralph-The-Nice-Guy"
-      ]
-    },
-    {
       "name": "Sorting & Searching",
       "category": "Data Structures & Algorithms",
       "projects": [
-        "gh:Niche-Plasma-Blood-Tracker",
         "gh:tiger-portfolio-automation",
+        "gh:Niche-Plasma-Blood-Tracker",
         "gh:Student-Wellness-Website",
         "gh:ats-pulse",
         "gh:World-Cup-Predictor",
         "gdb:amazon-locker-management-system-python",
         "gdb:min-max-median-generic-methods",
         "gdb:students-generic-class"
+      ]
+    },
+    {
+      "name": "LLM Integration",
+      "category": "Frameworks & Tools",
+      "projects": [
+        "gh:tiger-portfolio-automation",
+        "gh:edge-plc-validator",
+        "gh:Niche-Plasma-Blood-Tracker",
+        "gh:ats-pulse",
+        "gh:Ai-Voice-Agent",
+        "gh:The-Autonomous-Content-Curator-Summarizer",
+        "gh:git-request-triage",
+        "gh:Ralph-The-Nice-Guy"
       ]
     },
     {
@@ -4051,29 +4051,29 @@
       ]
     },
     {
-      "name": "GitHub Actions",
-      "category": "Engineering Practices",
-      "projects": [
-        "gh:SilentExpresser",
-        "gh:edge-plc-validator",
-        "gh:Niche-Plasma-Blood-Tracker",
-        "gh:tiger-portfolio-automation",
-        "gh:NCAA-athletic-recruitment-and-school-sports-news-",
-        "gh:Project-Vought-Cpp",
-        "gh:The-Autonomous-Content-Curator-Summarizer"
-      ]
-    },
-    {
       "name": "File I/O",
       "category": "Language Features",
       "projects": [
-        "gh:Niche-Plasma-Blood-Tracker",
-        "gh:tiger-portfolio-automation",
-        "gh:Student-Wellness-Website",
         "gh:NCAA-athletic-recruitment-and-school-sports-news-",
+        "gh:tiger-portfolio-automation",
+        "gh:Niche-Plasma-Blood-Tracker",
+        "gh:Student-Wellness-Website",
         "gh:Log-Processing-Language-Alerting-Pipeline",
         "gh:Personal-Finance-Expense-Tracker",
         "gh:Ralph-The-Nice-Guy"
+      ]
+    },
+    {
+      "name": "GitHub Actions",
+      "category": "Engineering Practices",
+      "projects": [
+        "gh:NCAA-athletic-recruitment-and-school-sports-news-",
+        "gh:tiger-portfolio-automation",
+        "gh:SilentExpresser",
+        "gh:edge-plc-validator",
+        "gh:Niche-Plasma-Blood-Tracker",
+        "gh:Project-Vought-Cpp",
+        "gh:The-Autonomous-Content-Curator-Summarizer"
       ]
     },
     {
@@ -4103,18 +4103,6 @@
       ]
     },
     {
-      "name": "HTML / CSS / JavaScript",
-      "category": "Frameworks & Tools",
-      "projects": [
-        "gh:edge-plc-validator",
-        "gh:tiger-portfolio-automation",
-        "gh:Student-Wellness-Website",
-        "gh:The-Autonomous-Content-Curator-Summarizer",
-        "gh:Snake-Game",
-        "gh:Squirrel-BATMAN-Gotham-Protector---Complete-Game"
-      ]
-    },
-    {
       "name": "SQL / Databases",
       "category": "Frameworks & Tools",
       "projects": [
@@ -4127,12 +4115,24 @@
       ]
     },
     {
+      "name": "HTML / CSS / JavaScript",
+      "category": "Frameworks & Tools",
+      "projects": [
+        "gh:tiger-portfolio-automation",
+        "gh:edge-plc-validator",
+        "gh:Student-Wellness-Website",
+        "gh:The-Autonomous-Content-Curator-Summarizer",
+        "gh:Snake-Game",
+        "gh:Squirrel-BATMAN-Gotham-Protector---Complete-Game"
+      ]
+    },
+    {
       "name": "Node.js",
       "category": "Frameworks & Tools",
       "projects": [
+        "gh:tiger-portfolio-automation",
         "gh:SilentExpresser",
         "gh:Niche-Plasma-Blood-Tracker",
-        "gh:tiger-portfolio-automation",
         "gh:Ai-Voice-Agent",
         "gh:The-Autonomous-Content-Curator-Summarizer"
       ]
@@ -4160,16 +4160,6 @@
       ]
     },
     {
-      "name": "Linked Structures",
-      "category": "Data Structures & Algorithms",
-      "projects": [
-        "gh:tiger-portfolio-automation",
-        "gdb:bst-validity-checker",
-        "gdb:linked-list-random-node-java",
-        "gdb:sorted-number-list-linked-lists"
-      ]
-    },
-    {
       "name": "Web Scraping",
       "category": "Frameworks & Tools",
       "projects": [
@@ -4180,11 +4170,21 @@
       ]
     },
     {
+      "name": "Linked Structures",
+      "category": "Data Structures & Algorithms",
+      "projects": [
+        "gh:tiger-portfolio-automation",
+        "gdb:bst-validity-checker",
+        "gdb:linked-list-random-node-java",
+        "gdb:sorted-number-list-linked-lists"
+      ]
+    },
+    {
       "name": "Stacks & Queues",
       "category": "Data Structures & Algorithms",
       "projects": [
-        "gh:edge-plc-validator",
         "gh:tiger-portfolio-automation",
+        "gh:edge-plc-validator",
         "gdb:grocery-list-editor-with-undo-stack"
       ]
     },
@@ -4225,19 +4225,19 @@
       ]
     },
     {
-      "name": "Arduino",
-      "category": "Frameworks & Tools",
-      "projects": [
-        "gh:SilentExpresser",
-        "gh:velxio-arduino-claw-machine"
-      ]
-    },
-    {
       "name": "Smart Pointers",
       "category": "Language Features",
       "projects": [
         "gh:tiger-portfolio-automation",
         "gh:ArcadeGame"
+      ]
+    },
+    {
+      "name": "Arduino",
+      "category": "Frameworks & Tools",
+      "projects": [
+        "gh:SilentExpresser",
+        "gh:velxio-arduino-claw-machine"
       ]
     },
     {

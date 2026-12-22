@@ -324,7 +324,7 @@
   }
  },
  "NCAA-athletic-recruitment-and-school-sports-news-": {
-  "pushedAt": "2026-12-15T11:53:44Z",
+  "pushedAt": "2026-12-21T22:26:27Z",
   "project": {
    "id": "gh:NCAA-athletic-recruitment-and-school-sports-news-",
    "source": "github",
@@ -364,7 +364,7 @@
    "level": "Foundations",
    "loc": 59,
    "stars": 0,
-   "updatedAt": "2026-12-15T11:53:44Z",
+   "updatedAt": "2026-12-21T22:26:27Z",
    "createdAt": "2026-11-02T03:43:50Z"
   }
  },
@@ -1519,7 +1519,7 @@
   }
  },
  "tiger-portfolio-automation": {
-  "pushedAt": "2026-12-20T16:52:55Z",
+  "pushedAt": "2026-12-21T20:53:04Z",
   "project": {
    "id": "gh:tiger-portfolio-automation",
    "source": "github",
@@ -1638,7 +1638,7 @@
    "level": "Advanced",
    "loc": 454,
    "stars": 0,
-   "updatedAt": "2026-12-20T16:52:55Z",
+   "updatedAt": "2026-12-21T20:53:04Z",
    "createdAt": "2026-12-06T23:42:33Z"
   }
  },
