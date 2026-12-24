@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T18:42:53.195Z",
+  "generatedAt": "2026-12-24T18:21:19.645Z",
   "week": "2026-W52",
   "profile": {
     "name": "Scott Tran",
@@ -68,7 +68,7 @@
       "name": "Game & Interactive Development"
     }
   ],
-  "spotlight": "gh:Ai-Voice-Agent",
+  "spotlight": "gh:git-request-triage",
   "featured": [
     {
       "id": "gdb:amazon-locker-management-system-python",
@@ -591,60 +591,13 @@
       "level": "Advanced",
       "loc": 454,
       "stars": 0,
-      "updatedAt": "2026-12-22T18:48:00Z",
+      "updatedAt": "2026-12-23T18:42:54Z",
       "createdAt": "2026-12-06T23:42:33Z",
       "fit": 6
     }
   ],
   "fresh": [],
   "all": [
-    {
-      "id": "gh:NCAA-athletic-recruitment-and-school-sports-news-",
-      "source": "github",
-      "title": "NCAA Athletic Recruitment And School Sports News",
-      "repo": "NCAA-athletic-recruitment-and-school-sports-news-",
-      "url": "https://github.com/scottynice12/NCAA-athletic-recruitment-and-school-sports-news-",
-      "homepage": "",
-      "language": "Python",
-      "languages": [
-        "Python"
-      ],
-      "summary": "A python-driven workflow that tracks athletic recruits and sports media",
-      "hasDescription": true,
-      "skills": [
-        {
-          "name": "String Manipulation",
-          "category": "Data Structures & Algorithms"
-        },
-        {
-          "name": "Exception Handling",
-          "category": "Language Features"
-        },
-        {
-          "name": "File I/O",
-          "category": "Language Features"
-        },
-        {
-          "name": "Web Scraping",
-          "category": "Frameworks & Tools"
-        },
-        {
-          "name": "GitHub Actions",
-          "category": "Engineering Practices"
-        }
-      ],
-      "proof": "Shows the developer automates builds and checks with CI, handles failure cases instead of letting the program crash and reads and writes real data files.",
-      "level": "Foundations",
-      "loc": 59,
-      "stars": 0,
-      "updatedAt": "2026-12-22T20:43:37Z",
-      "createdAt": "2026-11-02T03:43:50Z",
-      "tracks": [
-        "backend",
-        "data-automation",
-        "devops-cloud"
-      ]
-    },
     {
       "id": "gh:tiger-portfolio-automation",
       "source": "github",
@@ -763,7 +716,7 @@
       "level": "Advanced",
       "loc": 454,
       "stars": 0,
-      "updatedAt": "2026-12-22T18:48:00Z",
+      "updatedAt": "2026-12-23T18:42:54Z",
       "createdAt": "2026-12-06T23:42:33Z",
       "tracks": [
         "ai-apps",
@@ -771,6 +724,53 @@
         "oop-systems",
         "data-automation",
         "fullstack",
+        "devops-cloud"
+      ]
+    },
+    {
+      "id": "gh:NCAA-athletic-recruitment-and-school-sports-news-",
+      "source": "github",
+      "title": "NCAA Athletic Recruitment And School Sports News",
+      "repo": "NCAA-athletic-recruitment-and-school-sports-news-",
+      "url": "https://github.com/scottynice12/NCAA-athletic-recruitment-and-school-sports-news-",
+      "homepage": "",
+      "language": "Python",
+      "languages": [
+        "Python"
+      ],
+      "summary": "A python-driven workflow that tracks athletic recruits and sports media",
+      "hasDescription": true,
+      "skills": [
+        {
+          "name": "String Manipulation",
+          "category": "Data Structures & Algorithms"
+        },
+        {
+          "name": "Exception Handling",
+          "category": "Language Features"
+        },
+        {
+          "name": "File I/O",
+          "category": "Language Features"
+        },
+        {
+          "name": "Web Scraping",
+          "category": "Frameworks & Tools"
+        },
+        {
+          "name": "GitHub Actions",
+          "category": "Engineering Practices"
+        }
+      ],
+      "proof": "Shows the developer automates builds and checks with CI, handles failure cases instead of letting the program crash and reads and writes real data files.",
+      "level": "Foundations",
+      "loc": 59,
+      "stars": 0,
+      "updatedAt": "2026-12-22T20:43:37Z",
+      "createdAt": "2026-11-02T03:43:50Z",
+      "tracks": [
+        "backend",
+        "data-automation",
         "devops-cloud"
       ]
     },
@@ -3826,8 +3826,8 @@
       "name": "Exception Handling",
       "category": "Language Features",
       "projects": [
-        "gh:NCAA-athletic-recruitment-and-school-sports-news-",
         "gh:tiger-portfolio-automation",
+        "gh:NCAA-athletic-recruitment-and-school-sports-news-",
         "gh:SilentExpresser",
         "gh:edge-plc-validator",
         "gh:Student-Wellness-Website",
@@ -3931,8 +3931,8 @@
       "name": "String Manipulation",
       "category": "Data Structures & Algorithms",
       "projects": [
-        "gh:NCAA-athletic-recruitment-and-school-sports-news-",
         "gh:tiger-portfolio-automation",
+        "gh:NCAA-athletic-recruitment-and-school-sports-news-",
         "gh:edge-plc-validator",
         "gh:Student-Wellness-Website",
         "gh:ats-pulse",
@@ -4054,26 +4054,13 @@
       "name": "File I/O",
       "category": "Language Features",
       "projects": [
-        "gh:NCAA-athletic-recruitment-and-school-sports-news-",
         "gh:tiger-portfolio-automation",
+        "gh:NCAA-athletic-recruitment-and-school-sports-news-",
         "gh:Niche-Plasma-Blood-Tracker",
         "gh:Student-Wellness-Website",
         "gh:Log-Processing-Language-Alerting-Pipeline",
         "gh:Personal-Finance-Expense-Tracker",
         "gh:Ralph-The-Nice-Guy"
-      ]
-    },
-    {
-      "name": "GitHub Actions",
-      "category": "Engineering Practices",
-      "projects": [
-        "gh:NCAA-athletic-recruitment-and-school-sports-news-",
-        "gh:tiger-portfolio-automation",
-        "gh:SilentExpresser",
-        "gh:edge-plc-validator",
-        "gh:Niche-Plasma-Blood-Tracker",
-        "gh:Project-Vought-Cpp",
-        "gh:The-Autonomous-Content-Curator-Summarizer"
       ]
     },
     {
@@ -4087,6 +4074,19 @@
         "gh:movie-finder",
         "gdb:c-student-database",
         "gdb:lucky-7-dice-roll"
+      ]
+    },
+    {
+      "name": "GitHub Actions",
+      "category": "Engineering Practices",
+      "projects": [
+        "gh:tiger-portfolio-automation",
+        "gh:NCAA-athletic-recruitment-and-school-sports-news-",
+        "gh:SilentExpresser",
+        "gh:edge-plc-validator",
+        "gh:Niche-Plasma-Blood-Tracker",
+        "gh:Project-Vought-Cpp",
+        "gh:The-Autonomous-Content-Curator-Summarizer"
       ]
     },
     {
@@ -4160,16 +4160,6 @@
       ]
     },
     {
-      "name": "Web Scraping",
-      "category": "Frameworks & Tools",
-      "projects": [
-        "gh:NCAA-athletic-recruitment-and-school-sports-news-",
-        "gh:Ai-Voice-Agent",
-        "gh:The-Autonomous-Content-Curator-Summarizer",
-        "gh:system-monitoring-engine"
-      ]
-    },
-    {
       "name": "Linked Structures",
       "category": "Data Structures & Algorithms",
       "projects": [
@@ -4177,6 +4167,16 @@
         "gdb:bst-validity-checker",
         "gdb:linked-list-random-node-java",
         "gdb:sorted-number-list-linked-lists"
+      ]
+    },
+    {
+      "name": "Web Scraping",
+      "category": "Frameworks & Tools",
+      "projects": [
+        "gh:NCAA-athletic-recruitment-and-school-sports-news-",
+        "gh:Ai-Voice-Agent",
+        "gh:The-Autonomous-Content-Curator-Summarizer",
+        "gh:system-monitoring-engine"
       ]
     },
     {
