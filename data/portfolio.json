@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-27T17:49:09.807Z",
-  "week": "2026-W52",
+  "generatedAt": "2026-12-28T22:02:22.236Z",
+  "week": "2026-W53",
   "profile": {
     "name": "Scott Tran",
     "headline": "Software developer: object-oriented design, backend services, embedded systems and AI tooling",
@@ -9,21 +9,21 @@
     }
   },
   "focus": {
-    "id": "ai-apps",
-    "name": "AI & LLM Applications",
-    "pitch": "Teams are shipping features on top of large language models and need engineers who can wire AI into real products, not just call an API once.",
-    "momentum": -0.0843045997586751,
-    "trendMeasuredAt": "2026-12-21T20:53:03.152Z",
+    "id": "backend",
+    "name": "Backend Services & APIs",
+    "pitch": "Every product needs reliable services behind it. Employers look for people who can design endpoints, model data and handle errors cleanly.",
+    "momentum": 0.048735462433081043,
+    "trendMeasuredAt": "2026-12-28T22:02:22.232Z",
     "trendTopics": [
-      "llm",
-      "ai-agents",
-      "generative-ai"
+      "fastapi",
+      "rest-api",
+      "backend"
     ]
   },
   "upcoming": [
     {
-      "id": "backend",
-      "name": "Backend Services & APIs"
+      "id": "oop-systems",
+      "name": "Object-Oriented Software Engineering"
     },
     {
       "id": "fullstack",
@@ -142,7 +142,85 @@
       "described": false,
       "sourceKey": "d523eeb8502e813d",
       "example": false,
-      "fit": 3.2
+      "fit": 5
+    },
+    {
+      "id": "gdb:rest-api",
+      "source": "onlinegdb",
+      "title": "Rest API",
+      "url": "",
+      "language": "Java",
+      "languages": [
+        "Java"
+      ],
+      "summary": "A 147-line Java program built around  Book, BookHandler, BookStore, JsonUtil classes, using classes & objects, encapsulation, constructors & destructors.",
+      "hasDescription": false,
+      "skills": [
+        {
+          "name": "Classes & Objects",
+          "category": "OOP & Design"
+        },
+        {
+          "name": "Encapsulation",
+          "category": "OOP & Design"
+        },
+        {
+          "name": "Constructors & Destructors",
+          "category": "OOP & Design"
+        },
+        {
+          "name": "Polymorphism",
+          "category": "OOP & Design"
+        },
+        {
+          "name": "Abstraction & Interfaces",
+          "category": "OOP & Design"
+        },
+        {
+          "name": "String Manipulation",
+          "category": "Data Structures & Algorithms"
+        },
+        {
+          "name": "Dynamic Arrays",
+          "category": "Data Structures & Algorithms"
+        },
+        {
+          "name": "Hash Maps",
+          "category": "Data Structures & Algorithms"
+        },
+        {
+          "name": "Recursion",
+          "category": "Data Structures & Algorithms"
+        }
+      ],
+      "proof": "Shows the developer uses polymorphism so new types plug in without rewriting callers, separates what a component does from how it does it and protects object state behind a clean public interface.",
+      "level": "Advanced",
+      "loc": 147,
+      "classes": [
+        "Book",
+        "BookHandler",
+        "BookStore",
+        "JsonUtil",
+        "Main"
+      ],
+      "files": [
+        "Book.java",
+        "BookHandler.java",
+        "BookStore.java",
+        "JsonUtil.java",
+        "Main.java"
+      ],
+      "preview": {
+        "file": "BookHandler.java",
+        "code": "public class BookHandler implements HttpHandler {\n    private final BookStore store = new BookStore();\n\n    @Override\n    public void handle(HttpExchange ex) throws IOException {\n        String method = ex.getRequestMethod();\n        String path   = ex.getRequestURI().getPath();\n\n        ex.getResponseHeaders().add(\"Access-Control-Allow-Origin\", \"*\");\n        ex.getResponseHeaders().add(\"Content-Type\", \"application/json\");\n\n        if (method.equals(\"GET\") && path.equals(\"/books\")) {\n            handleGetAll(ex);\n        } else if (method.equals(\"GET\") && path.matches(\"/books/\\\\d+\")) {\n            handleGetOne(ex, extractId(path));\n        } else if (method.equals(\"POST\") && path.equals(\"/books\")) {\n            handleCreate(ex);\n        } else if (method.equals(\"PUT\") && path.matches(\"/books/\\\\d+\")) {\n            handleUpdate(ex, extractId(path));\n        } else if (method.equals(\"DELETE\") && path.matches(\"/books/\\\\d+\")) {\n            handleDelete(ex, extractId(path));\n        } else {\n            sendResponse(ex, 404, \"{\\\"error\\\":\\\"Not found\\\"}\");\n        }\n    }\n\n    private void handleGetAll(HttpExchange ex) throws IOException {\n        sendResponse(ex, 200, JsonUtil.toJson(store.getAll()));\n    }\n\n    private void handleGetOne(HttpExchange ex, int id) throws IOException {\n        Book book = store.getById(id);\n        if (book == null) sendResponse(ex, 404, \"{\\\"error\\\":\\\"Not found\\\"}\");\n        else sendResponse(ex, 200, JsonUtil.toJson(book));\n    }\n\n    private void handleCreate(HttpExchange ex) throws IOException {\n        String body   = readBody(ex);\n        String title  = JsonUtil.parseField(body, \"title\");\n        String author = JsonUtil.parseField(body, \"author\");"
+      },
+      "updatedAt": null,
+      "createdAt": null,
+      "baseline": true,
+      "described": false,
+      "sourceKey": "5884dfb53b8812e4",
+      "example": false,
+      "fit": 5.9
     },
     {
       "id": "gh:ats-pulse",
@@ -265,24 +343,26 @@
       "stars": 0,
       "updatedAt": "2026-12-07T00:12:40Z",
       "createdAt": "2026-06-09T02:10:08Z",
-      "fit": 10.9
+      "fit": 20.2
     },
     {
-      "id": "gh:Ai-Voice-Agent",
+      "id": "gh:Log-Processing-Language-Alerting-Pipeline",
       "source": "github",
-      "title": "AI Voice Agent",
-      "repo": "Ai-Voice-Agent",
-      "url": "https://github.com/scottynice12/Ai-Voice-Agent",
-      "homepage": "https://ai-voice-agent-4z9j.onrender.com/",
-      "language": "TypeScript",
+      "title": "Log Processing Language Alerting Pipeline",
+      "repo": "Log-Processing-Language-Alerting-Pipeline",
+      "url": "https://github.com/scottynice12/Log-Processing-Language-Alerting-Pipeline",
+      "homepage": "",
+      "language": "Java",
       "languages": [
-        "TypeScript",
-        "CSS",
-        "HTML"
+        "Java"
       ],
-      "summary": "Smart Ai voice agent",
+      "summary": "I built a Java log-processing CLI that parses application logs by severity, extracts API latency metrics, deduplicates repeated errors with a HashMap, triggers threshold alerts, and exports incident reports",
       "hasDescription": true,
       "skills": [
+        {
+          "name": "Classes & Objects",
+          "category": "OOP & Design"
+        },
         {
           "name": "Abstraction & Interfaces",
           "category": "OOP & Design"
@@ -292,15 +372,23 @@
           "category": "OOP & Design"
         },
         {
-          "name": "Concurrency",
+          "name": "Dynamic Arrays",
+          "category": "Data Structures & Algorithms"
+        },
+        {
+          "name": "Hash Maps",
+          "category": "Data Structures & Algorithms"
+        },
+        {
+          "name": "Exception Handling",
           "category": "Language Features"
         },
         {
-          "name": "React",
-          "category": "Frameworks & Tools"
+          "name": "File I/O",
+          "category": "Language Features"
         },
         {
-          "name": "Node.js",
+          "name": "SQL / Databases",
           "category": "Frameworks & Tools"
         },
         {
@@ -308,42 +396,33 @@
           "category": "Frameworks & Tools"
         },
         {
-          "name": "LLM Integration",
-          "category": "Frameworks & Tools"
-        },
-        {
-          "name": "Docker",
-          "category": "Frameworks & Tools"
-        },
-        {
-          "name": "Web Scraping",
-          "category": "Frameworks & Tools"
-        },
-        {
-          "name": "Randomization / Simulation",
+          "name": "Menu-Driven CLI",
           "category": "Engineering Practices"
         }
       ],
-      "proof": "Shows the developer integrates large language models into a working product, separates what a component does from how it does it and works with concurrent or asynchronous code.",
+      "proof": "Shows the developer designs and queries a real database, separates what a component does from how it does it and builds or consumes web APIs.",
       "level": "Advanced",
-      "loc": 2229,
+      "loc": 164,
       "stars": 0,
-      "updatedAt": "2026-11-13T05:34:32Z",
-      "createdAt": "2026-11-13T05:17:50Z",
-      "fit": 10.1
+      "updatedAt": "2026-12-04T05:40:00Z",
+      "createdAt": "2026-06-05T04:40:45Z",
+      "fit": 9.2
     },
     {
-      "id": "gh:git-request-triage",
+      "id": "gh:tiger-portfolio-automation",
       "source": "github",
-      "title": "Git Request Triage",
-      "repo": "git-request-triage",
-      "url": "https://github.com/scottynice12/git-request-triage",
-      "homepage": "https://git-request-triage.onrender.com/",
-      "language": "Python",
+      "title": "Tiger Portfolio Automation",
+      "repo": "tiger-portfolio-automation",
+      "url": "https://github.com/scottynice12/tiger-portfolio-automation",
+      "homepage": "https://tigerportfolioautomation.devs.li",
+      "language": "Java",
       "languages": [
-        "Python"
+        "Java",
+        "JavaScript",
+        "Python",
+        "C++"
       ],
-      "summary": "AI-powered request triage tool that transforms messy team communications into structured, actionable developer data using FastAPI and Gemini.",
+      "summary": "Self-updating developer portfolio: pulls GitHub and OnlineGDB work, detects the skills in each project, and rotates featured projects weekly by industry demand.",
       "hasDescription": true,
       "skills": [
         {
@@ -351,11 +430,47 @@
           "category": "OOP & Design"
         },
         {
-          "name": "Inheritance",
+          "name": "Polymorphism",
           "category": "OOP & Design"
         },
         {
-          "name": "Exception Handling",
+          "name": "Abstraction & Interfaces",
+          "category": "OOP & Design"
+        },
+        {
+          "name": "Hash Maps",
+          "category": "Data Structures & Algorithms"
+        },
+        {
+          "name": "Stacks & Queues",
+          "category": "Data Structures & Algorithms"
+        },
+        {
+          "name": "Linked Structures",
+          "category": "Data Structures & Algorithms"
+        },
+        {
+          "name": "Sorting & Searching",
+          "category": "Data Structures & Algorithms"
+        },
+        {
+          "name": "String Manipulation",
+          "category": "Data Structures & Algorithms"
+        },
+        {
+          "name": "2D Arrays / Grids",
+          "category": "Data Structures & Algorithms"
+        },
+        {
+          "name": "Recursion",
+          "category": "Data Structures & Algorithms"
+        },
+        {
+          "name": "Smart Pointers",
+          "category": "Language Features"
+        },
+        {
+          "name": "File I/O",
           "category": "Language Features"
         },
         {
@@ -363,7 +478,15 @@
           "category": "Language Features"
         },
         {
-          "name": "FastAPI",
+          "name": "Exception Handling",
+          "category": "Language Features"
+        },
+        {
+          "name": "Node.js",
+          "category": "Frameworks & Tools"
+        },
+        {
+          "name": "SQL / Databases",
           "category": "Frameworks & Tools"
         },
         {
@@ -373,15 +496,39 @@
         {
           "name": "LLM Integration",
           "category": "Frameworks & Tools"
+        },
+        {
+          "name": "HTML / CSS / JavaScript",
+          "category": "Frameworks & Tools"
+        },
+        {
+          "name": "Input Validation",
+          "category": "Engineering Practices"
+        },
+        {
+          "name": "Menu-Driven CLI",
+          "category": "Engineering Practices"
+        },
+        {
+          "name": "Testing",
+          "category": "Engineering Practices"
+        },
+        {
+          "name": "Randomization / Simulation",
+          "category": "Engineering Practices"
+        },
+        {
+          "name": "GitHub Actions",
+          "category": "Engineering Practices"
         }
       ],
-      "proof": "Shows the developer integrates large language models into a working product, builds class hierarchies so shared behavior lives in one place and works with concurrent or asynchronous code.",
-      "level": "Intermediate",
-      "loc": 106,
+      "proof": "Shows the developer integrates large language models into a working product, uses polymorphism so new types plug in without rewriting callers and works with relational databases.",
+      "level": "Advanced",
+      "loc": 454,
       "stars": 0,
-      "updatedAt": "2026-10-13T21:07:39Z",
-      "createdAt": "2026-10-13T19:51:44Z",
-      "fit": 11.6
+      "updatedAt": "2026-12-27T17:49:10Z",
+      "createdAt": "2026-12-06T23:42:33Z",
+      "fit": 8.5
     },
     {
       "id": "gh:Student-Wellness-Website",
@@ -471,7 +618,71 @@
       "stars": 0,
       "updatedAt": "2026-12-16T21:42:44Z",
       "createdAt": "2026-10-18T06:55:33Z",
-      "fit": 6.2
+      "fit": 8
+    }
+  ],
+  "fresh": [],
+  "all": [
+    {
+      "id": "gh:Niche-Plasma-Blood-Tracker",
+      "source": "github",
+      "title": "Niche Plasma Blood Tracker",
+      "repo": "Niche-Plasma-Blood-Tracker",
+      "url": "https://github.com/scottynice12/Niche-Plasma-Blood-Tracker",
+      "homepage": "https://scottynice12.github.io/Niche-Plasma-Blood-Tracker/",
+      "language": "HTML",
+      "languages": [
+        "HTML",
+        "JavaScript",
+        "Python"
+      ],
+      "summary": "Python automated based tracker that updates weekly research for plasma blood cells that help patients",
+      "hasDescription": true,
+      "skills": [
+        {
+          "name": "Recursion",
+          "category": "Data Structures & Algorithms"
+        },
+        {
+          "name": "Sorting & Searching",
+          "category": "Data Structures & Algorithms"
+        },
+        {
+          "name": "Concurrency",
+          "category": "Language Features"
+        },
+        {
+          "name": "File I/O",
+          "category": "Language Features"
+        },
+        {
+          "name": "Node.js",
+          "category": "Frameworks & Tools"
+        },
+        {
+          "name": "REST APIs",
+          "category": "Frameworks & Tools"
+        },
+        {
+          "name": "LLM Integration",
+          "category": "Frameworks & Tools"
+        },
+        {
+          "name": "GitHub Actions",
+          "category": "Engineering Practices"
+        }
+      ],
+      "proof": "Shows the developer integrates large language models into a working product, works with concurrent or asynchronous code and automates builds and checks with CI.",
+      "level": "Intermediate",
+      "loc": 155,
+      "stars": 0,
+      "updatedAt": "2026-12-27T21:52:10Z",
+      "createdAt": "2026-12-16T04:39:59Z",
+      "tracks": [
+        "ai-apps",
+        "data-automation",
+        "devops-cloud"
+      ]
     },
     {
       "id": "gh:tiger-portfolio-automation",
@@ -591,132 +802,7 @@
       "level": "Advanced",
       "loc": 454,
       "stars": 0,
-      "updatedAt": "2026-12-26T17:22:53Z",
-      "createdAt": "2026-12-06T23:42:33Z",
-      "fit": 6
-    }
-  ],
-  "fresh": [],
-  "all": [
-    {
-      "id": "gh:tiger-portfolio-automation",
-      "source": "github",
-      "title": "Tiger Portfolio Automation",
-      "repo": "tiger-portfolio-automation",
-      "url": "https://github.com/scottynice12/tiger-portfolio-automation",
-      "homepage": "https://tigerportfolioautomation.devs.li",
-      "language": "Java",
-      "languages": [
-        "Java",
-        "JavaScript",
-        "Python",
-        "C++"
-      ],
-      "summary": "Self-updating developer portfolio: pulls GitHub and OnlineGDB work, detects the skills in each project, and rotates featured projects weekly by industry demand.",
-      "hasDescription": true,
-      "skills": [
-        {
-          "name": "Classes & Objects",
-          "category": "OOP & Design"
-        },
-        {
-          "name": "Polymorphism",
-          "category": "OOP & Design"
-        },
-        {
-          "name": "Abstraction & Interfaces",
-          "category": "OOP & Design"
-        },
-        {
-          "name": "Hash Maps",
-          "category": "Data Structures & Algorithms"
-        },
-        {
-          "name": "Stacks & Queues",
-          "category": "Data Structures & Algorithms"
-        },
-        {
-          "name": "Linked Structures",
-          "category": "Data Structures & Algorithms"
-        },
-        {
-          "name": "Sorting & Searching",
-          "category": "Data Structures & Algorithms"
-        },
-        {
-          "name": "String Manipulation",
-          "category": "Data Structures & Algorithms"
-        },
-        {
-          "name": "2D Arrays / Grids",
-          "category": "Data Structures & Algorithms"
-        },
-        {
-          "name": "Recursion",
-          "category": "Data Structures & Algorithms"
-        },
-        {
-          "name": "Smart Pointers",
-          "category": "Language Features"
-        },
-        {
-          "name": "File I/O",
-          "category": "Language Features"
-        },
-        {
-          "name": "Concurrency",
-          "category": "Language Features"
-        },
-        {
-          "name": "Exception Handling",
-          "category": "Language Features"
-        },
-        {
-          "name": "Node.js",
-          "category": "Frameworks & Tools"
-        },
-        {
-          "name": "SQL / Databases",
-          "category": "Frameworks & Tools"
-        },
-        {
-          "name": "REST APIs",
-          "category": "Frameworks & Tools"
-        },
-        {
-          "name": "LLM Integration",
-          "category": "Frameworks & Tools"
-        },
-        {
-          "name": "HTML / CSS / JavaScript",
-          "category": "Frameworks & Tools"
-        },
-        {
-          "name": "Input Validation",
-          "category": "Engineering Practices"
-        },
-        {
-          "name": "Menu-Driven CLI",
-          "category": "Engineering Practices"
-        },
-        {
-          "name": "Testing",
-          "category": "Engineering Practices"
-        },
-        {
-          "name": "Randomization / Simulation",
-          "category": "Engineering Practices"
-        },
-        {
-          "name": "GitHub Actions",
-          "category": "Engineering Practices"
-        }
-      ],
-      "proof": "Shows the developer integrates large language models into a working product, uses polymorphism so new types plug in without rewriting callers and works with relational databases.",
-      "level": "Advanced",
-      "loc": 454,
-      "stars": 0,
-      "updatedAt": "2026-12-26T17:22:53Z",
+      "updatedAt": "2026-12-27T17:49:10Z",
       "createdAt": "2026-12-06T23:42:33Z",
       "tracks": [
         "ai-apps",
@@ -900,67 +986,6 @@
         "ai-apps",
         "backend",
         "fullstack",
-        "devops-cloud"
-      ]
-    },
-    {
-      "id": "gh:Niche-Plasma-Blood-Tracker",
-      "source": "github",
-      "title": "Niche Plasma Blood Tracker",
-      "repo": "Niche-Plasma-Blood-Tracker",
-      "url": "https://github.com/scottynice12/Niche-Plasma-Blood-Tracker",
-      "homepage": "https://scottynice12.github.io/Niche-Plasma-Blood-Tracker/",
-      "language": "HTML",
-      "languages": [
-        "HTML",
-        "JavaScript",
-        "Python"
-      ],
-      "summary": "Python automated based tracker that updates weekly research for plasma blood cells that help patients",
-      "hasDescription": true,
-      "skills": [
-        {
-          "name": "Recursion",
-          "category": "Data Structures & Algorithms"
-        },
-        {
-          "name": "Sorting & Searching",
-          "category": "Data Structures & Algorithms"
-        },
-        {
-          "name": "Concurrency",
-          "category": "Language Features"
-        },
-        {
-          "name": "File I/O",
-          "category": "Language Features"
-        },
-        {
-          "name": "Node.js",
-          "category": "Frameworks & Tools"
-        },
-        {
-          "name": "REST APIs",
-          "category": "Frameworks & Tools"
-        },
-        {
-          "name": "LLM Integration",
-          "category": "Frameworks & Tools"
-        },
-        {
-          "name": "GitHub Actions",
-          "category": "Engineering Practices"
-        }
-      ],
-      "proof": "Shows the developer integrates large language models into a working product, works with concurrent or asynchronous code and automates builds and checks with CI.",
-      "level": "Intermediate",
-      "loc": 155,
-      "stars": 0,
-      "updatedAt": "2026-12-20T21:03:16Z",
-      "createdAt": "2026-12-16T04:39:59Z",
-      "tracks": [
-        "ai-apps",
-        "data-automation",
         "devops-cloud"
       ]
     },
@@ -3850,10 +3875,10 @@
       "name": "Recursion",
       "category": "Data Structures & Algorithms",
       "projects": [
+        "gh:Niche-Plasma-Blood-Tracker",
         "gh:tiger-portfolio-automation",
         "gh:SilentExpresser",
         "gh:edge-plc-validator",
-        "gh:Niche-Plasma-Blood-Tracker",
         "gh:Student-Wellness-Website",
         "gh:The-Autonomous-Content-Curator-Summarizer",
         "gh:World-Cup-Predictor",
@@ -3871,10 +3896,10 @@
       "name": "REST APIs",
       "category": "Frameworks & Tools",
       "projects": [
+        "gh:Niche-Plasma-Blood-Tracker",
         "gh:tiger-portfolio-automation",
         "gh:SilentExpresser",
         "gh:edge-plc-validator",
-        "gh:Niche-Plasma-Blood-Tracker",
         "gh:Student-Wellness-Website",
         "gh:ats-pulse",
         "gh:Log-Processing-Language-Alerting-Pipeline",
@@ -3963,6 +3988,22 @@
       ]
     },
     {
+      "name": "Concurrency",
+      "category": "Language Features",
+      "projects": [
+        "gh:Niche-Plasma-Blood-Tracker",
+        "gh:tiger-portfolio-automation",
+        "gh:SilentExpresser",
+        "gh:edge-plc-validator",
+        "gh:Student-Wellness-Website",
+        "gh:ats-pulse",
+        "gh:Ai-Voice-Agent",
+        "gh:The-Autonomous-Content-Curator-Summarizer",
+        "gh:git-request-triage",
+        "gh:World-Cup-Predictor"
+      ]
+    },
+    {
       "name": "Polymorphism",
       "category": "OOP & Design",
       "projects": [
@@ -3979,19 +4020,31 @@
       ]
     },
     {
-      "name": "Concurrency",
-      "category": "Language Features",
+      "name": "Sorting & Searching",
+      "category": "Data Structures & Algorithms",
       "projects": [
-        "gh:tiger-portfolio-automation",
-        "gh:SilentExpresser",
-        "gh:edge-plc-validator",
         "gh:Niche-Plasma-Blood-Tracker",
+        "gh:tiger-portfolio-automation",
         "gh:Student-Wellness-Website",
+        "gh:ats-pulse",
+        "gh:World-Cup-Predictor",
+        "gdb:amazon-locker-management-system-python",
+        "gdb:min-max-median-generic-methods",
+        "gdb:students-generic-class"
+      ]
+    },
+    {
+      "name": "LLM Integration",
+      "category": "Frameworks & Tools",
+      "projects": [
+        "gh:Niche-Plasma-Blood-Tracker",
+        "gh:tiger-portfolio-automation",
+        "gh:edge-plc-validator",
         "gh:ats-pulse",
         "gh:Ai-Voice-Agent",
         "gh:The-Autonomous-Content-Curator-Summarizer",
         "gh:git-request-triage",
-        "gh:World-Cup-Predictor"
+        "gh:Ralph-The-Nice-Guy"
       ]
     },
     {
@@ -4006,34 +4059,6 @@
         "gh:Ralph-The-Nice-Guy",
         "gdb:amazon-locker-management-system-python",
         "gdb:rest-api"
-      ]
-    },
-    {
-      "name": "Sorting & Searching",
-      "category": "Data Structures & Algorithms",
-      "projects": [
-        "gh:tiger-portfolio-automation",
-        "gh:Niche-Plasma-Blood-Tracker",
-        "gh:Student-Wellness-Website",
-        "gh:ats-pulse",
-        "gh:World-Cup-Predictor",
-        "gdb:amazon-locker-management-system-python",
-        "gdb:min-max-median-generic-methods",
-        "gdb:students-generic-class"
-      ]
-    },
-    {
-      "name": "LLM Integration",
-      "category": "Frameworks & Tools",
-      "projects": [
-        "gh:tiger-portfolio-automation",
-        "gh:edge-plc-validator",
-        "gh:Niche-Plasma-Blood-Tracker",
-        "gh:ats-pulse",
-        "gh:Ai-Voice-Agent",
-        "gh:The-Autonomous-Content-Curator-Summarizer",
-        "gh:git-request-triage",
-        "gh:Ralph-The-Nice-Guy"
       ]
     },
     {
@@ -4054,13 +4079,26 @@
       "name": "File I/O",
       "category": "Language Features",
       "projects": [
+        "gh:Niche-Plasma-Blood-Tracker",
         "gh:tiger-portfolio-automation",
         "gh:NCAA-athletic-recruitment-and-school-sports-news-",
-        "gh:Niche-Plasma-Blood-Tracker",
         "gh:Student-Wellness-Website",
         "gh:Log-Processing-Language-Alerting-Pipeline",
         "gh:Personal-Finance-Expense-Tracker",
         "gh:Ralph-The-Nice-Guy"
+      ]
+    },
+    {
+      "name": "GitHub Actions",
+      "category": "Engineering Practices",
+      "projects": [
+        "gh:Niche-Plasma-Blood-Tracker",
+        "gh:tiger-portfolio-automation",
+        "gh:NCAA-athletic-recruitment-and-school-sports-news-",
+        "gh:SilentExpresser",
+        "gh:edge-plc-validator",
+        "gh:Project-Vought-Cpp",
+        "gh:The-Autonomous-Content-Curator-Summarizer"
       ]
     },
     {
@@ -4074,19 +4112,6 @@
         "gh:movie-finder",
         "gdb:c-student-database",
         "gdb:lucky-7-dice-roll"
-      ]
-    },
-    {
-      "name": "GitHub Actions",
-      "category": "Engineering Practices",
-      "projects": [
-        "gh:tiger-portfolio-automation",
-        "gh:NCAA-athletic-recruitment-and-school-sports-news-",
-        "gh:SilentExpresser",
-        "gh:edge-plc-validator",
-        "gh:Niche-Plasma-Blood-Tracker",
-        "gh:Project-Vought-Cpp",
-        "gh:The-Autonomous-Content-Curator-Summarizer"
       ]
     },
     {
@@ -4130,9 +4155,9 @@
       "name": "Node.js",
       "category": "Frameworks & Tools",
       "projects": [
+        "gh:Niche-Plasma-Blood-Tracker",
         "gh:tiger-portfolio-automation",
         "gh:SilentExpresser",
-        "gh:Niche-Plasma-Blood-Tracker",
         "gh:Ai-Voice-Agent",
         "gh:The-Autonomous-Content-Curator-Summarizer"
       ]
