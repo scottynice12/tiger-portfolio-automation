@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T22:02:22.236Z",
+  "generatedAt": "2026-12-29T19:39:16.763Z",
   "week": "2026-W53",
   "profile": {
     "name": "Scott Tran",
@@ -68,7 +68,7 @@
       "name": "Game & Interactive Development"
     }
   ],
-  "spotlight": "gdb:amazon-locker-management-system-python",
+  "spotlight": "gdb:rest-api",
   "featured": [
     {
       "id": "gdb:amazon-locker-management-system-python",
@@ -526,7 +526,7 @@
       "level": "Advanced",
       "loc": 454,
       "stars": 0,
-      "updatedAt": "2026-12-27T17:49:10Z",
+      "updatedAt": "2026-12-28T22:02:23Z",
       "createdAt": "2026-12-06T23:42:33Z",
       "fit": 8.5
     },
@@ -624,31 +624,25 @@
   "fresh": [],
   "all": [
     {
-      "id": "gh:Niche-Plasma-Blood-Tracker",
+      "id": "gh:NCAA-athletic-recruitment-and-school-sports-news-",
       "source": "github",
-      "title": "Niche Plasma Blood Tracker",
-      "repo": "Niche-Plasma-Blood-Tracker",
-      "url": "https://github.com/scottynice12/Niche-Plasma-Blood-Tracker",
-      "homepage": "https://scottynice12.github.io/Niche-Plasma-Blood-Tracker/",
-      "language": "HTML",
+      "title": "NCAA Athletic Recruitment And School Sports News",
+      "repo": "NCAA-athletic-recruitment-and-school-sports-news-",
+      "url": "https://github.com/scottynice12/NCAA-athletic-recruitment-and-school-sports-news-",
+      "homepage": "",
+      "language": "Python",
       "languages": [
-        "HTML",
-        "JavaScript",
         "Python"
       ],
-      "summary": "Python automated based tracker that updates weekly research for plasma blood cells that help patients",
+      "summary": "A python-driven workflow that tracks athletic recruits and sports media",
       "hasDescription": true,
       "skills": [
         {
-          "name": "Recursion",
+          "name": "String Manipulation",
           "category": "Data Structures & Algorithms"
         },
         {
-          "name": "Sorting & Searching",
-          "category": "Data Structures & Algorithms"
-        },
-        {
-          "name": "Concurrency",
+          "name": "Exception Handling",
           "category": "Language Features"
         },
         {
@@ -656,15 +650,7 @@
           "category": "Language Features"
         },
         {
-          "name": "Node.js",
-          "category": "Frameworks & Tools"
-        },
-        {
-          "name": "REST APIs",
-          "category": "Frameworks & Tools"
-        },
-        {
-          "name": "LLM Integration",
+          "name": "Web Scraping",
           "category": "Frameworks & Tools"
         },
         {
@@ -672,14 +658,14 @@
           "category": "Engineering Practices"
         }
       ],
-      "proof": "Shows the developer integrates large language models into a working product, works with concurrent or asynchronous code and automates builds and checks with CI.",
-      "level": "Intermediate",
-      "loc": 155,
+      "proof": "Shows the developer automates builds and checks with CI, handles failure cases instead of letting the program crash and reads and writes real data files.",
+      "level": "Foundations",
+      "loc": 59,
       "stars": 0,
-      "updatedAt": "2026-12-27T21:52:10Z",
-      "createdAt": "2026-12-16T04:39:59Z",
+      "updatedAt": "2026-12-29T00:07:11Z",
+      "createdAt": "2026-11-02T03:43:50Z",
       "tracks": [
-        "ai-apps",
+        "backend",
         "data-automation",
         "devops-cloud"
       ]
@@ -802,7 +788,7 @@
       "level": "Advanced",
       "loc": 454,
       "stars": 0,
-      "updatedAt": "2026-12-27T17:49:10Z",
+      "updatedAt": "2026-12-28T22:02:23Z",
       "createdAt": "2026-12-06T23:42:33Z",
       "tracks": [
         "ai-apps",
@@ -814,25 +800,31 @@
       ]
     },
     {
-      "id": "gh:NCAA-athletic-recruitment-and-school-sports-news-",
+      "id": "gh:Niche-Plasma-Blood-Tracker",
       "source": "github",
-      "title": "NCAA Athletic Recruitment And School Sports News",
-      "repo": "NCAA-athletic-recruitment-and-school-sports-news-",
-      "url": "https://github.com/scottynice12/NCAA-athletic-recruitment-and-school-sports-news-",
-      "homepage": "",
-      "language": "Python",
+      "title": "Niche Plasma Blood Tracker",
+      "repo": "Niche-Plasma-Blood-Tracker",
+      "url": "https://github.com/scottynice12/Niche-Plasma-Blood-Tracker",
+      "homepage": "https://scottynice12.github.io/Niche-Plasma-Blood-Tracker/",
+      "language": "HTML",
       "languages": [
+        "HTML",
+        "JavaScript",
         "Python"
       ],
-      "summary": "A python-driven workflow that tracks athletic recruits and sports media",
+      "summary": "Python automated based tracker that updates weekly research for plasma blood cells that help patients",
       "hasDescription": true,
       "skills": [
         {
-          "name": "String Manipulation",
+          "name": "Recursion",
           "category": "Data Structures & Algorithms"
         },
         {
-          "name": "Exception Handling",
+          "name": "Sorting & Searching",
+          "category": "Data Structures & Algorithms"
+        },
+        {
+          "name": "Concurrency",
           "category": "Language Features"
         },
         {
@@ -840,7 +832,15 @@
           "category": "Language Features"
         },
         {
-          "name": "Web Scraping",
+          "name": "Node.js",
+          "category": "Frameworks & Tools"
+        },
+        {
+          "name": "REST APIs",
+          "category": "Frameworks & Tools"
+        },
+        {
+          "name": "LLM Integration",
           "category": "Frameworks & Tools"
         },
         {
@@ -848,14 +848,14 @@
           "category": "Engineering Practices"
         }
       ],
-      "proof": "Shows the developer automates builds and checks with CI, handles failure cases instead of letting the program crash and reads and writes real data files.",
-      "level": "Foundations",
-      "loc": 59,
+      "proof": "Shows the developer integrates large language models into a working product, works with concurrent or asynchronous code and automates builds and checks with CI.",
+      "level": "Intermediate",
+      "loc": 155,
       "stars": 0,
-      "updatedAt": "2026-12-22T20:43:37Z",
-      "createdAt": "2026-11-02T03:43:50Z",
+      "updatedAt": "2026-12-27T21:52:10Z",
+      "createdAt": "2026-12-16T04:39:59Z",
       "tracks": [
-        "backend",
+        "ai-apps",
         "data-automation",
         "devops-cloud"
       ]
@@ -3851,8 +3851,8 @@
       "name": "Exception Handling",
       "category": "Language Features",
       "projects": [
-        "gh:tiger-portfolio-automation",
         "gh:NCAA-athletic-recruitment-and-school-sports-news-",
+        "gh:tiger-portfolio-automation",
         "gh:SilentExpresser",
         "gh:edge-plc-validator",
         "gh:Student-Wellness-Website",
@@ -3875,8 +3875,8 @@
       "name": "Recursion",
       "category": "Data Structures & Algorithms",
       "projects": [
-        "gh:Niche-Plasma-Blood-Tracker",
         "gh:tiger-portfolio-automation",
+        "gh:Niche-Plasma-Blood-Tracker",
         "gh:SilentExpresser",
         "gh:edge-plc-validator",
         "gh:Student-Wellness-Website",
@@ -3896,8 +3896,8 @@
       "name": "REST APIs",
       "category": "Frameworks & Tools",
       "projects": [
-        "gh:Niche-Plasma-Blood-Tracker",
         "gh:tiger-portfolio-automation",
+        "gh:Niche-Plasma-Blood-Tracker",
         "gh:SilentExpresser",
         "gh:edge-plc-validator",
         "gh:Student-Wellness-Website",
@@ -3956,8 +3956,8 @@
       "name": "String Manipulation",
       "category": "Data Structures & Algorithms",
       "projects": [
-        "gh:tiger-portfolio-automation",
         "gh:NCAA-athletic-recruitment-and-school-sports-news-",
+        "gh:tiger-portfolio-automation",
         "gh:edge-plc-validator",
         "gh:Student-Wellness-Website",
         "gh:ats-pulse",
@@ -3988,22 +3988,6 @@
       ]
     },
     {
-      "name": "Concurrency",
-      "category": "Language Features",
-      "projects": [
-        "gh:Niche-Plasma-Blood-Tracker",
-        "gh:tiger-portfolio-automation",
-        "gh:SilentExpresser",
-        "gh:edge-plc-validator",
-        "gh:Student-Wellness-Website",
-        "gh:ats-pulse",
-        "gh:Ai-Voice-Agent",
-        "gh:The-Autonomous-Content-Curator-Summarizer",
-        "gh:git-request-triage",
-        "gh:World-Cup-Predictor"
-      ]
-    },
-    {
       "name": "Polymorphism",
       "category": "OOP & Design",
       "projects": [
@@ -4020,31 +4004,19 @@
       ]
     },
     {
-      "name": "Sorting & Searching",
-      "category": "Data Structures & Algorithms",
+      "name": "Concurrency",
+      "category": "Language Features",
       "projects": [
-        "gh:Niche-Plasma-Blood-Tracker",
         "gh:tiger-portfolio-automation",
-        "gh:Student-Wellness-Website",
-        "gh:ats-pulse",
-        "gh:World-Cup-Predictor",
-        "gdb:amazon-locker-management-system-python",
-        "gdb:min-max-median-generic-methods",
-        "gdb:students-generic-class"
-      ]
-    },
-    {
-      "name": "LLM Integration",
-      "category": "Frameworks & Tools",
-      "projects": [
         "gh:Niche-Plasma-Blood-Tracker",
-        "gh:tiger-portfolio-automation",
+        "gh:SilentExpresser",
         "gh:edge-plc-validator",
+        "gh:Student-Wellness-Website",
         "gh:ats-pulse",
         "gh:Ai-Voice-Agent",
         "gh:The-Autonomous-Content-Curator-Summarizer",
         "gh:git-request-triage",
-        "gh:Ralph-The-Nice-Guy"
+        "gh:World-Cup-Predictor"
       ]
     },
     {
@@ -4059,6 +4031,34 @@
         "gh:Ralph-The-Nice-Guy",
         "gdb:amazon-locker-management-system-python",
         "gdb:rest-api"
+      ]
+    },
+    {
+      "name": "Sorting & Searching",
+      "category": "Data Structures & Algorithms",
+      "projects": [
+        "gh:tiger-portfolio-automation",
+        "gh:Niche-Plasma-Blood-Tracker",
+        "gh:Student-Wellness-Website",
+        "gh:ats-pulse",
+        "gh:World-Cup-Predictor",
+        "gdb:amazon-locker-management-system-python",
+        "gdb:min-max-median-generic-methods",
+        "gdb:students-generic-class"
+      ]
+    },
+    {
+      "name": "LLM Integration",
+      "category": "Frameworks & Tools",
+      "projects": [
+        "gh:tiger-portfolio-automation",
+        "gh:Niche-Plasma-Blood-Tracker",
+        "gh:edge-plc-validator",
+        "gh:ats-pulse",
+        "gh:Ai-Voice-Agent",
+        "gh:The-Autonomous-Content-Curator-Summarizer",
+        "gh:git-request-triage",
+        "gh:Ralph-The-Nice-Guy"
       ]
     },
     {
@@ -4079,9 +4079,9 @@
       "name": "File I/O",
       "category": "Language Features",
       "projects": [
-        "gh:Niche-Plasma-Blood-Tracker",
-        "gh:tiger-portfolio-automation",
         "gh:NCAA-athletic-recruitment-and-school-sports-news-",
+        "gh:tiger-portfolio-automation",
+        "gh:Niche-Plasma-Blood-Tracker",
         "gh:Student-Wellness-Website",
         "gh:Log-Processing-Language-Alerting-Pipeline",
         "gh:Personal-Finance-Expense-Tracker",
@@ -4092,9 +4092,9 @@
       "name": "GitHub Actions",
       "category": "Engineering Practices",
       "projects": [
-        "gh:Niche-Plasma-Blood-Tracker",
-        "gh:tiger-portfolio-automation",
         "gh:NCAA-athletic-recruitment-and-school-sports-news-",
+        "gh:tiger-portfolio-automation",
+        "gh:Niche-Plasma-Blood-Tracker",
         "gh:SilentExpresser",
         "gh:edge-plc-validator",
         "gh:Project-Vought-Cpp",
@@ -4155,8 +4155,8 @@
       "name": "Node.js",
       "category": "Frameworks & Tools",
       "projects": [
-        "gh:Niche-Plasma-Blood-Tracker",
         "gh:tiger-portfolio-automation",
+        "gh:Niche-Plasma-Blood-Tracker",
         "gh:SilentExpresser",
         "gh:Ai-Voice-Agent",
         "gh:The-Autonomous-Content-Curator-Summarizer"
@@ -4185,16 +4185,6 @@
       ]
     },
     {
-      "name": "Linked Structures",
-      "category": "Data Structures & Algorithms",
-      "projects": [
-        "gh:tiger-portfolio-automation",
-        "gdb:bst-validity-checker",
-        "gdb:linked-list-random-node-java",
-        "gdb:sorted-number-list-linked-lists"
-      ]
-    },
-    {
       "name": "Web Scraping",
       "category": "Frameworks & Tools",
       "projects": [
@@ -4202,6 +4192,16 @@
         "gh:Ai-Voice-Agent",
         "gh:The-Autonomous-Content-Curator-Summarizer",
         "gh:system-monitoring-engine"
+      ]
+    },
+    {
+      "name": "Linked Structures",
+      "category": "Data Structures & Algorithms",
+      "projects": [
+        "gh:tiger-portfolio-automation",
+        "gdb:bst-validity-checker",
+        "gdb:linked-list-random-node-java",
+        "gdb:sorted-number-list-linked-lists"
       ]
     },
     {
