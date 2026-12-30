@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T19:39:16.763Z",
+  "generatedAt": "2026-12-30T19:05:13.499Z",
   "week": "2026-W53",
   "profile": {
     "name": "Scott Tran",
@@ -68,7 +68,7 @@
       "name": "Game & Interactive Development"
     }
   ],
-  "spotlight": "gdb:rest-api",
+  "spotlight": "gh:ats-pulse",
   "featured": [
     {
       "id": "gdb:amazon-locker-management-system-python",
@@ -526,7 +526,7 @@
       "level": "Advanced",
       "loc": 454,
       "stars": 0,
-      "updatedAt": "2026-12-28T22:02:23Z",
+      "updatedAt": "2026-12-29T19:39:17Z",
       "createdAt": "2026-12-06T23:42:33Z",
       "fit": 8.5
     },
@@ -623,53 +623,6 @@
   ],
   "fresh": [],
   "all": [
-    {
-      "id": "gh:NCAA-athletic-recruitment-and-school-sports-news-",
-      "source": "github",
-      "title": "NCAA Athletic Recruitment And School Sports News",
-      "repo": "NCAA-athletic-recruitment-and-school-sports-news-",
-      "url": "https://github.com/scottynice12/NCAA-athletic-recruitment-and-school-sports-news-",
-      "homepage": "",
-      "language": "Python",
-      "languages": [
-        "Python"
-      ],
-      "summary": "A python-driven workflow that tracks athletic recruits and sports media",
-      "hasDescription": true,
-      "skills": [
-        {
-          "name": "String Manipulation",
-          "category": "Data Structures & Algorithms"
-        },
-        {
-          "name": "Exception Handling",
-          "category": "Language Features"
-        },
-        {
-          "name": "File I/O",
-          "category": "Language Features"
-        },
-        {
-          "name": "Web Scraping",
-          "category": "Frameworks & Tools"
-        },
-        {
-          "name": "GitHub Actions",
-          "category": "Engineering Practices"
-        }
-      ],
-      "proof": "Shows the developer automates builds and checks with CI, handles failure cases instead of letting the program crash and reads and writes real data files.",
-      "level": "Foundations",
-      "loc": 59,
-      "stars": 0,
-      "updatedAt": "2026-12-29T00:07:11Z",
-      "createdAt": "2026-11-02T03:43:50Z",
-      "tracks": [
-        "backend",
-        "data-automation",
-        "devops-cloud"
-      ]
-    },
     {
       "id": "gh:tiger-portfolio-automation",
       "source": "github",
@@ -788,7 +741,7 @@
       "level": "Advanced",
       "loc": 454,
       "stars": 0,
-      "updatedAt": "2026-12-28T22:02:23Z",
+      "updatedAt": "2026-12-29T19:39:17Z",
       "createdAt": "2026-12-06T23:42:33Z",
       "tracks": [
         "ai-apps",
@@ -3851,7 +3804,6 @@
       "name": "Exception Handling",
       "category": "Language Features",
       "projects": [
-        "gh:NCAA-athletic-recruitment-and-school-sports-news-",
         "gh:tiger-portfolio-automation",
         "gh:SilentExpresser",
         "gh:edge-plc-validator",
@@ -3956,7 +3908,6 @@
       "name": "String Manipulation",
       "category": "Data Structures & Algorithms",
       "projects": [
-        "gh:NCAA-athletic-recruitment-and-school-sports-news-",
         "gh:tiger-portfolio-automation",
         "gh:edge-plc-validator",
         "gh:Student-Wellness-Website",
@@ -4076,32 +4027,6 @@
       ]
     },
     {
-      "name": "File I/O",
-      "category": "Language Features",
-      "projects": [
-        "gh:NCAA-athletic-recruitment-and-school-sports-news-",
-        "gh:tiger-portfolio-automation",
-        "gh:Niche-Plasma-Blood-Tracker",
-        "gh:Student-Wellness-Website",
-        "gh:Log-Processing-Language-Alerting-Pipeline",
-        "gh:Personal-Finance-Expense-Tracker",
-        "gh:Ralph-The-Nice-Guy"
-      ]
-    },
-    {
-      "name": "GitHub Actions",
-      "category": "Engineering Practices",
-      "projects": [
-        "gh:NCAA-athletic-recruitment-and-school-sports-news-",
-        "gh:tiger-portfolio-automation",
-        "gh:Niche-Plasma-Blood-Tracker",
-        "gh:SilentExpresser",
-        "gh:edge-plc-validator",
-        "gh:Project-Vought-Cpp",
-        "gh:The-Autonomous-Content-Curator-Summarizer"
-      ]
-    },
-    {
       "name": "Menu-Driven CLI",
       "category": "Engineering Practices",
       "projects": [
@@ -4128,6 +4053,18 @@
       ]
     },
     {
+      "name": "File I/O",
+      "category": "Language Features",
+      "projects": [
+        "gh:tiger-portfolio-automation",
+        "gh:Niche-Plasma-Blood-Tracker",
+        "gh:Student-Wellness-Website",
+        "gh:Log-Processing-Language-Alerting-Pipeline",
+        "gh:Personal-Finance-Expense-Tracker",
+        "gh:Ralph-The-Nice-Guy"
+      ]
+    },
+    {
       "name": "SQL / Databases",
       "category": "Frameworks & Tools",
       "projects": [
@@ -4149,6 +4086,18 @@
         "gh:The-Autonomous-Content-Curator-Summarizer",
         "gh:Snake-Game",
         "gh:Squirrel-BATMAN-Gotham-Protector---Complete-Game"
+      ]
+    },
+    {
+      "name": "GitHub Actions",
+      "category": "Engineering Practices",
+      "projects": [
+        "gh:tiger-portfolio-automation",
+        "gh:Niche-Plasma-Blood-Tracker",
+        "gh:SilentExpresser",
+        "gh:edge-plc-validator",
+        "gh:Project-Vought-Cpp",
+        "gh:The-Autonomous-Content-Curator-Summarizer"
       ]
     },
     {
@@ -4182,16 +4131,6 @@
         "gh:Snake-Game",
         "gh:Squirrel-BATMAN-Gotham-Protector---Complete-Game",
         "gh:Flappy-Game"
-      ]
-    },
-    {
-      "name": "Web Scraping",
-      "category": "Frameworks & Tools",
-      "projects": [
-        "gh:NCAA-athletic-recruitment-and-school-sports-news-",
-        "gh:Ai-Voice-Agent",
-        "gh:The-Autonomous-Content-Curator-Summarizer",
-        "gh:system-monitoring-engine"
       ]
     },
     {
@@ -4246,6 +4185,15 @@
       "projects": [
         "gh:velxio-arduino-claw-machine",
         "gh:World-Cup-Predictor",
+        "gh:system-monitoring-engine"
+      ]
+    },
+    {
+      "name": "Web Scraping",
+      "category": "Frameworks & Tools",
+      "projects": [
+        "gh:Ai-Voice-Agent",
+        "gh:The-Autonomous-Content-Curator-Summarizer",
         "gh:system-monitoring-engine"
       ]
     },
